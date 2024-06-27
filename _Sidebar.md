@@ -14,6 +14,7 @@
 - [Update Firmware](update-firmware)
 - [Hardware](hardware)
   - [GPS Modification](gps-modification)
+  - [Dev Board Pro GPS Expansion](Dev-Board-Pro-GPS-Expansion-Installation)
   - [Antenna Options](antenna-options)
   - [IC Connections](ic-connections)
   - [Battery](battery)
