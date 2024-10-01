@@ -43,5 +43,6 @@ You can use the web updater made by Spacehuhn to install/update the Marauder fir
 | MutliBoard S3 | `_multiboardS3.bin` |
 | LDDB/NodeMCU/Wemos | `_lddb.bin` |
 | Dev Board Pro | `_marauder_dev_board_pro.bin` |
+| BFFB | `_marauder_dev_board_pro.bin` |
 
 4. Click program and wait. Once it says "To run the new firmware please reset your device", either hit the reset button or just flick the power switch off and back on
