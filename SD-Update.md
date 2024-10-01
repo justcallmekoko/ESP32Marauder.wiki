@@ -17,6 +17,7 @@
 | MutliBoard S3 | `_multiboardS3.bin` |
 | LDDB/NodeMCU/Wemos | `_lddb.bin` |
 | Dev Board Pro | `_marauder_dev_board_pro.bin` |
+| BFFB | `_marauder_dev_board_pro.bin` |
 
 2. Copy the bin file you downloaded to the root of an SD card
 3. Rename the bin file on the SD card to `update.bin`
