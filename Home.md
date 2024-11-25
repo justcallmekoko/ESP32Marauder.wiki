@@ -17,8 +17,7 @@ If you are willing to show a little support, check out the following links:
 
 ## Store
 
-If you are willing to support me monetarily but still get stuff in return,  
-head over to my [store](https://justcallmekokollc.com) where I sell production level projects I have made.
+If you are interested in purchasing our official hardware with the ESP32 Marauder firmware ready to go out of the box, head over to our [store](https://www.justcallmekokollc.com).
 
 ## Introduction
 Don't know where to start? Check out [Getting Started](getting-started) or [Releases](https://github.com/justcallmekoko/ESP32Marauder/releases)
