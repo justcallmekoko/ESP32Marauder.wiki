@@ -50,6 +50,7 @@
     - [sniffpmkid](sniffpmkid)
     - [sniffpwn](sniffpwn)
     - [sourapple](sour-apple)
+    - [spoofat](spoof-airtag)
     - [ssid](ssid)
     - [stopscan](stopscan)
     - [samsungblespam](samsung-ble-spam)
