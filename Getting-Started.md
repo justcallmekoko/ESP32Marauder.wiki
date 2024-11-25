@@ -20,3 +20,5 @@ The ESP32 Marauder firmware can be installed on a wide range of ESP32 hardware. 
     - [Updating Marauder Firmware](update-firmware)
 - Curious how the Marauder is built and you want to try it yourself?
     - [Build A Marauder](hardware)
+- Shit where the fuck do I put all of my antennas on my BFFB?!?!
+    - [BFFB Guide](bffb-guide)
