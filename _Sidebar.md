@@ -43,6 +43,7 @@
     - [select](select)
     - [settings](settings-cmd)
     - [sigmon](sigmon)
+    - [sniffbt](sniffbt)
     - [sniffraw](sniffraw)
     - [sniffbeacon](sniffbeacon)
     - [sniffdeauth](sniffdeauth)
