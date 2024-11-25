@@ -8,4 +8,4 @@ This vulnerability and exploit was discovered and developed by [Spooks4576](http
 This function is available for use via the [Marauder CLI](https://github.com/justcallmekoko/ESP32Marauder/wiki/cli). The following documentation describes command usage. The Samsung BLE Spam function can be stopped with [stopscan](https://github.com/justcallmekoko/ESP32Marauder/wiki/stopscan).
 
 ### Usage
-`samsungblespam`
+`blespam -t samsung`
