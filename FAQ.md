@@ -1,6 +1,7 @@
 # Frequently Asked Questions
 
 - [What is Marauder](#what-is-marauder)
+- [Can I buy a Marauder](#can-i-buy-a-marauder)
 - [Can I build my own Marauder](#can-i-build-my-own-marauder)
 - [I bought a Marauder and the screen is just black when I turn it on](#i-bought-a-marauder-and-the-screen-is-just-black-when-i-turn-it-on)
 - [class TFT_eSPI has no member named setTouch or getTouch](#class-tft_espi-has-no-member-named-settouch-or-gettouch)
@@ -19,6 +20,9 @@
 
 ## What is Marauder
 The ESP32 Marauder is a WiFi and Bluetooth analysis tool. It hosts a suite of capabilities for frame capture, device enumeration, and frame transmission. It is intended to serve as a portable device to stand in for physically larger traffic capturing tools and to provide captured data for post-op analysis.
+
+## Can I buy a Marauder
+Yes. We offer official hardware with the firmware preloaded at our [shop](https://www.justcallmekokollc.com)
 
 ## Can I build my own Marauder
 Yes, you can build your own Marauder. All you need is an ESP32 development board and a 2.8" ILI9341 TFT touch screen.
