@@ -8,4 +8,4 @@ This attack executes all available BLE attacks available within the Marauder fir
 This function is available for use via the [Marauder CLI](https://github.com/justcallmekoko/ESP32Marauder/wiki/cli). The following documentation describes command usage. The BT Spam All function can be stopped with [stopscan](https://github.com/justcallmekoko/ESP32Marauder/wiki/stopscan).
 
 ### Usage
-`btspamall`
+`blespam -t all`
