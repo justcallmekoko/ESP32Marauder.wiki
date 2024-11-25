@@ -8,4 +8,4 @@ Swiftpair spam creates BLE Swiftpair traffic sourcing from randomly generated MA
 This function is available for use via the [Marauder CLI](https://github.com/justcallmekoko/ESP32Marauder/wiki/cli). The following documentation describes command usage. The Swiftpair Spam function can be stopped with [stopscan](https://github.com/justcallmekoko/ESP32Marauder/wiki/stopscan).
 
 ### Usage
-`swiftpair`
+`blespam -t windows`
