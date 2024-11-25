@@ -7,4 +7,4 @@ Start anyone of the different types of Bluetooth sniffing. Using different switc
 #### Arguments
 | Argument | Required/Optional | Description |
 | -------- | ----------------- | ----------- |
-| `-t` | Optional| Specify sniffing for either Airtags or Flipper Zero |
+| `-t` | Optional| Specify sniffing for either [Airtags](airtag-sniff) or [Flipper Zero](flipper-sniff) |
