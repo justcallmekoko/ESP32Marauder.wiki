@@ -8,4 +8,4 @@ This vulnerability and exploit was discovered and developed by [ECTO-1A](https:/
 This function is available for use via the [Marauder CLI](https://github.com/justcallmekoko/ESP32Marauder/wiki/cli). The following documentation describes command usage. The Sour Apple function can be stopped with [stopscan](https://github.com/justcallmekoko/ESP32Marauder/wiki/stopscan).
 
 ### Usage
-`sourapple`
+`blespam -t apple`
