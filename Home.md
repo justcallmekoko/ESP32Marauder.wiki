@@ -20,4 +20,4 @@ If you are willing to show a little support, check out the following links:
 If you are interested in purchasing our official hardware with the ESP32 Marauder firmware ready to go out of the box, head over to our [store](https://www.justcallmekokollc.com).
 
 ## Introduction
-Don't know where to start? Check out [Getting Started](getting-started) or [Releases](https://github.com/justcallmekoko/ESP32Marauder/releases)
+### Don't know where to start? Check out [Getting Started](getting-started) or [Releases](https://github.com/justcallmekoko/ESP32Marauder/releases)
