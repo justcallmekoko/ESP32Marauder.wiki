@@ -23,7 +23,7 @@ The Flipper Zero features a GPIO header on the top edge of it's body. This heade
 The following documentation describes the steps necessary to install the ESP32 Marauder firmware on your ESP32 peripheral device as well as the applications necessary to prepare your Flipper Zero to interface with the Marauder firmware.
 
 ### Flipper Zero Preparation
-Install anyone of the following third part firmwares on your Flipper Zero. They come prebuilt with the [WiFi Marauder](https://github.com/0xchocolate/flipperzero-firmware-with-wifi-marauder-companion) app created by [0xchocolate](https://github.com/0xchocolate). This application allows you to control the Marauder firmware from your Flipper Zero user interface. Simply find the WiFi Marauder application in your Flipper Zero application directory and execute it with your ESP32 expansion plugged into your Flipper Zero.
+Install anyone of the following third party firmwares on your Flipper Zero. They come prebuilt with the [WiFi Marauder](https://github.com/0xchocolate/flipperzero-firmware-with-wifi-marauder-companion) app created by [0xchocolate](https://github.com/0xchocolate). This application allows you to control the Marauder firmware from your Flipper Zero user interface. Simply find the WiFi Marauder application in your Flipper Zero application directory and execute it with your ESP32 expansion plugged into your Flipper Zero.
 - [Momentum](https://momentum-fw.dev/update/) (**recommended**) 
 - [Unleashed](https://github.com/DarkFlippers/unleashed-firmware)
 - [Xtreme](https://github.com/ClaraCrazy/Flipper-Xtreme)
