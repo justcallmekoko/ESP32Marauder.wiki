@@ -6,7 +6,7 @@ If at any moment you need further guidance, consider joining the discord server.
 <a href="https://discord.com/servers/willstunforfood-776211399918878760"><img src="https://discordapp.com/api/guilds/776211399918878760/widget.png?style=banner4" alt="JustCallMeKoko Discord"></a>
 
 ## Table of Consonants
-- [Summary](#summary)
+- [Introduction](#introduction)
 - [WiFi Dev Board Enclosure](#wifi-dev-board-enclosure)
 - [Firmware Install Options](#firmware-install-options)
   - [Video Guide](#video-guide)
@@ -20,10 +20,8 @@ If at any moment you need further guidance, consider joining the discord server.
 - [More Videos](#more-videos)
 - [Next Steps](#next-steps)
 
-### Summary
-The Flipper Zero has the option to attach different peripherals to it's GPIO headers. One such option is the [ESP32-S2 Development Board](https://shop.flipperzero.one/products/wifi-devboard) which provides the Flipper Zero with the hardware required for WiFi capabilities. The Marauder firmware can be installed on the ESP32-S2 either via prebuilt firmware binary uploaded [over-the-air(OTA)](installing-firmware-via-ota) or via [configured source build and upload](installing-firmware-from-source). For either process, it will be assumed the connection between your PC and your WiFi dev board is "direct" i.e. you are not using the Flipper Zero USB-to-UART bridge. Once the install is complete however, you will be required to use the Flipper Zero USB-to-UART bridge.   
-
-It is recommended to use the **Flasher Script** option if you choose "Blue Pill" as this is the quickest and most direct method for installing the Marauder firmware on your WiFi Dev Board
+### Introduction
+The Flipper Zero features a GPIO header on the top edge of it's body. This header is able to accommodate many different peripheral devices including ESP32 modules and development boards. Because of it's many available protocols, the Flipper Zero is able to communicate directly with the ESP32 Marauder firmware when it is properly installed on a compatible ESP32 expansion board. All that is requires is to install the ESP32 Marauder firmware on a compatible ESP32 development board, install the necessary application files on your Flipper Zero, connect your ESP32 development board to the Flipper Zero, and begin using the Marauder firmware features.
 
 ### [WiFi Dev Board Enclosure](https://www.justcallmekokollc.com/product/flipper-zero-dev-board-enclosure/6?cp=true&sa=true&sbp=false&q=false)
 If you do not currently own a 3D printer and would like to purchase an enclosure for your WiFi Dev Board, I am currently selling them on our web store with multiple color and material options. If you are interested, check out the shop [here](https://www.justcallmekokollc.com/product/flipper-zero-dev-board-enclosure/6?cp=true&sa=true&sbp=false&q=false).
