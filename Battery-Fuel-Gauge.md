@@ -1,5 +1,5 @@
 # Battery Fuel Gauge
-A battery fuel gauge can be added to any ESP32 Marauder that features a screen with full UI and accessible GPIO for I2C connections. The battery fuel gauge is a firmware feature as well as a hardware feature and requires physical modification for any Marauder hardware which does not already come with the necessary components. If your Marauder does not display a battery percentage in the status bar, you will be required to perform this modification in order to access this feature.
+As of Marauder firmware v1.2.0, a battery fuel gauge can be added to any ESP32 Marauder that features a screen with full UI and accessible GPIO for I2C connections. The battery fuel gauge is a firmware feature as well as a hardware feature and requires physical modification for any Marauder hardware which does not already come with the necessary components. If your Marauder does not display a battery percentage in the status bar, you will be required to perform this modification in order to access this feature.
 
 ### Required Materials
 - [Adafruit MAX17048](https://www.adafruit.com/product/5580)
