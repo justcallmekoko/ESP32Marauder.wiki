@@ -21,6 +21,7 @@
   - [3D Printed Enclosure](3d-printed-enclosure)
   - [External Antenna Mod](external-antenna-mod)
   - [Disable Touch](disable-touch)
+  - [Battery Fuel Gauge](battery-fuel-gauge)
 - [Status Bar](status-bar)
 - [Commandline](cli)
   - [Headless Mode](headless-mode)
