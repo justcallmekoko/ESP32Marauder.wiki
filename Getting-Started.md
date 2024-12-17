@@ -10,6 +10,7 @@ The ESP32 Marauder firmware can be installed on a wide range of ESP32 hardware. 
     - [Using the Marauder GUI](applications)
     - [Marauder Settings](marauder-settings)
     - [GPS Modification/Wardriving?](gps-modification)
+    - [Battery Fuel Gauge](battery-fuel-gauge)
 - How to use ESP32 Marauder with Flipper Zero
     - [**Flipper Zero** Guide](flipper-zero)
     - [**BFFB** Guide](bffb-guide)
