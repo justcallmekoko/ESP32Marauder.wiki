@@ -10,27 +10,30 @@ There are several different versions of Marauder I have developed. Each Marauder
 - [Flipper Zero WiFi Dev Board Pro](#flipper-zero-wifi-dev-board-pro)
 
 ## Big Table of Features and stuff
-|                | v4 (OG)            | v6                 | v6.1               | Kit                | Mini               | Flipper            |
-| -------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ |
-| Display        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:                |
-| Touch          | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                |
-| Tactile Switch | :x:                | :x:                | :x:                | :x:                | :heavy_check_mark: | :x:                |
-| SD Card        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:(with mod) |
-| Battery        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:(with flipper) |
-| WiFi           | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Bluetooth      | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:                |
-| Command Line   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Packet Monitor | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                |
-| Onscreen Keybd | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                |
-| PMKID Capture  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Deauth         | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Raw Capture    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| AP Select      | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Manual SSID    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:(CLI Only) | :heavy_check_mark:(CLI Only) |
-| SD Update      | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:(with mod) |
-| Status LED     | :x:                | :x:                | :x:                | :x:                | :x:                | :heavy_check_mark: |
-| HID attacks    | :x:                | :x:                | :x:                | :x:                | :x:                | :x:                |
-| ESP8266 co-mcu | :x:                | :x:                | :x:                | :x:                | :x:                | :x:                |
+|                | v4 (OG)            | v6                 | v6.1               | Kit                | Mini               | Flipper                                | v7                 |
+| -------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | -------------------------------------- | ------------------ |
+| Display        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:                                    | :heavy_check_mark: |
+| Touch          | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                                    | :x:                |
+| Tactile Switch | :x:                | :x:                | :x:                | :x:                | :heavy_check_mark: | :x:                                    | :heavy_check_mark: |
+| SD Card        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:(with mod)           | :heavy_check_mark: |
+| Battery        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:(with flipper)       | :heavy_check_mark: |
+| WiFi           | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:                     | :heavy_check_mark: |
+| Bluetooth      | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:                                    | :heavy_check_mark: |
+| Command Line   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:                     | :heavy_check_mark: |
+| Packet Monitor | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                                    | :x:                |
+| Onscreen Keybd | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                                    | :x:                |
+| Joystick Keybd | :x:                | :x:                | :x:                | :x:                | :heavy_check_mark: | :x:                                    | :heavy_check_mark: |
+| PMKID Capture  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:                     | :heavy_check_mark: |
+| Deauth         | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:                     | :heavy_check_mark: |
+| Raw Capture    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:                     | :heavy_check_mark: |
+| AP Select      | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:                     | :heavy_check_mark: |
+| Manual SSID    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:(CLI Only)           | :heavy_check_mark: |
+| SD Update      | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:(with mod)           | :heavy_check_mark: |
+| Status LED     | :x:                | :x:                | :x:                | :x:                | :x:                | :heavy_check_mark:                     | :x:                |
+| HID attacks    | :x:                | :x:                | :x:                | :x:                | :x:                | :x:                                    | :x:                |
+| ESP8266 co-mcu | :x:                | :x:                | :x:                | :x:                | :x:                | :x:                                    | :x:                |
+| Onboard GPS    | :x:                | :x:                | :heavy_check_mark: | :x:                | :heavy_check_mark: | :x:                                    | :heavy_check_mark: |
+| Battery Monitor| :heavy_check_mark: (with mod)| :heavy_check_mark: (with mod)| :heavy_check_mark: (with mod)| :heavy_check_mark: (with mod)| :heavy_check_mark: (with mod)| :x: | :heavy_check_mark: |
 
 ## ESP32 Marauder v6
 Counter to what the name implies, this is the second official iteration of the ESP32 Marauder. The main differences between this iteration and its predecessor is its use of a push-in push-out micro SD card slot, single PCB design with the TFT fixed directly to the PCB, 18650 Battery holder, and an improved full enclosure. Aside from those aspects, the overall functionality of this version remains the same as the previous.  
