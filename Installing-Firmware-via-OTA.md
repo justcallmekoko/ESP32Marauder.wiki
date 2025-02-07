@@ -1,4 +1,6 @@
-# Installing Firmware via OTA
+## Installing Firmware via OTA
+
+# THIS IS DEPRECATED
 
 The original ESP32 Marauder firmware uses many libraries and a few IDF modifications. To avoid having to install and configure all of these libraries, this option allows the user to install a very basic firmware to the ESP32. This firmware will not involve any additional libraries or configurations and it will allow the user to install the precompiled Marauder binary via a web browser.
 
