@@ -43,3 +43,14 @@ The current sniffing channel can be adjusted by hitting the `+` or `-` buttons a
 This function can be exited by hitting the red X button at the top of the screen.
 
 All captured traffic will be saved to an attached SD card in a PCAP file.
+
+## For non-touch screen hardware
+The packet monitor will be a feed of frames picked up by the ESP32 Marauder. The displayed text will be color coded to indicate what type of frame it is.
+
+| Color   | Frame Type       |
+| ------- | ---------------- |
+| Green   | Beacon           |
+| Cyan    | Probe Request    |
+| Magenta | Misc. Management |
+| Red     | Deauthentication |
+| White   | Data             |
