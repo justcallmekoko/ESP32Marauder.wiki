@@ -1,0 +1,9 @@
+# Channel Analyzer
+Displays the real-time frame rate for all detected WiFi frames in range on an historical graph. This features is only available for non-touch enabled Marauder hardware such as the Mini, V7, M5Stick CPlus (2), Reverse Feather, etc. 
+
+Frame density is represented by vertical cyan lines which make up the graph data. The maximum value currently displayed on screen is represented by a horizontal green line. The average value of all values on screen is represented by a horizontal orange line. Changes in WiFi channels are delineated by a vertical red line placed on the graph at the time of the channel change.
+
+While the analyzer graph is displayed, the `UP` and `DOWN` buttons/switches may be used to increase or decrease the current channel.
+
+## Menu Path
+`WiFi`>`Sniffers`>`Channel Analyzer`
