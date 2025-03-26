@@ -5,5 +5,7 @@ Frame density is represented by vertical cyan lines which make up the graph data
 
 While the analyzer graph is displayed, the `UP` and `DOWN` buttons/switches may be used to increase or decrease the current channel.
 
+The analyzer can be exited with a center click of your menu buttons or touching the screen (for touch-enabled hardware).
+
 ## Menu Path
 `WiFi`>`Sniffers`>`Channel Analyzer`
