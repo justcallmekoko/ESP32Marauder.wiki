@@ -8,6 +8,7 @@ There are several different versions of Marauder I have developed. Each Marauder
 - [ESP32 Marauder Mini](#esp32-marauder-mini)
 - [ESP32 LDDB](#esp32-lddb)
 - [Flipper Zero WiFi Dev Board Pro](#flipper-zero-wifi-dev-board-pro)
+- [ESP32 Marauder v7](#esp32-marauder-v7)
 
 ## Big Table of Features and stuff
 |                | v4 (OG)            | v6                 | v6.1               | Kit                | Mini               | Flipper                                | v7                 |
@@ -50,9 +51,21 @@ It's a kit
 </p>
 
 ## ESP32 Marauder v6.1
+The ESP32 Marauder v6.1/v6.2 is an official full-sized Marauder end-user device, enabled with a touch-screen. It features on-board GPS, 18650 battery management, and an external 2.4ghz antenna with the option to mount an external GPS antenna as a replacement for the included patch antenna. The v6.X has a 2.8" ILI9341 TFT screen with touch controller, enabling the user to navigate the various functions with touch. The v6.X is fully controllable over Serial via the Marauder CLI.
+
+### Modifications
+
+
+#### Battery Fuel Gauge
 
 
 ## ESP32 Marauder Mini
+The ESP32 Marauder Mini is an official discrete-sized Marauder end-user device, enabled with a 5-way tactile switch. It features on-board GPS, LiPo battery management, and an external 2.4ghz antenna with the option to mount an external GPS antenna as a replacement for the included patch antenna. The Mini has a 1.44" ST7735 screen and a 5-way tactile switch, enabling the user to navigate the various functions with a joystick. The Mini is fully controllable over Serial via the Marauder CLI.
+
+### Modifications
+
+
+#### Battery Fuel Gauge
 
 
 ## ESP32 LDDB
@@ -60,4 +73,12 @@ It's a kit
 
 ## Flipper Zero WiFi Dev Board Pro
 
+
+### Modifications
+
+
+#### GPS
+
+
 ## ESP32 Marauder v7
+The ESP32 Marauder v7 is an official mid-sized Marauder end-user device, enabled with a 5-way tactile switch. It features on-board GPS, LiPo battery management, battery fuel gauge, and external 2.4ghz and GPS antennas. The v7 has a 2.4" ILI9341 screen and a 5-way tactile switch, enabling the user to navigate the various functions with a joystick. The v7 is fully controllable over Serial via the Marauder CLI.
