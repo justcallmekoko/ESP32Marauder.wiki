@@ -59,3 +59,5 @@ It's a kit
 
 
 ## Flipper Zero WiFi Dev Board Pro
+
+## ESP32 Marauder v7
