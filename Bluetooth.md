@@ -5,4 +5,5 @@
 The ESP32 Marauder's Bluetooth capabilities can be subcategorized into the following:
 
 - [Bluetooth Sniffers](bluetooth-sniffers)
+- [Bluetooth Attacks](bluetooth-attacks)
 - [Bluetooth General](bluetooth-general)
