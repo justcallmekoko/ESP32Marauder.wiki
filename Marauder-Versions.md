@@ -82,3 +82,18 @@ The ESP32 Marauder Mini is an official discrete-sized Marauder end-user device, 
 
 ## ESP32 Marauder v7
 The ESP32 Marauder v7 is an official mid-sized Marauder end-user device, enabled with a 5-way tactile switch. It features on-board GPS, LiPo battery management, battery fuel gauge, and external 2.4ghz and GPS antennas. The v7 has a 2.4" ILI9341 screen and a 5-way tactile switch, enabling the user to navigate the various functions with a joystick. The v7 is fully controllable over Serial via the Marauder CLI.
+
+##### Firmware Features
+The Marauder v7 supports all of the WiFi and Bluetooth functions created in the Marauder firmware. For a full list of features and their descriptions and usage, please see [Applications](applications) and [Workflow Examples](workflow-examples).
+
+##### Powering The Device
+The Marauder v7 can receive power from two sources; USB, and LiPo pack. USB power must be 5V. If using a LiPo battery, it must be a 3.7V 1S pack with a 2mm pitch 2-pin JST connector. Connect the LiPo pack to the on-board JST connector. **Ensure the polarity of the battery matches the marking on the Marauder v7 PCB.** With USB power and/or battery connected, toggle the power switch on the left side of the enclosure to the `ON` position. At this point, you should see the Marauder boot screen.
+
+##### External 2.4GHz Antenna
+The 2.4GHz antenna included with the Marauder v7 may be removed to reveal an SMA female connector. This connector will accept any 2.4GHz antenna with an SMA male connector. There is a marking on the enclosure under the antenna connector to indicate which antenna is to be placed.
+
+##### External GPS Antenna
+The GPS antenna included with the Marauder v7 may be removed to reveal an SMA female connector. This connector will accept any GPS/GNSS antenna with an SMA male connector. There is a marking on the enclosure under the antenna connector to indicate which antenna is to be placed.
+
+##### Battery Fuel Gauge
+Battery SOC is represented by a numerical value at the top right of the screen on the status bar
