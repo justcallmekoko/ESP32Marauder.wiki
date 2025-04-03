@@ -1,5 +1,5 @@
 # Spoof Airtag
-Spoof Airtag is able to replicate data captured during an [Airtag Sniff](airtag-sniff) and broadcast it as Bluetooth Low Energy advertisements. The data advertised is an exact copy of the data captured during the sniff session. Upon a refresh of the Airtag data, the data stored in memory by the Marauder firmware will no longer match the official data of the legitimate Airtag.
+Spoof Airtag is able to replicate data captured during an [Airtag Sniff](airtag-sniff) and broadcast it as Bluetooth Low Energy advertisements. The data advertised is an exact copy of the data captured during the sniff session. Upon a refresh of the Airtag data, the data stored in memory by the Marauder firmware will no longer match the official data of the legitimate Airtag. Use the following workflow documentation [Spoofing Airtags](spoofing-airtags).
 
 ## Menu Path
 `Bluetooth`>`Bluetooth Attacks`>`Spoof Airtag`
