@@ -6,4 +6,8 @@ WiFi attacks involve the active transmission of WiFi data from the ESP32 Maraude
  
 - [Beacon Spam List](beacon-spam-list)
 - [Beacon Spam Random](beacon-spam-random)
+- [Evil Portal](evil-portal)
 - [Rick Roll Beacon](rick-roll-beacon)
+- [Probe Request Flood](probe-request-flood)
+- [Deauth Flood](deauth-flood)
+- [AP Clone Spam](ap-clone-spam)
