@@ -8,3 +8,4 @@ WiFi General administration is used to configure the WiFi capabilities of the ES
 - [Select APs](select-aps)
 - [Select Stations](select-stations)
 - [Select EP HTML File](select-ep-html-file)
+- [Set MACs](set-macs)
