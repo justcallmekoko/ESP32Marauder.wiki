@@ -1,0 +1,2 @@
+# Set MACs
+Set MACs allows the user to set the MAC address of their Marauder's Access Point and Station WiFi interfaces. This allows the ESP32 to appear as a different device when performing client or server operations.
