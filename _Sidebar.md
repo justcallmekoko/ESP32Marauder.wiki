@@ -34,6 +34,7 @@
     - [evilportal](evilportal)
     - [gpsdata](gpsdata)
     - [help](help)
+    - [info](info)
     - [led](led)
     - [list](list)
     - [load](load-cmd)
