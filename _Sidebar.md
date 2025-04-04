@@ -83,6 +83,7 @@
       - [EAPOL PMKID Scan](eapol-pmkid-scan)
       - [Detect Pwnagotchi](detect-pwnagotchi)
       - [Scan APs](scan-aps)
+      - [Scan All](scan-all)
       - [Raw Sniff](raw-sniff)
       - [Scan Stations](scan-stations)
       - [Signal Monitor](signal-monitor)
