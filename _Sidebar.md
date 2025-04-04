@@ -109,6 +109,7 @@
       - [Select APs](select-aps)
       - [Select Stations](select-stations)
       - [Select EP HTML File](select-ep-html-file)
+      - [View AP Info](view-ap-info)
       - [Set MACs](set-macs)
   - [Bluetooth](bluetooth)
     - [Bluetooth Sniffers](bluetooth-sniffers)
