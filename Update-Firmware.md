@@ -36,7 +36,7 @@ You can use the web updater made by Spacehuhn to install/update the Marauder fir
 | -------- | -------------- |
 | v4 (OG) | `_old_hardware.bin` |
 | v6 | `_new_hardware.bin`/`_v6.bin` |
-| v6.1 | `_v6_1.bin` |
+| v6.1/v6.2 | `_v6_1.bin` |
 | v7 | `_v7.bin` |
 | Kit | `_kit.bin` |
 | Mini | `_mini.bin` |
@@ -45,5 +45,7 @@ You can use the web updater made by Spacehuhn to install/update the Marauder fir
 | LDDB/NodeMCU/Wemos | `_lddb.bin` |
 | Dev Board Pro | `_marauder_dev_board_pro.bin` |
 | BFFB | `_marauder_dev_board_pro.bin` |
+| ESP32-S2 Reverse Feather | `_rev_feather.bin` |
+| CYD 2432S028(R) | `_cyd_2432S028.bin` |
 
 4. Click program and wait. Once it says "To run the new firmware please reset your device", either hit the reset button or just flick the power switch off and back on
