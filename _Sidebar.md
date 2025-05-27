@@ -13,6 +13,7 @@
     - [Installing Firmware From Source](installing-firmware-from-source)
 - [Update Firmware](update-firmware)
 - [Hardware](hardware)
+  - [BFFB NRF24 Fix](bffb-nrf24-fix)
   - [GPS Modification](gps-modification)
   - [Dev Board Pro GPS Expansion](Dev-Board-Pro-GPS-Expansion-Installation)
   - [Antenna Options](antenna-options)
