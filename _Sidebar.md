@@ -11,7 +11,7 @@
   - Installing Firmware
     - [Installing Firmware via OTA](installing-firmware-via-ota)
     - [Installing Firmware From Source](installing-firmware-from-source)
-    - [ESP32-C5-DevKitC-1](esp32-c5-devkitc-1)
+    - [ESP32-C5-DevKitC-1](ESP32‐C5‐DevKitC‐1)
 - [Update Firmware](update-firmware)
 - [Hardware](hardware)
   - [BFFB NRF24 Fix](bffb-nrf24-fix)
