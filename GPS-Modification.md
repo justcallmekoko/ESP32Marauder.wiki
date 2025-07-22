@@ -45,6 +45,7 @@ Connect your GPS module VCC and GND to corresponding VCC and GND on your Maraude
 | Flipper Zero WiFi Dev Board | IO09 | IO21 |
 | WiFi Dev Board Pro | IO21 | IO17 |
 | CYD 2432S028(R) | IO27 | IO22 |
+| ESP32-C5-DevKit | IO14 | IO13 |
 
 Use a piece of strong double sided tape like from 3M to adhere the GPS module and antenna to a spot on the Marauder PCB/Enclosure.  
 <img src="https://github.com/justcallmekoko/ESP32Marauder/assets/25190487/26a104dc-784e-497f-ac4d-549ee1f2a831" width="400"> 
