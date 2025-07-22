@@ -7,4 +7,15 @@
 6. When the `Hardware reset` message appears on the screen, you may disconnect your ESP32-C5 device
 
 ## Next steps
+
+### GPS Connections
 - Check [GPS Modification](gps-modification)
+
+### SD Card Connections
+| SD Card | ESP32-C5 |
+| ------- | -------- |
+| MISO    | GPIO2    |
+| MOSI    | GPIO7    |
+| SCK     | GPIO6    |
+| CS      | GPIO10   |
+
