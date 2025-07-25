@@ -28,7 +28,7 @@ For the time being, `index.html` can only be provided via `/index.html` on the r
 You can find many different HTML files [here](https://github.com/bigbrodude6119/flipper-zero-evil-portal/tree/main/portals) in [bigbrodude6119](https://github.com/bigbrodude6119)'s EvilPortal repo. Once you have chosen your HTML file, rename it to `index.html` and place it in the root of your ESP32 SD card. If you wish to store multiple HTML files on your SD card, you can use the `sethtml` subcommand of `evilportal` to select a specific HTML file before starting the attack or when starting the attack. You may also use [Select EP HTML File](https://github.com/justcallmekoko/ESP32Marauder/wiki/select-ep-html-file) to select any of the HTML files on your SD card if you are using official Marauder hardware.
 
 ## Usage
-`evilportal [-c start [-w <html.html>]/sethtml <html.html>]`
+`evilportal [-c start [-w <html.html>]/sethtml <html.html>/setap <ap index>]`
 
 # Arguments
 | Arguments | Required/Optional | Description |
