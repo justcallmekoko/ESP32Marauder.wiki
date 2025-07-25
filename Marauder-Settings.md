@@ -8,3 +8,4 @@ The following table describes the settings available to the user.
 | `ForceProbe` | `bool` | Send deauthentication frames when access points are detected during [`sniffprobe`](sniffprobe) |
 | `SavePCAP`   | `bool` | Save captured WiFi data to PCAP files on an attached SD card |
 | `EnableLED`  | `bool` | Enable/Disable the status indicator LED included on specific hardware |
+| `EPDeauth`   | `bool` | Send deauthentication frames against any APs that are marked selected while executing Evil Portal |
