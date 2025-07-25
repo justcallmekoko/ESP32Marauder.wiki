@@ -35,7 +35,7 @@ You can find many different HTML files [here](https://github.com/bigbrodude6119/
 # Arguments
 | Arguments | Required/Optional | Description |
 | --------- | ----------------- | ----------- |
-| `-c` | Optional | Execute a command against the evil portal module <`start`/`sethtml`> |
+| `-c` | Optional | Execute a command against the evil portal module <`start`/`sethtml/setap`> |
 | `-w` | Optional | Specify an HTML file to use. Only used when using `-c start` |
 
 
@@ -43,3 +43,4 @@ You can find many different HTML files [here](https://github.com/bigbrodude6119/
 - `evilportal -c start`: Start evil portal with default `index.html` file as the HTML
 - `evilportal -c sethtml apple.html`: Set the active HTML as `apple.html`
 - `evilportal -c start -w CoxWifi.html`: Start evil portal with `CoxWifi.html` as the HTML
+- `evilportal -c setap <ap index>`: Set the ESSID of the rogue AP based off of your AP list at <index>
