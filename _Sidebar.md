@@ -38,6 +38,7 @@
     - [help](help)
     - [info](info)
     - [join](join)
+    - [karma](karma)
     - [led](led)
     - [list](list)
     - [load](load-cmd)
