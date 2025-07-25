@@ -103,6 +103,7 @@
       - [Probe Request Flood](probe-request-flood)
       - [Deauth Flood](deauth-flood)
       - [AP Clone Spam](ap-clone-spam)
+      - [Karma](karma)
     - [WiFi General](wifi-general)
       - [Add SSID](add-ssid)
       - [Generate SSIDs](generate-ssids)
