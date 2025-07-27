@@ -144,6 +144,7 @@
     - [Device Info](device-info)
     - [Settings](settings)
     - [GPS Data](gps-data)
+    - [GPS Tracker](gps-tracker)
   - [Reboot](reboot)
 - [Thanks](thanks)
 - [Countdown Page](countdown-page)
