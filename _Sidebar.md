@@ -105,6 +105,7 @@
       - [Deauth Flood](deauth-flood)
       - [AP Clone Spam](ap-clone-spam)
       - [Karma](karma)
+      - [Bad Msg](bad-msg)
     - [WiFi General](wifi-general)
       - [Add SSID](add-ssid)
       - [Generate SSIDs](generate-ssids)
