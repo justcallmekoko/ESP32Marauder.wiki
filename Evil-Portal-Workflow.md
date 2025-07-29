@@ -7,8 +7,11 @@ The following documentation describes the process for configuring and executing 
     - [Using Access Point List](#using-access-point-list)
     - [Using Configuration File](#using-configuration-file)
 
-## Important Note
+## Important Note 1
 As of v0.11.0 of the Marauder firmware, this attack will require an SD card to be attached directly to your ESP32. This may change in later versions, but for now you will be required to follow [these instructions](https://github.com/justcallmekoko/ESP32Marauder/wiki/flipper-zero#sd-card-modification) to ensure you have this capability.
+
+## Important Note 2
+If you have the EPDeauth setting enabled, any APs in your list marked as selected will be targeted for a deauthentication attack while Evil Portal is running. The goal being, if you are cloning an active access point as your Evil Portal AP, clients using the legitimate access points are deauthenticated and forced to use the Evil Portal AP. Additionally you can mark multiple APs as selected. This is particularly useful if you have a WLAN with 2.4ghz and 5ghz access points (Homenetwork-2-4 and Homenetwork-5). Both access points can be the subject of a deauthentication attack while you mimic one of them as your Evil Portal AP. This is mostly relevant for dual-band chips like the ESP32-C5.
 
 ## Prepare Your HTML
 1. Select an html file from [this page](https://github.com/bigbrodude6119/flipper-zero-evil-portal/tree/main/portals)
