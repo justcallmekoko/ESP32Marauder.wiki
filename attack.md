@@ -7,7 +7,7 @@ Transmit WiFi frames with specific target or broadcast
 #### Arguments
 | Argument | Required/Optional | Description |
 | -------- | ----------------- | ----------- |
-| `-t <type>` | Required | Specify the attack type: [`beacon`](#beacon), [`deauth`](#deauth), [`probe`](#probe), [`rickroll`](#rickroll) [`badmsg`](bad-msg)|
+| `-t <type>` | Required | Specify the attack type: [`beacon`](#beacon), [`deauth`](#deauth), [`probe`](#probe), [`rickroll`](#rickroll), [`badmsg`](bad-msg), [`sleep`](Association-Sleep-Attack)|
 | `-l/-r/-a` | Required (for [`beacon`](#beacon)) | Specify "list", "random", or "ap" attack for beacon spam |
 | `-s <src_mac>` | Optional | Specify a source MAC address for deauthentication attack |
 | `-d <dst_mac>` | Optional | Specify a destination MAC address for deauthentication attack |
