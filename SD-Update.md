@@ -4,23 +4,6 @@
 </p>
 
 1. Download the [latest release](https://github.com/justcallmekoko/ESP32Marauder/releases/latest) of the Marauder firmware
-
-| Hardware | Binary Version |
-| -------- | -------------- |
-| v4 (OG) | `_old_hardware.bin` |
-| v6 | `_new_hardware.bin`/`_v6.bin` |
-| v6.1/v6.2 | `_v6_1.bin` |
-| v7 | `_v7.bin` |
-| Kit | `_kit.bin` |
-| Mini | `_mini.bin` |
-| Flipper Zero | `_flipper.bin` |
-| MutliBoard S3 | `_multiboardS3.bin` |
-| LDDB/NodeMCU/Wemos | `_lddb.bin` |
-| Dev Board Pro | `_marauder_dev_board_pro.bin` |
-| BFFB | `_marauder_dev_board_pro.bin` |
-| ESP32-S2 Reverse Feather | `_rev_feather.bin` |
-| CYD 2432S028(R) | `_cyd_2432S028.bin` |
-
 2. Copy the bin file you downloaded to the root of an SD card
 3. Rename the bin file on the SD card to `update.bin`
 4. With Marauder powered off, insert the SD card into Marauder
