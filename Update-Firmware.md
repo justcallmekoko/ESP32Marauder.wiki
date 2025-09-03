@@ -47,5 +47,12 @@ You can use the web updater made by Spacehuhn to install/update the Marauder fir
 | BFFB | `_marauder_dev_board_pro.bin` |
 | ESP32-S2 Reverse Feather | `_rev_feather.bin` |
 | CYD 2432S028(R) | `_cyd_2432S028.bin` |
+| RL Phantom | `_cyd_2432S024_guition.bin` |
+| CYD 2432S028 2 USB | `_cyd_2432S028_2usb.bin` |
+| M5 Cardputer | `_m5cardputer.bin` (Available on M5 Burner) |
+| ESP32-C5 DevKit | [`_esp32c5_devkit.bin`]
+| AWOK V2/V3 screen (white usb) | `_v6_1.bin` |
+| AWOK V2 flipper (orange usb) | `_flipper.bin` |
+| AWOK V3 flipper (orange usb) | `_marauder_dev_board_pro.bin` |
 
 4. Click program and wait. Once it says "To run the new firmware please reset your device", either hit the reset button or just flick the power switch off and back on
