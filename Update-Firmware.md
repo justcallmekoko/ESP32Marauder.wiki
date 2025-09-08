@@ -8,7 +8,7 @@ You can use any of the following options to update your Flipper Zero WiFi Dev Bo
   - [FZEasyMarauderFlash](https://github.com/SkeletonMan03/FZEasyMarauderFlash)
   - [Spacehuhn Web Updater](#using-spacehuhn-web-updater)
 
-## ESP32 Marauder v4, v6, Kit, Mini, WiFi Dev Board Pro:
+## ESP32 Marauder v4, v6, v7, Kit, Mini, WiFi Dev Board Pro:
 You can use any of the following options to update your official ESP32 Marauder hardware:
   - [SD Card/CLI Update](https://github.com/justcallmekoko/ESP32Marauder/wiki/update) **(recommended)**
   - [FZEE Flasher](https://fzeeflasher.github.io/) (**also recommended**)
