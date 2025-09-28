@@ -6,6 +6,8 @@
 5. Once you see `Ready to flash these files to ESP32-C5? (y/N):`, enter `y` and allow the firmware to flash
 6. When the `Hardware reset` message appears on the screen, you may disconnect your ESP32-C5 device
 
+### [Installation Video](https://youtube.com/@nobultech?si=pNtT95DfZ-JN6xFx)
+
 ## Next steps
 
 ### GPS Connections
