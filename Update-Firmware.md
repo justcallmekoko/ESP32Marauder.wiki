@@ -49,6 +49,7 @@ You can use the web updater made by Spacehuhn to install/update the Marauder fir
 | CYD 2432S028(R) | `_cyd_2432S028.bin` |
 | RL Phantom | `_cyd_2432S024_guition.bin` |
 | CYD 2432S028 2 USB | `_cyd_2432S028_2usb.bin` |
+| CYD 3.5inch | `_cyd_3_5_inch.bin` |
 | M5 Cardputer | `_m5cardputer.bin` (Available on M5 Burner) |
 | ESP32-C5 DevKit | [`_esp32c5_devkit.bin`](https://github.com/justcallmekoko/ESP32Marauder/wiki/ESP32%E2%80%90C5%E2%80%90DevKitC%E2%80%901) |
 | AWOK V2/V3 screen (white usb) | `_v6_1.bin` |
