@@ -7,7 +7,7 @@ There are several different versions of Marauder I have developed. Each Marauder
 - [ESP32 Marauder v6.1](#esp32-marauder-v6-1)
 - [ESP32 Marauder Mini](#esp32-marauder-mini)
 - [ESP32 LDDB](#esp32-lddb)
-- [Flipper Zero WiFi Dev Board Pro](#flipper-zero-wifi-dev-board-pro)
+- [Dev Board Pro](marauder-dev-board-pro)
 - [Flipper Zero BFFB](bffb)
 - [ESP32 Marauder v7](#esp32-marauder-v7)
 
@@ -70,15 +70,6 @@ The ESP32 Marauder Mini is an official discrete-sized Marauder end-user device, 
 
 
 ## ESP32 LDDB
-
-
-## Flipper Zero WiFi Dev Board Pro
-
-
-### Modifications
-
-
-#### GPS
 
 
 ## ESP32 Marauder v7
