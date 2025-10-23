@@ -1,4 +1,4 @@
-# BFFB Guide
+# BFFB
 Hey this is it for now. More will come soon as questions come in but it's just Marauder firmware, and then some subghz modules which run 3rd part Flipper Zero apps.
 
 ## Antenna Placement
