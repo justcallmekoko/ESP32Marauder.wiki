@@ -20,7 +20,7 @@ On the left side of the front of the BFFB are the module switches. These switche
 The BFFB features an on-board status LED which serves as an indicator for operational modes. Blue for any scanning or sniffing operations and red for any transmission operations. The LED can be disabled in the [settings](https://github.com/justcallmekoko/ESP32Marauder/wiki/marauder-settings).
 
 ## Flipper Zero
-In order to use the BFFB, you will be required to use the [Marauder Companion App](https://github.com/0xchocolate/flipperzero-wifi-marauder/releases/tag/latest) on your Flipper Zero. This app provides you with an interface on your Flipper Zero to allow you to control the BFFB and its operations.
+In order to use the BFFB, you will be required to use the [Marauder Companion App](https://github.com/0xchocolate/flipperzero-wifi-marauder/releases) on your Flipper Zero. This app provides you with an interface on your Flipper Zero to allow you to control the BFFB and its operations.
 
 ## Updating Firmware
 Firmware for the ESP32 on the BFFB can be updated through USB via [FZEE Flasher](https://fzeeflasher.github.io/), Arduino IDE, through the GPIO pins via the ESP Flasher on the Flipper Zero using "Other WROOM", or via the [Micro SD card slot](https://github.com/justcallmekoko/ESP32Marauder/wiki/SD-Update). For more information regarding firmware updates, please see [Update Firmware](https://github.com/justcallmekoko/ESP32Marauder/wiki/update-firmware).
