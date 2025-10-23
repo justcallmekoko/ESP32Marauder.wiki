@@ -3,6 +3,7 @@
 - [FAQ](faq)
 - [Marauder Versions](marauder-versions)
   - [BFFB](bffb)
+  - [Dev Board Pro](marauder-dev-board-pro)
 - [Troubleshooting](troubleshooting)
 - [Getting Started](getting-started)
   - [Arduino IDE Setup](arduino-ide-setup)
