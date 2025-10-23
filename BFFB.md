@@ -16,6 +16,12 @@ In addition to the other modules, the BFFB features an Ebyte NRF24 modules capab
 ## Module Switches
 On the left side of the front of the BFFB are the module switches. These switches are used to switch between modules on the BFFB as more than one SPI module cannot be active at a time. The bottom switch is used to switch between NRF24 and ESP32. The top switch is to switch between 400MHz and 900MHz CC1101 modules. In order to access the CC1101 modules, the bottom switch must be in the ESP32 position. In order to use the ESP32 for Marauder, the switch must also be in the ESP32 position.
 
+## Status LED
+The BFFB features an on-board status LED which serves as an indicator for operational modes. Blue for any scanning or sniffing operations and red for any transmission operations. The LED can be disabled in the [settings](https://github.com/justcallmekoko/ESP32Marauder/wiki/marauder-settings).
+
+## Flipper Zero
+In order to use the BFFB, you will be required to use the [Marauder Companion App](https://github.com/0xchocolate/flipperzero-wifi-marauder/releases/tag/latest) on your Flipper Zero. This app provides you with an interface on your Flipper Zero to allow you to control the BFFB and its operations.
+
 ## Updating Firmware
 Firmware for the ESP32 on the BFFB can be updated through USB via [FZEE Flasher](https://fzeeflasher.github.io/), Arduino IDE, through the GPIO pins via the ESP Flasher on the Flipper Zero using "Other WROOM", or via the [Micro SD card slot](https://github.com/justcallmekoko/ESP32Marauder/wiki/SD-Update). For more information regarding firmware updates, please see [Update Firmware](https://github.com/justcallmekoko/ESP32Marauder/wiki/update-firmware).
 
