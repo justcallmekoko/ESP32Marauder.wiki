@@ -2,6 +2,7 @@
 - [About](about)
 - [FAQ](faq)
 - [Marauder Versions](marauder-versions)
+  - [BFFB](bffb)
 - [Troubleshooting](troubleshooting)
 - [Getting Started](getting-started)
   - [Arduino IDE Setup](arduino-ide-setup)
