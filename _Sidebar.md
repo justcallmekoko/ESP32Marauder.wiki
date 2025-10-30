@@ -137,6 +137,7 @@
       - [Bluetooth Sniffer](bluetooth-sniffer)
       - [Flipper Sniff](flipper-sniff)
       - [Airtag Sniff](airtag-sniff)
+      - [Airtag Monitor](airtag-monitor)
       - [Bluetooth Wardrive](bluetooth-wardrive)
       - [Bluetooth Wardrive Continuous](bluetooth-wardrive)
       - [Detect Card Skimmers](detect-card-skimmers)
