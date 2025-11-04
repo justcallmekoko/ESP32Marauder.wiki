@@ -44,8 +44,8 @@ Connect your GPS module VCC and GND to corresponding VCC and GND on your Maraude
 | Marauder Mini | IO21 | IO22 |
 | Flipper Zero WiFi Dev Board | IO09 | IO21 |
 | WiFi Dev Board Pro | IO21 | IO17 |
-| CYD 2432S028(R) | IO27 | IO22 |
-| CYD 2 USB       | IO27 | IO22 |
+| CYD 2432S028(R) | IO22 | IO27 |
+| CYD 2 USB       | IO22 | IO27 |
 | CYD 3.5inch     | IO21 | IO25 |
 | CYD GUITON      | IO21 | IO22 |
 | ESP32-C5-DevKit | IO14 | IO13 |
