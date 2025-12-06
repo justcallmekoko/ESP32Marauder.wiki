@@ -141,6 +141,8 @@
       - [Bluetooth Wardrive](bluetooth-wardrive)
       - [Bluetooth Wardrive Continuous](bluetooth-wardrive)
       - [Detect Card Skimmers](detect-card-skimmers)
+      - [Flock Sniff](flock-sniff)
+      - [Flock Wardrive](flock-wardrive)
     - [Bluetooth Attacks](bluetooth-attacks)
       - [Sour Apple](sour-apple)
       - [Swiftpair Spam](swiftpair-spam)
