@@ -1,0 +1,5 @@
+# SAE Commit Flood
+The SAE Commit Flood is a resource exhaustion attack which specifically targets authentication vulnerabilities in WPA3-enabled WiFi access points. During this attack, Marauder will craft SAE Commit frames addressed to a target access point. This forces the access point to perform complex calculations in order to generate responses. While the attack is being executed, the target access point will be unable to establish any new connections with other stations. Stations which are currently connected to the target access point will remain connected. Before an attack can be executed, you must first scan for access points and selected a target. For efficacy, only select one access point at a time. For more information, please refer to the following [documentation](https://github.com/user-attachments/files/24888368/iarc-2019-383-10apr19.pdf).
+
+## CLI Usage
+`attack -t sae`
