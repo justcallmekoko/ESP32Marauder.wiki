@@ -44,6 +44,7 @@
     - [led](led)
     - [list](list)
     - [load](load-cmd)
+    - [mactrack](mactrack)
     - [packetcount](packet-count)
     - [pingscan](pingscan)
     - [reboot](reboot-cmd)
@@ -99,6 +100,7 @@
       - [Signal Monitor](signal-monitor)
       - [Wardrive](wardrive)
       - [Station Wardrive](wardrive)
+      - [MAC Track](mactrack)
       - [SAE Commit](sniffsae)
     - Scanners
       - [Ping Scan](Ping-Scan)
