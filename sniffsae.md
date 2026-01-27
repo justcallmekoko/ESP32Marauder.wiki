@@ -1,4 +1,4 @@
-#Sniff SAE
+# Sniff SAE
 The SAE sniffer captures WiFi traffic and filters on SAE commit frames. These frames are responsible for authentication between WPA3-enabled devices. If no access points are selected on the Marauder, all channels will by cycled during the sniffing session. If access points are selected, only the channels of the selected access points will be cycled.
 
 ## Menu Path
