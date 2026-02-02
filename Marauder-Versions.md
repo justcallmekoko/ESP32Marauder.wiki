@@ -8,7 +8,6 @@ There are several different versions of Marauder I have developed. Each Marauder
 - [ESP32 LDDB](#esp32-lddb)
 - [Dev Board Pro](marauder-dev-board-pro)
 - [Flipper Zero BFFB](bffb)
-- [ESP32 Marauder v7](#esp32-marauder-v7)
 
 ## Big Table of Features and stuff
 |                | v4 (OG)            | v6                 | v6.1               | Kit                | Mini               | Flipper                                | v7                 |
