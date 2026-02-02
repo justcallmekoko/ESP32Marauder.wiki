@@ -4,6 +4,7 @@
 - [Marauder Versions](marauder-versions)
   - [BFFB](bffb)
   - [Dev Board Pro](marauder-dev-board-pro)
+  - [Marauder v4](marauder-v4)
 - [Troubleshooting](troubleshooting)
 - [Getting Started](getting-started)
   - [Arduino IDE Setup](arduino-ide-setup)
