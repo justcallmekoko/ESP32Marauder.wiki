@@ -6,7 +6,6 @@
   - [Dev Board Pro](marauder-dev-board-pro)
   - [Marauder v4](marauder-v4)
   - [Marauder v6](marauder-v6)
-- [Troubleshooting](troubleshooting)
 - [Getting Started](getting-started)
   - [Arduino IDE Setup](arduino-ide-setup)
   - DIY Platforms
