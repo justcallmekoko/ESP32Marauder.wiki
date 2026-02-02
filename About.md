@@ -39,6 +39,4 @@ If you would like to create your own ESP32 Marauder, check out [Getting Started]
 
 
 ## Stargazers over time
-*because I liked it on Xtreme*
 [![Stargazers over time](https://starchart.cc/justcallmekoko/ESP32Marauder.svg)](https://starchart.cc/justcallmekoko/ESP32Marauder)
-Hmmm...I wonder when the Flipper Zero came out.
