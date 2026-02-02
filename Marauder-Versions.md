@@ -37,27 +37,6 @@ There are several different versions of Marauder I have developed. Each Marauder
 | Onboard GPS    | :x:                | :x:                | :heavy_check_mark: | :x:                | :heavy_check_mark: | :x:                                    | :heavy_check_mark: |
 | Battery Monitor| :heavy_check_mark: (with mod)| :heavy_check_mark: (with mod)| :heavy_check_mark: (with mod)| :heavy_check_mark: (with mod)| :heavy_check_mark: (with mod)| :x: | :heavy_check_mark: |
 
-## ESP32 Marauder v6
-Counter to what the name implies, this is the second official iteration of the ESP32 Marauder. The main differences between this iteration and its predecessor is its use of a push-in push-out micro SD card slot, single PCB design with the TFT fixed directly to the PCB, 18650 Battery holder, and an improved full enclosure. Aside from those aspects, the overall functionality of this version remains the same as the previous.  
-
-<p align="left">
-  <img alt="ESP32 WROOM-32U" src="https://github.com/justcallmekoko/ESP32Marauder/blob/master/pictures/IMG_0426.JPG?raw=true" width="500">
-</p>
-
-
-## ESP32 Marauder Kit
-It's a kit
-<p align="left">
-  <img alt="ESP32 WROOM-32U" src="https://github.com/justcallmekoko/ESP32Marauder/blob/master/pictures/IMG_3491%20-%20Copy.jpg?raw=true" width="500">
-</p>
-
-## ESP32 Marauder v6.1
-The ESP32 Marauder v6.1/v6.2 is an official full-sized Marauder end-user device, enabled with a touch-screen. It features on-board GPS, 18650 battery management, and an external 2.4ghz antenna with the option to mount an external GPS antenna as a replacement for the included patch antenna. The v6.X has a 2.8" ILI9341 TFT screen with touch controller, enabling the user to navigate the various functions with touch. The v6.X is fully controllable over Serial via the Marauder CLI.
-
-### Modifications
-
-
-#### Battery Fuel Gauge
 
 
 ## ESP32 Marauder Mini
