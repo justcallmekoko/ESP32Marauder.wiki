@@ -2,9 +2,9 @@
 Start anyone of the different types of Bluetooth sniffing. Using different switch arguments, you can specify filters to use while sniffing. If you do not specify a filter, it will default to sniffing all Bluetooth devices.
 
 ## Usage
-`sniffbt [-t] <airtag/flipper>`
+`sniffbt [-t] <airtag/flipper/flock/meta>`
 
 #### Arguments
 | Argument | Required/Optional | Description |
 | -------- | ----------------- | ----------- |
-| `-t` | Optional| Specify sniffing for either [Airtags](airtag-sniff) or [Flipper Zero](flipper-sniff) |
+| `-t` | Optional| Specify sniffing for [Airtags](airtag-sniff), [Flipper Zero](flipper-sniff), [Flock](flock-sniff), or [Meta](meta-detect) |
