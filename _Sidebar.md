@@ -122,6 +122,8 @@
       - [Bad Msg](bad-msg)
       - [Sleep Attack](Association-Sleep-Attack)
       - [SAE Commit Flood](sae-commmit-flood)
+      - [Channel Switch](channel-switch)
+      - [Quiet Time](quiet-time)
     - [WiFi General](wifi-general)
       - [Add SSID](add-ssid)
       - [Generate SSIDs](generate-ssids)
