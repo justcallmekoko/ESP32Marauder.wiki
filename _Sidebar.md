@@ -152,6 +152,7 @@
       - [Detect Card Skimmers](detect-card-skimmers)
       - [Flock Sniff](flock-sniff)
       - [Flock Wardrive](flock-wardrive)
+      - [Meta Detect](meta-detect)
     - [Bluetooth Attacks](bluetooth-attacks)
       - [Sour Apple](sour-apple)
       - [Swiftpair Spam](swiftpair-spam)
