@@ -9,3 +9,4 @@ The following table describes the settings available to the user.
 | `SavePCAP`   | `bool` | `true`   | Save captured WiFi data to PCAP files on an attached SD card |
 | `EnableLED`  | `bool` | `true`   | Enable/Disable the status indicator LED included on specific hardware |
 | `EPDeauth`   | `bool` | `false`  | Send deauthentication frames against any APs that are marked selected while executing Evil Portal |
+| `ChanHop`    | `bool` | `false`  | Determine whether to automatically hop channels when performing sniffing functions |
