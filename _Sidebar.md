@@ -7,6 +7,7 @@
   - [Marauder v4](marauder-v4)
   - [Marauder v6](marauder-v6)
   - [Marauder v7](marauder-v7)
+  - [Marauder v8](marauder-v8)
 - [Getting Started](getting-started)
   - [Arduino IDE Setup](arduino-ide-setup)
   - DIY Platforms
