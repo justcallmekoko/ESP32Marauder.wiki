@@ -16,7 +16,7 @@ As of ESP32 Marauder firmware version 0.11.0, users can modify their Marauder ha
 <img border="0" src="https://wigle.net/bi/rP_pTNT9Hiwp+cB9UszVQg.png">
 </a>  
 
-Join **#wardriving** on [Wigle](https://wigle.net) and **KokosStripClub** (invite code: tSVeWpoHAkeT) on [WDGWars](https://wdgwars.pl)
+Join **#wardriving** on [Wigle](https://wigle.net) and **KokosStripClub** (invite code: **_mN01r0TAS8q**) on [WDGWars](https://wdgwars.pl)
 
 ## Introduction
 Start Wardriving with this modification  
