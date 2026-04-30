@@ -39,8 +39,10 @@ You can use the web updater made by Spacehuhn to install/update the Marauder fir
 | v6 | `_new_hardware.bin`/`_v6.bin` |
 | v6.1/v6.2 | `_v6_1.bin` |
 | v7 | `_v7.bin` |
+| v8 | `_v8.bin |
 | Kit | `_kit.bin` |
 | Mini | `_mini.bin` |
+| Mini v3 (C5 Edition) | `_mini_v3.bin` |
 | Flipper Zero | `_flipper.bin` |
 | MutliBoard S3 | `_multiboardS3.bin` |
 | LDDB/NodeMCU/Wemos | `_lddb.bin` |
@@ -50,8 +52,8 @@ You can use the web updater made by Spacehuhn to install/update the Marauder fir
 | CYD 2432S028(R) | `_cyd_2432S028.bin` |
 | RL Phantom | `_cyd_2432S024_guition.bin` |
 | CYD 2432S028 2 USB | `_cyd_2432S028_2usb.bin` |
-| CYD 3.5inch | `_cyd_3_5_inch.bin` |
 | M5 Cardputer | `_m5cardputer.bin` (Available on M5 Burner) |
+| M5 Cardputer ADV | `_m5cardputer_adv.bin` |
 | ESP32-C5 DevKit | [`_esp32c5_devkit.bin`](https://github.com/justcallmekoko/ESP32Marauder/wiki/ESP32%E2%80%90C5%E2%80%90DevKitC%E2%80%901) |
 | AWOK V2/V3 screen (white usb) | `_v6_1.bin` |
 | AWOK V2 flipper (orange usb) | `_flipper.bin` |
