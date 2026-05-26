@@ -2,6 +2,10 @@ Welcome to the ESP32 Marauder Wiki.
 I hope you enjoy the project and find this documentation helpful.  
 Be sure to check out [Thanks](thanks).
 
+## Store
+
+If you are interested in purchasing our official hardware with the ESP32 Marauder firmware ready to go out of the box, head over to our [store](https://www.justcallmekokollc.com). If you purchase a "Marauder" from anywhere else, it is not official hardware and not supported by us.
+
 ## Socials 
 
 If you would like to chat with me and the rest of the community directly,  
@@ -14,10 +18,6 @@ If you are willing to show a little support, check out the following links:
 - [Instagram](https://www.instagram.com/just.call.me.koko/?hl=en)
 - [YouTube](https://www.youtube.com/justcallmekoko)
 - [Patreon](https://www.patreon.com/justcallmekoko)
-
-## Store
-
-If you are interested in purchasing our official hardware with the ESP32 Marauder firmware ready to go out of the box, head over to our [store](https://www.justcallmekokollc.com).
 
 ## Introduction
 ### Don't know where to start? Check out [Getting Started](getting-started) or [Releases](https://github.com/justcallmekoko/ESP32Marauder/releases)
