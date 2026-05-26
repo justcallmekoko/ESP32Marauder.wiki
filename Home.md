@@ -4,7 +4,7 @@ Be sure to check out [Thanks](thanks).
 
 ## Store
 
-If you are interested in purchasing our official hardware with the ESP32 Marauder firmware ready to go out of the box, head over to our [store](https://www.justcallmekokollc.com). If you purchase a "Marauder" from anywhere else, it is not official hardware and not supported by us.
+**If you are interested in purchasing our official hardware with the ESP32 Marauder firmware ready to go out of the box, head over to our [store](https://www.justcallmekokollc.com). If you purchase a "Marauder" from anywhere else, it is not official hardware and not supported by us.**
 
 ## Socials 
 
