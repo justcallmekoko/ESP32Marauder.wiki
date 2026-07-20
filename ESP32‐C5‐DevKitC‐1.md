@@ -1,3 +1,5 @@
+# Don't buy fake hardware. It's a cash grab and it's trash. If it's not from [JustCallMeKoko LLC](https://justcallmekokollc.com), [AWOK Dynamics](https://awokdynamics.com), [RabbitLabs](https://rabbit-labs.com/), or DIY, don't expect much from your 3rd party vendor.
+
 ## Install Firmware
 1. Clone this repo
 2. In your workstation CLI, navigate to the `C5_Py_Flasher` directory
