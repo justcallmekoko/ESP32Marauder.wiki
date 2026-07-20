@@ -1,4 +1,5 @@
 # Update Firmware
+# Don't buy fake hardware. It's a cash grab and it's trash. If it's not from [JustCallMeKoko LLC](https://justcallmekokollc.com), [AWOK Dynamics](https://awokdynamics.com), [RabbitLabs](https://rabbit-labs.com/), or DIY, don't expect much from your 3rd party vendor.
 
 ## Flipper Zero WiFi Dev Board, ESP32 Wemos D1 Mini Adapter
 You can use any of the following options to update your Flipper Zero WiFi Dev Board Marauder firmware:
