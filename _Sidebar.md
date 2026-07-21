@@ -84,6 +84,7 @@
     - [Evil Portal Workflow](evil-portal-workflow)
     - [Spoofing Airtags](spoofing-airtags)
 - [Marauder Settings](marauder-settings)
+- [Wardriving Direct Upload](wardriving-direct-upload)
 - [Applications](applications)
   - [WiFi](wifi)
     - [WiFi Sniffers](wifi-sniffers)
