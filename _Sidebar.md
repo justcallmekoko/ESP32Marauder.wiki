@@ -162,6 +162,7 @@
       - [Flipper BLE Spam](flipper-ble-spam)
       - [BT Spam All](bt-spam-all)
       - [Spoof Airtag](spoof-airtag)
+      - [FindMy Sound](findmy-sound)
   - [Device](device)
     - [Update Firmware](update-firmware)
       - [Web Update](web-update)
