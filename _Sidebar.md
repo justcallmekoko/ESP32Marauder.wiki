@@ -40,6 +40,7 @@
     - [channel](channel)
     - [clearlist](clearlist)
     - [evilportal](evilportal)
+    - [findmy](findmy-sound)
     - [gpsdata](gpsdata)
     - [help](help)
     - [info](info)
