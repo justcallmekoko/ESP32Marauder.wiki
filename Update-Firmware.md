@@ -4,7 +4,8 @@ If I didn't list your store above and you believe I should, DM me. We'll chat.
 
 ## Flipper Zero WiFi Dev Board, ESP32 Wemos D1 Mini Adapter
 You can use any of the following options to update your Flipper Zero WiFi Dev Board Marauder firmware:
-  - [SD Card/CLI Update](https://github.com/justcallmekoko/ESP32Marauder/wiki/update) **(recommended)**
+  - [JCMK Marauder Installer](https://justcallmekoko.github.io/MarauderInstaller/) **(RECOMMENDED)**
+  - [SD Card/CLI Update](https://github.com/justcallmekoko/ESP32Marauder/wiki/update) **(also recommended)**
   - [ESP Terminator](https://espterminator.com/) **(also recommended**)
   - [FZEE Flasher](https://fzeeflasher.github.io/)
   - [FZEasyMarauderFlash](https://github.com/SkeletonMan03/FZEasyMarauderFlash)
@@ -12,6 +13,7 @@ You can use any of the following options to update your Flipper Zero WiFi Dev Bo
 
 ## ESP32 Marauder v4, v6, v7, Kit, Mini, WiFi Dev Board Pro:
 You can use any of the following options to update your official ESP32 Marauder hardware:
+  - [JCMK Marauder Installer](https://justcallmekoko.github.io/MarauderInstaller/) **(RECOMMENDED)**
   - [SD Card/CLI Update](https://github.com/justcallmekoko/ESP32Marauder/wiki/update) **(recommended)**
   - [ESP Terminator](https://espterminator.com/) **(also recommended**)
   - [FZEE Flasher](https://fzeeflasher.github.io/)
