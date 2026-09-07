@@ -1,6 +1,8 @@
 # Marauder Versions
 There are several different versions of Marauder I have developed. Each Marauder has its own range of capabilities, some better than others. The following list describes each official version of the ESP32 Marauder.  
 
+For firmware changes currently planned for the next release, see [v1.16.0 Changes](version-1.16.0).
+
 - [ESP32 Marauder v4](marauder-v4)
 - [ESP32 Marauder v6](marauder-v6)
 - [ESP32 Marauder Mini](#esp32-marauder-mini)

@@ -3,6 +3,7 @@ The ESP32 Marauder has many applications separated into subcategories. If you ha
 
 - [WiFi](wifi)
 - [Bluetooth](bluetooth)
+- [Recon](recon)
 - [GPS](gps)
 - [Device](device)
 - [Reboot](reboot)

@@ -8,6 +8,12 @@
 5. Once you see `Ready to flash these files to ESP32-C5? (y/N):`, enter `y` and allow the firmware to flash
 6. When the `Hardware reset` message appears on the screen, you may disconnect your ESP32-C5 device
 
+### v1.16.0 Partition Layout
+
+The 8 MB ESP32-C5 build uses the Arduino `default_8MB` partition layout beginning with v1.16.0 development. When using a custom-bin flasher, select ESP32-C5 and the 8 MB default partition option. Application-only binaries are flashed at `0x10000`.
+
+Do not substitute the older `min_spiffs` layout or flash an application-only binary at the bootloader offset. Existing devices should use the matching update workflow for their installed partition table.
+
 ### 3V3 Jumper
 - For the C5 Flipper Zero Adapter, do not remove the 3V3 jumper
 
@@ -25,4 +31,3 @@
 | MOSI    | GPIO7    |
 | SCK     | GPIO6    |
 | CS      | GPIO10   |
-

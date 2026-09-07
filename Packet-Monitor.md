@@ -54,3 +54,9 @@ The packet monitor will be a feed of frames picked up by the ESP32 Marauder. The
 | Magenta | Misc. Management |
 | Red     | Deauthentication |
 | White   | Data             |
+
+## Mini v3 and Cardputer Dashboard
+
+Beginning with v1.16.0, Mini v3, M5Cardputer, and M5Cardputer ADV use a compact graphical dashboard instead of the text-only feed. The display includes live packet counters and stacked traffic graphs while retaining channel and exit controls appropriate for the device.
+
+The graph separates the captured traffic classes so changes in beacon, probe-request, deauthentication/disassociation, and other traffic are easier to see without leaving Packet Monitor.

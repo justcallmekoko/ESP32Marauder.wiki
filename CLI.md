@@ -7,7 +7,9 @@ If you would like to see examples of how these commands are used in a workflow, 
 Here are the currently supported commands:
 - General admin commands
   - [reboot](reboot-cmd)
+  - [SPIFFS backup and restore](spiffs-backup-and-restore)
 - WiFi Scanning/Sniffing
+  - [recon](recon)
   - [scanap](scanap)
   - [scansta](scansta)
   - [sniffbeacon](sniffbeacon)

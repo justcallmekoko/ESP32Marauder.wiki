@@ -7,3 +7,5 @@ The following options are available to use against the ESP32 Marauder:
 
 - [Update Firmware](update-firmware)
 - [Device Info](device-info)
+- [SPIFFS Backup and Restore](spiffs-backup-and-restore)
+- [SD File Browser](sd-file-browser)

@@ -11,3 +11,9 @@
     - `update -s` if you are using CLI/Flipper Zero
 6. Click `Yes` to confirm the update
     - Marauder will automatically reboot once the update has been applied
+
+## Firmware Validation
+
+Beginning with v1.16.0, Marauder reads embedded firmware metadata before starting an SD update. The update is rejected when the binary is malformed or identifies a different hardware target. This prevents an incompatible image from being accepted through the normal SD update workflow.
+
+This check does not make arbitrary firmware trustworthy. Download release binaries from the official [ESP32Marauder releases](https://github.com/justcallmekoko/ESP32Marauder/releases) and verify any published checksum before copying the file to the SD card.

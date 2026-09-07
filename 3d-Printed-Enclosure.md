@@ -18,3 +18,7 @@ How to do the thing:
 3. Lower the Marauder into the body of the enclosure and ensure the battery sits within the trench in the center of the body
 4. Fasten the face plate to the body using 4 M2.5x10 hex screws.
     - The top of the screws should be flush with the surface of the face plate
+
+## LowKey C5 Adapter Enclosure
+
+The v1.16.0 source tree also includes front and back STL files for the LowKey C5 adapter enclosure under [`mechanical/C5 Adapter`](https://github.com/justcallmekoko/ESP32Marauder/tree/develop/mechanical/C5%20Adapter).
