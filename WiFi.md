@@ -1,9 +1,11 @@
-# WiFi
-<p align="left">
-  <img alt="ESP32 WROOM-32U" src="https://github.com/justcallmekoko/ESP32Marauder/blob/master/pictures/icons/wifi_22.bmp?raw=true" width="100">
-</p>
-The ESP32 Marauder's WiFi capabilities can be subcategorized into the following:  
+# Wi-Fi
 
-- [WiFi Sniffers](wifi-sniffers)
-- [WiFi Attacks](wifi-attacks)
-- [WiFi General](wifi-general)
+The Wi-Fi menu is organized by task:
+
+- [Sniffers](wifi-sniffers) — observe, capture, count, and locate radio activity
+- [Scanners](wifi-scanners) — discover services and hosts after joining an authorized network
+- [Wardriving](wardrive) — create GPS-tagged AP or station logs and upload saved sessions
+- [Attacks](wifi-attacks) — active frame-transmission tools for authorized testing
+- [General](wifi-general) — manage targets, SSIDs, profiles, MAC addresses, and Evil Portal content
+
+ESP32-C5 dual-band targets can work across supported 2.4 GHz and 5 GHz channels. Other targets remain 2.4 GHz only. See [Supported Hardware](supported-hardware).

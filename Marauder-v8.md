@@ -1,20 +1,29 @@
 # Marauder v8
-The Marauder v8 is the first in the line of standalone Marauder hardware offering dual-band WiFi and Bluetooth analysis capabilities with a full user interface controlled via touch display. Included in the hardware is a full power management system which supplies power to the touch display, ESP32 MCU, and battery management circuit
 
-## Marauder
-With the onboard ESP32 and Micro SD card slot, users can run the Marauder firmware which allows them access to WiFi and Bluetooth analysis capabilities. For additional information regarding the features of the Marauder firmware, please read the rest of the project wiki. The Marauder v8 uses the `_v8` distribution of the Marauder firmware. This is relevant when it comes time to update the firmware.
+Marauder v8 is the official full-size dual-band generation. It combines the touch-driven Marauder interface with ESP32-C5 2.4/5 GHz Wi-Fi, Bluetooth Low Energy, SD storage, GPS, and serial CLI.
 
-## Battery
-This unit includes integrated battery management hardware which accommodates fitment and charging for a 3.7V 18650 flat-top Lion battery.
+## Hardware
 
-## Touch Display
-This unit features a 2.8" ILI9341 Touch display. The menu and various function of the Marauder firmware may be navigated using screen presses. The main menu features a virtual three button system split into thirds. The top third of the display acts as the UP button. The center third acts as the SELECT button. The lower third acts as the DOWN button. Use the UP and DOWN buttons to highlight the desired menu option and the SELECT button to select it.
+- ESP32-C5 with 2.4 GHz and 5 GHz Wi-Fi
+- Bluetooth Low Energy
+- 2.8-inch ILI9341 touch display
+- MicroSD storage
+- Integrated GPS
+- 18650 flat-top battery support, charging, and battery gauge
+- External Wi-Fi antenna connection and optional external GPS antenna installation
 
-## GPS
-The integrated GPS offers location data which may be used for wardriving, marking points of interest, or other various location data logging needs.
+## Firmware
 
-## Updating Firmware
-Firmware for the Marauder v8 can be updated through through the USB port via [C5 Flasher](https://github.com/justcallmekoko/ESP32Marauder/tree/master/C5_Py_Flasher), Arduino IDE, or via the [SD card slot](https://github.com/justcallmekoko/ESP32Marauder/wiki/SD-Update). For more information regarding firmware updates, please see [Update Firmware](https://github.com/justcallmekoko/ESP32Marauder/wiki/update-firmware).
+Use the protected release asset ending in `_v8.bin`. V8 is not interchangeable with the public ESP32-C5 DevKit or Pancake binaries.
 
-## Antenna Upgrades
-The WiFi and GPS antennas may be upgraded. The WiFi antenna connection that ships with the Marauder v8 expects an SMA connection however this can be modified by using a different antenna cable. To upgrade the GPS antenna, you must disconnect the included ceramic GPS antenna that is connect to the PCB. The Marauder v8 enclosure has a mounting hole in the top wall which allows for an SMA bulkhead adapter to be installed. This may be used to install an SMA GPS antenna.
+## Flash Layout
+
+V8 uses the ESP32-C5 8 MB `default_8MB` layout with the application at `0x10000`. If the current partition layout is unknown, perform one complete installation with the correct catalog target before applying application-only updates.
+
+## Updating
+
+Use the [JCMK Marauder Installer](https://justcallmekoko.github.io/MarauderInstaller/) and select **Marauder v8**, or follow [Update Firmware](update-firmware) with `_v8.bin`.
+
+## Antennas
+
+Use an antenna appropriate for the bands you intend to operate. The installed Wi-Fi path uses an external connector. The enclosure also supports an external GPS antenna arrangement when the internal ceramic antenna is disconnected and a suitable bulkhead/pigtail is installed.

@@ -1,7 +1,16 @@
-# Hardware
-The following pages describe the stock hardware and modifications to be made
+# Hardware Guides
 
+- [Official Marauder Hardware](marauder-versions)
+- [Supported Hardware and Firmware Targets](supported-hardware)
 - [Antenna Options](antenna-options)
-- [IC Connections](ic-connections)
+- [GPS Modification](gps-modification)
+- [Dev Board Pro GPS Expansion](dev-board-pro-gps-expansion-installation)
 - [Battery](battery)
-- [3D Printed Enclosure](3d-printed-enclosure)
+- [Battery Fuel Gauge](battery-fuel-gauge)
+- [IC Connections](ic-connections)
+- [3D Printed Enclosures](3d-printed-enclosure)
+- [External Antenna Modification](external-antenna-mod)
+- [Disable Touch](disable-touch)
+- [BFFB nRF24 Fix](bffb-nrf24-fix)
+
+Before performing a modification, confirm the PCB revision and preserve a known-good firmware/flash recovery path.

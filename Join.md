@@ -1,17 +1,24 @@
-# Join WiFi
-Allows the user to join their device to an existing WiFi network for further network operations
+# Join WiFi and Saved Profiles
 
-## Menu Path
-`WiFi`>`General`>`Join WiFi`
+Join WiFi connects Marauder to an authorized network for network scanners and direct wardrive upload.
 
-## CLI
-This function is available for use via the [Marauder CLI](https://github.com/justcallmekoko/ESP32Marauder/wiki/cli). The following documentation describes command usage.
+### Menu Path
 
-## Usage
-```join -a <ap_index> -p <password>```
+`WiFi` > `General` > `Join WiFi`
 
-#### Arguments
-| Argument | Required/Optional | Description |
-| -------- | ----------------- | ----------- |
-| `-a` | Required | Specify the index of the access point you want to join |
-| `-p` | Required | The password of the access point |
+Scan for APs first, select the desired network, then enter its password. Beginning with v1.17.0, Marauder stores multiple profiles instead of a single credential pair. The saved-network menu can view, replace, and delete profiles.
+
+When an automatic connection is needed, Marauder scans first and prioritizes a saved network that is currently visible. If none is visible, it falls back through the remaining saved profiles.
+
+### CLI
+
+```text
+join -a <ap_index> -p <password>
+```
+
+| Argument | Required | Description |
+| --- | --- | --- |
+| `-a` | Yes | AP index from the current scan list |
+| `-p` | Yes | Network password |
+
+Stored credentials are sensitive. Remove profiles before transferring or disposing of a device, and avoid exposing serial output while entering credentials.

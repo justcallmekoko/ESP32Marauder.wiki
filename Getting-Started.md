@@ -1,31 +1,37 @@
 # Getting Started
-The ESP32 Marauder firmware can be installed on a wide range of ESP32 hardware. In this repository, you will find precompiled binaries for a few specific pieces of hardware. If your hardware is not found or none of the binaries are compatible with your hardware setup, you will likely need to build the Marauder firmware from source. This page will point you in the right direction whether you're looking to build your own Marauder, install the firmware on existing hardware, or build the project from source. Please use the table below to figure out where you need to go.
 
-## Choose Your Path
+## 1. Identify Your Hardware
 
-### Main Stuff
-- Already have an ESP32 Marauder and want to know **how to use it**?
-    - [Marauder Hardware Explained](marauder-versions)
-    - [Using the Marauder CLI](cli)
-    - [ALL OF THE MARAUDER FUNCTIONS](applications)
-    - [Marauder Settings](marauder-settings)
-    - [GPS Modification/Wardriving?](gps-modification)
-    - [Battery Fuel Gauge](battery-fuel-gauge)
-- How to use ESP32 Marauder with Flipper Zero
-    - [**Flipper Zero** Guide](flipper-zero)
-    - [Dev Board Pro](marauder-dev-board-pro)
-    - [**BFFB** Guide](bffb)
-- Want to **update** your Marauder firmware to a new version?
-    - [Updating Marauder Firmware](update-firmware)
-- Want to try the latest, greatest, and possibly broken builds?
-    - Try our [Nightly Build](https://github.com/justcallmekoko/ESP32Marauder/releases/tag/nightly)
+Do not choose firmware by processor family alone. Find the exact device in [Supported Hardware and Firmware Targets](supported-hardware), then use the listed binary suffix. Closely related devices may use different displays, buttons, storage wiring, flash sizes, or partition layouts.
 
-### Side Stuff
-- Curious how the Marauder is built and you want to try it yourself?
-    - [Build A Marauder](hardware)
-- You purchased an [ESP32 Wemos D1 Mini Adapter](https://www.tindie.com/products/justcallmekoko/flipper-zero-esp32-wemos-d1-mini-adapter/) and need to install the firmware?
-    - [Updating Marauder Firmware](update-firmware)
-- Received and ESP32 Marauder Kit from my shop and want to put it together?
-    - [Assembling ESP32 Marauder Kit](esp32-marauder-kit)
-- Want to build your own custom firmware?
-    - [Building Firmware From Source](installing-firmware-from-source)
+If you purchased official JustCallMeKoko hardware, start with its page under [Official Marauder Hardware](marauder-versions).
+
+## 2. Install or Update Firmware
+
+The [JCMK Marauder Installer](https://justcallmekoko.github.io/MarauderInstaller/) is the recommended installation path for supported hardware. See [Update Firmware](update-firmware) for alternatives, binary selection, C5 partition requirements, SD updates, and source builds.
+
+When moving a device to a different partition layout, perform one complete installation with the correct bootloader and partition table before using application-only update files.
+
+## 3. Learn the Interface
+
+- Display-equipped hardware: [Menu Navigation](menu-navigation) and [Applications](applications)
+- Headless or serial-controlled hardware: [Command Line Interface](cli)
+- Flipper Zero expansion boards: [Flipper Zero Guide](flipper-zero)
+- Device preferences: [Marauder Settings](marauder-settings)
+
+## 4. Add Storage or GPS When Supported
+
+An SD card enables PCAP capture, wardrive logs, Recon mission data, GPX tracks, SPIFFS backup/restore, SD firmware updates, and direct-upload workflows. GPS-enabled hardware can use [GPS Data](gps-data), [GPS Tracker](gps-tracker), wardriving, POI logging, and geofences. See [GPS Modification](gps-modification) for supported external wiring.
+
+## 5. Choose a Workflow
+
+- Survey and preserve Wi-Fi/BLE observations: [Recon](recon)
+- Capture packets for later analysis: [Wi-Fi Sniffers](wifi-sniffers)
+- Map access points or stations: [Wardrive](wardrive)
+- Locate a transmitter by signal strength: [Fox Hunt](fox-hunt)
+- Track a route independently of radio observations: [GPS Tracker](gps-tracker)
+- Operate from scripts or a companion device: [CLI](cli)
+
+## Before You Ask for Help
+
+Record the hardware name, selected binary suffix, installed firmware version, installation method, serial output, and exact behavior. Then check [FAQ](faq) and [Troubleshooting](troubleshooting).

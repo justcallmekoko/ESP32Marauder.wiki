@@ -1,52 +1,32 @@
-# Marauder Versions
-There are several different versions of Marauder I have developed. Each Marauder has its own range of capabilities, some better than others. The following list describes each official version of the ESP32 Marauder.  
+# Official Marauder Hardware
 
-For firmware changes currently planned for the next release, see [v1.16.0 Changes](version-1.16.0).
+These pages document the official JustCallMeKoko hardware families. They are intended to be the stable support reference for owners and for products offered through the [JustCallMeKoko shop](https://www.justcallmekokollc.com).
 
-- [ESP32 Marauder v4](marauder-v4)
-- [ESP32 Marauder v6](marauder-v6)
-- [ESP32 Marauder Mini](#esp32-marauder-mini)
-- [ESP32 Marauder v7](marauder-v7)
-- [ESP32 Marauder v8](marauder-v8)
-- [ESP32 LDDB](#esp32-lddb)
-- [Dev Board Pro](marauder-dev-board-pro)
-- [Flipper Zero BFFB](bffb)
+For every precompiled community and development-board target, see [Supported Hardware and Firmware Targets](supported-hardware).
 
-## Big Table of Features and stuff
-|                | v4 (OG)            | v6                 | v6.1               | Kit                | Mini               | Flipper                                | v7                 | C5 Adapter                 |
-| -------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | -------------------------------------- | ------------------ | -------------------------- |
-| Display        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:                                    | :heavy_check_mark: | :x:                        |
-| Touch          | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                                    | :x:                | :x:                        |
-| Tactile Switch | :x:                | :x:                | :x:                | :x:                | :heavy_check_mark: | :x:                                    | :heavy_check_mark: | :x:                        |
-| SD Card        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:(with mod)           | :heavy_check_mark: | :heavy_check_mark:         |
-| Battery        | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:(with flipper)       | :heavy_check_mark: | :heavy_check_mark:(flipper)|
-| WiFi           | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:                     | :heavy_check_mark: | :heavy_check_mark:         |
-| Bluetooth      | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:                                    | :heavy_check_mark: | :heavy_check_mark:         |
-| Command Line   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:                     | :heavy_check_mark: | :heavy_check_mark:         |
-| Packet Monitor | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                                    | :x:                | :x:                        |
-| Onscreen Keybd | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                                    | :x:                | :x:                        |
-| Joystick Keybd | :x:                | :x:                | :x:                | :x:                | :heavy_check_mark: | :x:                                    | :heavy_check_mark: | :x:                        |
-| PMKID Capture  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:                     | :heavy_check_mark: | :heavy_check_mark:         |
-| Deauth         | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:                     | :heavy_check_mark: | :heavy_check_mark:         |
-| Raw Capture    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:                     | :heavy_check_mark: | :heavy_check_mark:         |
-| AP Select      | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:                     | :heavy_check_mark: | :heavy_check_mark:         |
-| Manual SSID    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:(CLI Only)           | :heavy_check_mark: | :heavy_check_mark:(CLI)    |
-| SD Update      | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:(with mod)           | :heavy_check_mark: | :heavy_check_mark:         |
-| Status LED     | :x:                | :x:                | :x:                | :x:                | :x:                | :heavy_check_mark:                     | :x:                | :heavy_check_mark:         |
-| HID attacks    | :x:                | :x:                | :x:                | :x:                | :x:                | :x:                                    | :x:                | :x:                        |
-| ESP8266 co-mcu | :x:                | :x:                | :x:                | :x:                | :x:                | :x:                                    | :x:                | :x:                        |
-| Onboard GPS    | :x:                | :x:                | :heavy_check_mark: | :x:                | :heavy_check_mark: | :x:                                    | :heavy_check_mark: | :heavy_check_mark:         |
-| Battery Monitor| :heavy_check_mark: (with mod)| :heavy_check_mark: (with mod)| :heavy_check_mark: (with mod)| :heavy_check_mark: (with mod)| :heavy_check_mark: (with mod)| :x: | :heavy_check_mark: |
+## Current Shop Hardware
 
+- [Marauder v8](marauder-v8) — full-size touch interface, ESP32-C5, dual-band Wi-Fi, BLE, SD, and GPS
+- [Marauder Mini v3](marauder-mini-v3) — compact ESP32-C5 platform with display, 5-way controls, SD, and GPS
+- [BFFB v2](bffb) — Flipper Zero expansion with ESP32 Marauder, GPS, SD, nRF24, and sub-GHz radios
 
+## Legacy and 2.4 GHz Hardware
 
-## ESP32 Marauder Mini
-The ESP32 Marauder Mini is an official discrete-sized Marauder end-user device, enabled with a 5-way tactile switch. It features on-board GPS, LiPo battery management, and an external 2.4ghz antenna with the option to mount an external GPS antenna as a replacement for the included patch antenna. The Mini has a 1.44" ST7735 screen and a 5-way tactile switch, enabling the user to navigate the various functions with a joystick. The Mini is fully controllable over Serial via the Marauder CLI.
+- [Marauder v7](marauder-v7) — compact 5-way navigation with integrated GPS and battery gauge
+- [Marauder Mini](marauder-mini) — compact display, GPS, SD, and joystick navigation
+- [Marauder v6/v6.1/v6.2](marauder-v6) — full-size touch generations
+- [Marauder v4](marauder-v4) — original full-size touch hardware
+- [ESP32 Marauder Kit](esp32-marauder-kit) — user-assembled official kit
 
-### Modifications
+## Flipper Zero Expansion Hardware
 
+- [Marauder Dev Board Pro](marauder-dev-board-pro)
+- [Flipper Zero WiFi Dev Board Guide](flipper-zero)
 
-#### Battery Fuel Gauge
+## Additional Maintained Product Variant
 
+- [Dual Mini C5](dual-mini-c5) — ESP32-C5 Dual Mini control layout with a dedicated firmware target
 
-## ESP32 LDDB
+## Choosing the Correct Binary
+
+Each hardware design has a dedicated build flag and release suffix. Use the table on [Supported Hardware](supported-hardware) and confirm the printed hardware revision before installing firmware. A wrong application binary can produce a blank display, unusable controls, missing storage, or an unsafe partition mismatch.

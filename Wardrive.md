@@ -34,5 +34,11 @@ Logs are saved to the onboard SD card or to the Flipper SD card (if you have the
 ## Direct Upload
 Marauder supports the ability to upload your wardriving log files directly to WDGWars and WiGLE. For more information, please check the documentation [here](https://github.com/justcallmekoko/ESP32Marauder/wiki/wardriving-direct-upload)
 
+## Geofences
+
+Beginning with v1.17.0, GPS/SD-capable targets can apply a configured circular geofence to wardrive logging. Manage geofence slots from `Device` > `Geofences`, then confirm the wardrive status badge before collecting. Points outside the active boundary are not written to the wardrive log.
+
+GPS accuracy varies, so allow reasonable margin around a survey boundary. A geofence is a logging filter, not proof that the physical device remained inside an exact perimeter.
+
 ## Thanks
 Huge thanks to [JosephHewitt](https://github.com/JosephHewitt/) for his [Wardriver](https://github.com/JosephHewitt/wardriver_rev3/tree/main) project. Much of his code was repurposed to satisfy the need for a wardriving function in the Marauder firmware.
