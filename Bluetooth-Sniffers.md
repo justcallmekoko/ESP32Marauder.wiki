@@ -8,6 +8,7 @@ Bluetooth sniffers passively sniff Bluetooth data from surrounding Bluetooth dev
 - [Bluetooth Sniffer](bluetooth-sniffer)
 - [Flipper Sniff](flipper-sniff)
 - [Airtag Sniff](airtag-sniff)
+- [iBeacon Sniff and Info](ibeacon-sniff)
 - [Bluetooth Wardrive](bluetooth-wardrive)
 - [Bluetooth Wardrive Continuous](bluetooth-wardrive)
 - [Detect Card Skimmers](detect-card-skimmers)

@@ -7,7 +7,7 @@
 ### Info
 Recon records a complete collection session instead of only showing a temporary scan list. It is intended for authorized surveying, field collection, and later analysis of the radio environment.
 
-WiFi Recon records observed access points, stations, probe requests, repeat sightings, changing observations, and observed station-to-access-point relationships. BLE Recon records detected BLE devices, repeat sightings, signal changes, and a best-effort device-type label when one can be inferred from advertisement data.
+WiFi Recon records observed access points, stations, probe requests, repeat sightings, changing observations, and observed station-to-access-point relationships. BLE Recon records detected BLE devices, repeat sightings, signal changes, and a best-effort device-type label when one can be inferred from advertisement data. Valid iBeacon advertisements are enumerated in the retained BLE list and logged as iBeacon observations.
 
 When an SD card is available, each run is stored in its own directory under `/recon` using a sequential mission name such as `/recon/m0042/`.
 
@@ -29,8 +29,8 @@ The dashboard updates once per second and shows elapsed time, observation counte
 
 A Recon mission can contain:
 
-- `session.json` - mission mode, state, duration, counters, GPS-fix state, and file references
-- `obs.rlog` - AP, station, BLE, repeat, and change observations
+- `session.json` - mission mode, state, duration, AP/station/BLE/iBeacon counters, GPS-fix state, and file references
+- `obs.rlog` - AP, station, BLE, iBeacon, repeat, and change observations (`i` is a new iBeacon and `I` is a repeat)
 - `probes.rlog` - observed WiFi probe requests
 - `relations.rlog` - observed station/AP relationships
 - A PCAP capture when the selected mode produces one

@@ -7,7 +7,7 @@
 ### Info
 Fox Hunt uses repeated signal-strength readings to help locate a previously detected radio target. Scan for the target type first, then open Fox Hunt and choose an item from the applicable target list.
 
-WiFi target lists can include access points, stations, WiFi Pineapples, and MultiSSID devices. Bluetooth target lists can include BLE devices, Find My devices, and detected Flippers when those scans are supported by the build.
+WiFi target lists can include access points, stations, WiFi Pineapples, and MultiSSID devices. Bluetooth target lists can include BLE devices, Find My devices, iBeacons, detected Flippers, Meta devices, and Flock devices when those scans are supported by the build.
 
 Beginning with v1.16.0, target lists provide consistent sorting, filtering, and refresh controls.
 
