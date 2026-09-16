@@ -2,7 +2,7 @@
 
 ### Menu Paths
 
-`Bluetooth` > `Bluetooth Sniffers` > `iBeacon Sniff`  
+`Bluetooth` > `Bluetooth Sniffers` > `iBeacon Sniff`
 `Bluetooth` > `Bluetooth Sniffers` > `iBeacon Info`
 
 ### Info
