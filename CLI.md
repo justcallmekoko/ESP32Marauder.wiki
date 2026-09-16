@@ -1,63 +1,39 @@
 # Marauder Command Line Interface
-Every Marauder has the ability to offer a commandline interface. Official Marauder hardware or any ESP32 development board with a USB port can simply be interfaced via USB cable. The Marauder CLI allows for complete control of the firmware and will provide the user with the full capabilities of Marauder.
 
-For full usage on how to establish a connection to the Marauder command line interface, see [Access CLI](#access-cli) below.
-If you would like to see examples of how these commands are used in a workflow, check out [workflow examples](workflow-examples).
+Every supported Marauder target exposes a serial CLI. It is the primary interface for headless targets and an automation/diagnostic interface for display-equipped devices.
 
-Here are the currently supported commands:
-- General admin commands
-  - [reboot](reboot-cmd)
-  - [SPIFFS backup and restore](spiffs-backup-and-restore)
-- WiFi Scanning/Sniffing
-  - [recon](recon)
-  - [scanap](scanap)
-  - [scansta](scansta)
-  - [sniffbeacon](sniffbeacon)
-  - [sniffdeauth](sniffdeauth)
-  - [sniffpmkid](sniffpmkid)
-  - [stopscan](stopscan)
-- WiFi Attacks
-  - [attack](attack)
-- WiFi Aux commands
-  - [channel](channel)
-  - [clearap](clearap)
-  - [listap](listap)
-  - [select](select)
+## Connect
 
-## Access CLI
-The ESP32 Marauder firmware allows the user to interface with the device via its commandline interface over UART(TX, RX). If your device has a USB port, the physical connection is as simple as connecting the device to a PC or Android phone via USB cable. If your device does not have a USB port or your device is a Flipper Zero WiFi Dev Board, you will need to get a little more creative with how you interface with your device.
+- Baud rate: `115200`
+- Use the device's USB serial port or its documented UART connection
+- Send `help` to display the command set compiled into that exact firmware target
+- Send `info` to confirm firmware version and hardware identity
 
-**Note: To find out which serial port your device uses when plugged into your PC, use Device Manager**
+For a Flipper Zero WiFi Dev Board, connect it to the Flipper, enable the Flipper USB/UART bridge on channel 0 at 115200 baud, then open the Flipper serial port from the host.
 
-#### Standard USB
-1. Connect your Marauder device to a PC or Android phone
-2. Open your Serial terminal software
-    - If you are using a PC, make sure you have [Putty]() installed
-    - If you are using an Android device, install a Serial terminal from the app store
-3. In your Serial terminal software, make sure the following is set
-    - Baud: 115200
-    - Port: Whatever serial port your device occupies when plugged in i.e. `COMX`
-4. Click whatever button starts the connection
-    - Putty: `Open`
-    - Android: `Figure it out I guess`
-5. Verify the connection was successful by typing `help` and hitting enter
-    - You should see a list of available commands show up
+## Command Groups
 
-#### Flipper Zero WiFi Dev Board
-1. Connect your Dev Board to the Flipper Zero
-2. Plug your flipper zero into your PC or Android phone
-3. On your flipper, start the USB/UART bridge app under GPIO
-4. Make sure the following settings are set
-    - USB Channel: 0
-    - Baudrate: 115200
-5. Open your Serial terminal software
-    - If you are using a PC, make sure you have [Putty]() installed
-    - If you are using an Android device, install a Serial terminal from the app store
-6. In your Serial terminal software, make sure the following is set
-    - Baud: 115200
-    - Port: Whatever serial port your device occupies when plugged in i.e. `COMX`
-7. Click whatever button starts the connection
-    - Putty: `Open`
-    - Android: `Figure it out I guess`
-8. Verify the connection was successful by hitting the reset button on the dev board
-    - You should see the Marauder title screen appear
+- Device/admin: `help`, `info`, `reboot`, `settings`, `led`, `update`
+- Lists and selection: `list`, `select`, `clearlist`, `save`, `load`, `ssid`
+- Wi-Fi scans/captures: `scanap`, `scansta`, `sniffbeacon`, `sniffdeauth`, `sniffpmkid`, `sniffsae`, `stopscan`
+- Analysis: `channel`, `sigmon`, `mactrack`, `pingscan`
+- Field collection: `recon`, `wardrive`, `gpsdata`
+- Wi-Fi connection and portal: `join`, `evilportal`
+- Bluetooth: `sniffbt`, `btwardrive`, advertisement/spoofing commands on Bluetooth-capable targets
+- Storage: SPIFFS backup/restore and SD-backed save/load operations
+
+Command availability is hardware-dependent. The live `help` output is authoritative for the connected device.
+
+## Usage References
+
+- [CLI command index](cli-usage)
+- [Workflow examples](workflow-examples)
+- [Headless mode](headless-mode)
+- [Recon](recon)
+- [Wardrive](wardrive)
+- [Join WiFi](join)
+- [SPIFFS Backup and Restore](spiffs-backup-and-restore)
+
+## Safety and Automation
+
+Wait for a command acknowledgement before sending the next state-changing instruction. Stop an active scan before starting another. Scripts should parse framed/machine responses where provided instead of assuming human-readable output will never change.

@@ -1,12 +1,13 @@
-# WiFi General
-WiFi General administration is used to configure the WiFi capabilities of the ESP32. The following options are available for configuration of the ESP32 WiFi interface:  
+# Wi-Fi General
 
-- [Add SSID](add-ssid)
-- [Generate SSIDs](generate-ssids)
-- [Clear SSIDs](clear-ssids)
+Wi-Fi General manages the data and settings used by scanners, sniffers, attacks, uploads, and network operations.
+
+- [Add SSID](add-ssid), [Generate SSIDs](generate-ssids), and [Clear SSIDs](clear-ssids)
+- Save/load SSID and AP lists
 - [Clear APs](clear-aps)
-- [Select APs](select-aps)
-- [Select Stations](select-stations)
-- [Select EP HTML File](select-ep-html-file)
-- [View AP Info](view-ap-info)
+- [Select APs](select-aps), [Select Stations](select-stations), and [View AP Info](view-ap-info)
 - [Set MACs](set-macs)
+- [Select Evil Portal HTML](select-ep-html-file)
+- [Join WiFi](join) and manage saved Wi-Fi profiles
+
+Beginning with v1.17.0, Marauder can keep multiple Wi-Fi profiles. When reconnecting, it scans first and prioritizes a saved network that is currently visible, then falls back through the remaining saved profiles. Profiles can be viewed, replaced, or deleted from the saved-network menu.

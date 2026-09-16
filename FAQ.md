@@ -28,10 +28,10 @@ Yes. We offer official hardware with the firmware preloaded at our [shop](https:
 Yes, you can build your own Marauder. All you need is an ESP32 development board and a 2.8" ILI9341 TFT touch screen.
 
 ## I bought a Marauder and the screen is just black when I turn it on
-There have been some rare cases where the Marauder firmware was wiped from flash during transit through USPS. I am not sure what is causing this but the solution is to compile the firmware from source and upload using the Arduino IDE. Follow the instructions under [Installing Firmware](installing-firmware).
+There have been some rare cases where the Marauder firmware was wiped from flash during transit through USPS. Reinstall the correct release binary by following [Update Firmware](update-firmware), or use [Installing Firmware From Source](installing-firmware-from-source) for a development build.
 
 ## class TFT_eSPI has no member named setTouch or getTouch
-If you are building the project from source, ensure you are following the steps properly under [Installing Firmware](installing-firmware). If you are receiving this error, it is because you have not configured your `User_Setup.h`. Make sure you copy my `User_Setup.h` file into your `TFT_eSPI` library folder in your Arduino libraries.
+If you are building the project from source, follow [Installing Firmware From Source](installing-firmware-from-source). This error usually means the TFT_eSPI `User_Setup.h` has not been configured for the selected hardware target.
 
 ## How do I attach the screen to the ESP32
 Refer to the wiring documentation shown in [IC Connections](https://github.com/justcallmekoko/ESP32Marauder/wiki/ic-connections#ili9341-tft-touch-screen)

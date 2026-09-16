@@ -1,9 +1,10 @@
-# Bluetooth
-<p align="left">
-  <img alt="ESP32 WROOM-32U" src="https://github.com/justcallmekoko/ESP32Marauder/blob/master/pictures/icons/bluetooth_22.bmp?raw=true" width="100">
-</p>
-The ESP32 Marauder's Bluetooth capabilities can be subcategorized into the following:
+# Bluetooth Low Energy
 
-- [Bluetooth Sniffers](bluetooth-sniffers)
-- [Bluetooth Attacks](bluetooth-attacks)
-- [Bluetooth General](bluetooth-general)
+Bluetooth-capable Marauder targets provide:
+
+- [Bluetooth Sniffers](bluetooth-sniffers) for passive discovery, analysis, wardriving, and target-specific detectors
+- [Bluetooth Attacks](bluetooth-attacks) for authorized advertisement testing and spoofing workflows
+- BLE [Recon](recon) missions
+- BLE [Fox Hunt](fox-hunt)
+
+ESP32-S2 hardware, including the standard Flipper Zero WiFi Dev Board target, does not support Bluetooth. Check [Supported Hardware](supported-hardware) before troubleshooting a missing Bluetooth menu.

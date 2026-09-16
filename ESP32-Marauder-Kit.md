@@ -1,53 +1,39 @@
 # ESP32 Marauder Kit
-<p align="left">
-  <img alt="ESP32 WROOM-32U" src="https://github.com/justcallmekoko/ESP32Marauder/blob/master/pictures/IMG_3491%20-%20Copy.jpg?raw=true" width="500">
-</p>
 
-The ESP32 Marauder Kit is a bundle of hardware components that allow a user to assemble a fully functional ESP32 Marauder. All that is required from the user is that they must provide their own [Adafruit Huzzah32](https://www.adafruit.com/product/3405) flashed with the ESP32 Marauder firmware, and a 3.7V LiPo battery compatible with the Huzzah32. 
+The ESP32 Marauder Kit combines the official touchscreen PCB and enclosure with a user-supplied Adafruit HUZZAH32 and 3.7 V LiPo battery. Its release binary ends in `_kit.bin`.
 
-# Table of Contents
-- [Kit Contents](#kit-contents)
-- [Assembling Hardware](#assembling-hardware)
-- [Firmware Install Options (Pick One)](#firmware-install-options-pick-one)
-  - [Installing Firmware Over The Air (OTA) (Option 1)(easy)](#installing-firmware-over-the-air-ota-option-1easy)
-  - [Building and Installing Firmware from source (Option 2)(not easy)](#building-and-installing-firmware-from-source-option-2not-easy)
-- [Using Your ESP32 Marauder Kit](#using-your-esp32-marauder-kit)
+![Assembled ESP32 Marauder Kit](https://github.com/justcallmekoko/ESP32Marauder/blob/master/pictures/IMG_3491%20-%20Copy.jpg?raw=true)
 
-## Kit Contents
-#### What is included
-- 1x ESP32 Marauder Kit PCB
-- 1x 3D printed enclosure w/ threaded brass inserts
-- 4x M2.5 x 9mm hex screws
-- 1x Documentation slip with QR code
+## What You Need
 
-#### What is required but not included
-- 1x [3.7v LiPo battery with JST connector](https://www.adafruit.com/?q=3.7v+lithium&sort=BestMatch)
-- 1x [Adafruit Huzzah32](https://www.adafruit.com/product/3405)
+Included with the kit:
 
-## Assembling Hardware
-1. Solder the male header pins included with your Adafruit Huzzah32 to the Huzzah32 board
-    - *supporting image here*
-2. Connect the Huzzah32 to the ESP32 Marauder Kit PCB
-    - *supporting image here*
-3. Connect your 3.7V LiPo battery to the JST connector of the Huzzah32
-    - Ensure the power switch of the ESP32 Marauder Kit PCB is in the `off` position
-    - If you need to remove the battery, be careful not to rip the wires from the JST housing. The JST connector is tight
-4. Using some sort of adhesive such as double sided tape or glue, fix the 3.7V LiPo battery to the inside of the Marauder enclosure
-    - *supporting image here*
-5. Using the 4 included M2.5 x 5mm screws, screw the ESP32 Marauder PCB to the enclosure so that the TFT Touch screen faces outward
-<p align="left">
-  <img alt="ESP32 WROOM-32U" src="https://github.com/justcallmekoko/ESP32Marauder/blob/master/pictures/IMG_3484%20-%20Copy.jpg?raw=true" height="400">
-  <img alt="ESP32 WROOM-32U" src="https://github.com/justcallmekoko/ESP32Marauder/blob/master/pictures/IMG_3485%20-%20Copy.jpg?raw=true" height="400">
-</p>
+- Marauder Kit PCB and touchscreen
+- 3D-printed enclosure with threaded inserts
+- enclosure screws
+- documentation card
 
-## Firmware Install Options (Pick One)
-You have two options for installing firmware. If you want to hit the ground running as fast as possible with minimal effort, I recommend Option 1. You will also have Option 1 available in future firmware updates (see [Update Firmware](update-firmware)). If you want to get to know the source code and the build process, try Option 2. If Option 2 fails, try Option 1.
+Provided by the builder:
 
-### Installing Firmware Over The Air (OTA) (Option 1)(easy)
-To install a pre-compiled binary of the ESP32 Marauder firmware, pick any of the options under [Update Firmware](update-firmware)
+- [Adafruit HUZZAH32](https://www.adafruit.com/product/3405)
+- compatible 3.7 V LiPo battery with JST connector
+- soldering equipment for the HUZZAH32 headers
 
-### Building and Installing Firmware from source (Option 2)(not easy)
-To build the ESP32 Marauder firmware from source and install it on the Adafruit Huzzah32, follow the instructions under [Installing Firmware From Source](installing-firmware-from-source).
+## Assembly
 
-## Using Your ESP32 Marauder Kit
-Now that you have assembled and programmed your Adafruit Huzzah32, you should have a fully functional ESP32 Marauder. To start getting familiar with its capabilities, read through the [Applications](applications).
+1. Turn the Marauder Kit power switch off.
+2. Solder the supplied male headers to the HUZZAH32, keeping them square to the board.
+3. Seat the HUZZAH32 fully in the Marauder Kit PCB headers and verify its orientation before applying power.
+4. Connect the LiPo battery to the HUZZAH32 JST socket. Pull on the connector housing—not the wires—when disconnecting it.
+5. Secure the battery inside the enclosure with thin double-sided tape or another nonconductive mounting method.
+6. Fasten the PCB to the enclosure with the included screws, with the touchscreen facing outward. Do not overtighten the threaded inserts.
+
+![Kit enclosure assembly](https://github.com/justcallmekoko/ESP32Marauder/blob/master/pictures/IMG_3484%20-%20Copy.jpg?raw=true)
+
+## Install Firmware
+
+Use the [Marauder Installer](https://justcallmekoko.github.io/MarauderInstaller/) and select **Marauder Kit**, or follow [Update Firmware](update-firmware) and choose the release asset ending in `_kit.bin`.
+
+For a development build, follow [Installing Firmware From Source](installing-firmware-from-source) and select the kit hardware target.
+
+After installation, start with the [Getting Started](getting-started) and [Applications](applications) pages.

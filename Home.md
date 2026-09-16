@@ -1,23 +1,28 @@
-Welcome to the ESP32 Marauder Wiki.  
-I hope you enjoy the project and find this documentation helpful.  
-Be sure to check out [Thanks](thanks).
+# ESP32 Marauder Wiki
 
-## Store
+ESP32 Marauder is a portable Wi-Fi and Bluetooth analysis toolkit for supported ESP32 hardware. This wiki covers installation, official JustCallMeKoko hardware, firmware features, field workflows, updates, and troubleshooting.
 
-**If you are interested in purchasing our official hardware with the ESP32 Marauder firmware ready to go out of the box, head over to our [store](https://www.justcallmekokollc.com). If you purchase a "Marauder" from anywhere else, it is not official hardware and not supported by us.**
+Use Marauder only on systems and radio environments you own or are explicitly authorized to assess.
 
-## Socials 
+## Start Here
 
-If you would like to chat with me and the rest of the community directly,  
-head over to the discord.  
+- **New device:** [Getting Started](getting-started)
+- **Choose the correct firmware:** [Supported Hardware and Firmware Targets](supported-hardware)
+- **Official JustCallMeKoko product:** [Official Marauder Hardware](marauder-versions)
+- **Learn the interface:** [Applications](applications), [Menu Navigation](menu-navigation), or [Command Line Interface](cli)
+- **Install or update firmware:** [Update Firmware](update-firmware)
+- **Solve a problem:** [FAQ](faq) and [Troubleshooting](troubleshooting)
+- **See what changed:** [v1.17.0 Changes](version-1.17.0)
 
-<a href="https://discord.com/servers/willstunforfood-776211399918878760"><img src="https://discordapp.com/api/guilds/776211399918878760/widget.png?style=banner4" alt="JustCallMeKoko Discord"></a>
+## Official Hardware
 
-If you are willing to show a little support, check out the following links: 
+Official ESP32 Marauder hardware is available from the [JustCallMeKoko shop](https://www.justcallmekokollc.com). Product-specific setup and support information is collected under [Official Marauder Hardware](marauder-versions). The broader [Supported Hardware](supported-hardware) page also lists community and development-board targets that receive precompiled firmware.
 
-- [Instagram](https://www.instagram.com/just.call.me.koko/?hl=en)
+## Community
+
+Join the [JustCallMeKoko Discord](https://discord.com/servers/willstunforfood-776211399918878760) to talk with the community.
+
+- [Instagram](https://www.instagram.com/just.call.me.koko/)
 - [YouTube](https://www.youtube.com/justcallmekoko)
-- [Patreon](https://www.patreon.com/justcallmekoko)
-
-## Introduction
-### Don't know where to start? Check out [Getting Started](getting-started) or [Releases](https://github.com/justcallmekoko/ESP32Marauder/releases)
+- [Project releases](https://github.com/justcallmekoko/ESP32Marauder/releases)
+- [Issues and feature requests](https://github.com/justcallmekoko/ESP32Marauder/issues)
