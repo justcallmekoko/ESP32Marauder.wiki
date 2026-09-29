@@ -13,6 +13,7 @@ Marauder features are grouped by task. Availability depends on the selected hard
 ## Wi-Fi
 
 - [Wi-Fi Sniffers](wifi-sniffers) — AP/station scans, packet capture, PMKID/EAPOL, deauthentication detection, signal and channel tools
+- [Remote ID](remote-id) — passive Wi-Fi/BLE detection, enumeration, relative-position display, and focused aircraft tracking (development)
 - [Wi-Fi Scanners](wifi-scanners) — ping, ARP, port, SSH, and Telnet discovery after joining a network
 - [Wi-Fi Attacks](wifi-attacks) — active transmission tools for authorized testing
 - [Wi-Fi General](wifi-general) — target lists, SSIDs, MAC settings, saved Wi-Fi profiles, and Evil Portal file selection

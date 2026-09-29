@@ -12,6 +12,7 @@ Run `help` on the connected Marauder for the exact command and option set compil
 - [scanap](scanap), [scansta](scansta), [select](select), [list](list), [clearlist](clearlist)
 - [channel](channel), [sigmon](sigmon), [mactrack](mactrack)
 - [sniffbeacon](sniffbeacon), [sniffdeauth](sniffdeauth), [sniffpmkid](sniffpmkid), [sniffsae](sniffsae), [stopscan](stopscan)
+- [remoteid](remote-id) `scan`, `list`, `track`, and `clear` (development)
 - [attack](attack), [evilportal](evilportal), [join](join), [pingscan](pingscan)
 
 ## Field Collection and Bluetooth

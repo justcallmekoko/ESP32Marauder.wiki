@@ -13,5 +13,6 @@ Sniffers observe Wi-Fi management/data activity and can save compatible captures
 - [Fox Hunt](fox-hunt)
 - [Detect Pwnagotchi](detect-pwnagotchi)
 - [SAE Commit capture](sniffsae)
+- [Remote ID](remote-id) detection and focused tracking (development)
 
 For durable multi-radio survey sessions rather than a single capture, use [Recon](recon). For location-tagged AP/station logs, use [Wardrive](wardrive).
