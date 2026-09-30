@@ -34,6 +34,7 @@ Displays measuring at least 320x240 pixels use a split layout:
 - The upper section lists detected devices.
 - The lower section plots relative positions on a north-up, automatically scaling grid.
 - Green marks Marauder's GPS position, cyan marks aircraft, and magenta marks reported operator locations.
+- The `R` scale label uses meters below 1,000 m and switches to kilometers at 1 km and above.
 
 The grid is a relative-position display, not a street or terrain map. It requires a valid Marauder GPS fix. Smaller screens, including Marauder Mini v3, use a compact list-only layout.
 
