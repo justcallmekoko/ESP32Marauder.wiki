@@ -11,6 +11,8 @@ iBeacon Sniff passively detects Bluetooth Low Energy advertisements using Apple'
 
 Run `iBeacon Sniff` first to populate the list. Open `iBeacon Info` and select a detected beacon to view its information card. Long UUIDs are split across rows and the card can be scrolled on compact displays.
 
+The scanner deduplicates advertisements by iBeacon identity (UUID, major, and minor) rather than by the advertiser's current BLE address. This keeps beacons that rotate their BLE address in one retained entry. Display updates are rate-limited so dense advertisement traffic does not make the interface unresponsive.
+
 From the command line, use:
 
 ```text
