@@ -13,6 +13,7 @@ Run `help` on the connected Marauder for the exact command and option set compil
 - [channel](channel), [sigmon](sigmon), [mactrack](mactrack)
 - [sniffbeacon](sniffbeacon), [sniffdeauth](sniffdeauth), [sniffpmkid](sniffpmkid), [sniffsae](sniffsae), [stopscan](stopscan)
 - [remoteid](remote-id) `scan`, `list`, `track`, and `clear` (development)
+- [csimotion](csi-motion-monitor#headless-and-serial-use) `start`, `status`, and `recalibrate`; use `stopscan` to exit
 - [attack](attack), [evilportal](evilportal), [join](join), [pingscan](pingscan)
 
 ## Field Collection and Bluetooth

@@ -24,6 +24,7 @@
     - [Desktop Tool](recon-desktop-tool)
   - [Wi-Fi](wifi)
     - [Sniffers](wifi-sniffers)
+    - [CSI Motion Monitor](csi-motion-monitor)
     - [Remote ID](remote-id)
     - [Scanners](wifi-scanners)
     - [Wardrive](wardrive)

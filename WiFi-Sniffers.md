@@ -14,5 +14,6 @@ Sniffers observe Wi-Fi management/data activity and can save compatible captures
 - [Detect Pwnagotchi](detect-pwnagotchi)
 - [SAE Commit capture](sniffsae)
 - [Remote ID](remote-id) detection and focused tracking (development)
+- [CSI Motion Monitor](csi-motion-monitor) for passive, calibrated motion sensing from Wi-Fi channel changes
 
 For durable multi-radio survey sessions rather than a single capture, use [Recon](recon). For location-tagged AP/station logs, use [Wardrive](wardrive).
