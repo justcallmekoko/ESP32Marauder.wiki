@@ -1,5 +1,7 @@
 # Bluetooth Sniffers
 
+> **Privacy:** Bluetooth observations can expose device names, addresses, advertisement data, timestamps, and location-linked records. Censor masks supported names and addresses on the display only; it does not redact serial output or saved data. See [Privacy and Data Handling](privacy-and-data-handling).
+
 - [Bluetooth Analyzer](bluetooth-analyzer)
 - [Bluetooth Sniffer](bluetooth-sniffer)
 - [Bluetooth Wardrive](bluetooth-wardrive)

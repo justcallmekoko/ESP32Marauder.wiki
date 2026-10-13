@@ -1,6 +1,8 @@
 # Ping Scan
 Perform a full ICMP scan of the connected network. The IP list is automatically generated based on the gateway and subnet mask of the connected network. All IPs of the subnet will be scanned by default. Active IPs will be displayed on the screen and in the serial monitor. They will also be stored in a list for future operations.
 
+> **Privacy:** Ping Scan reveals private IP addresses and network structure. Censor does not mask IP addresses, serial output, or retained results. See [Privacy and Data Handling](privacy-and-data-handling).
+
 ## Menu Path
 `WiFi`>`Sniffers`>`Ping Scan`
 

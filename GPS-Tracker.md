@@ -6,6 +6,8 @@
 ### Info
 The GPS Tracker uses the attached GPS module to log location data and save it to a `.gpx` file on the SD card. The file can be imported into applications such as [GPX Studio](https://gpx.studio/app#0/0/0) to visualize the route on a map. For information on installing or using a GPS module, see [GPS Modification](gps-modification).
 
+> **Privacy:** GPX files contain a detailed route and timestamps. Censor does not mask coordinates on screen, in serial output, or in the saved file. Review and sanitize tracks before sharing them. See [Privacy and Data Handling](privacy-and-data-handling).
+
 Beginning with v1.16.0, the tracker dashboard shows:
 
 - GPS fix state and satellite count

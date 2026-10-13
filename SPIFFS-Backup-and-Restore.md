@@ -7,6 +7,8 @@
 ### Info
 SPIFFS contains persistent Marauder files and settings stored in internal flash. Beginning with v1.16.0, supported devices with an SD card can copy the contents of SPIFFS to `/spiffs` on the card and restore that backup later.
 
+> **Privacy:** A SPIFFS backup may contain uncensored settings, saved profiles, identifiers, portal files, or credentials. Censor does not sanitize backups. Protect the SD card and securely remove backups when no longer needed. See [Privacy and Data Handling](privacy-and-data-handling).
+
 This is primarily intended to preserve compatible user data during firmware or partition-layout migrations. It is not a substitute for keeping a separate copy of important files off the Marauder.
 
 ### Create a Backup

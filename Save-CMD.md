@@ -1,6 +1,8 @@
 # Save
 Save your current list of SSIDs or Access Points. If you create a list of SSIDs for beacons or you have scanned access points, you can save these items to your SD card to be used later.
 
+> **Privacy:** Saved lists retain their original SSIDs, MAC addresses, and BSSIDs. Censor does not sanitize files written to SD. See [Privacy and Data Handling](privacy-and-data-handling).
+
 ## Menu Path
 `WiFi`>`General`>`Save/Load Files`
 

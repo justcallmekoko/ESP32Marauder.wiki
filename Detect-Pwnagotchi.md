@@ -47,4 +47,6 @@ For each pwnagotchi packet captured, the following information is displayed on s
 
 All pwnagotchi packets will be saved to an attached SD card in a PCAP file.
 
+> **Privacy:** Pwnagotchi advertisements and captures may contain a device name and activity metadata. Censor affects supported display fields only; PCAP and serial data remain uncensored. See [Privacy and Data Handling](privacy-and-data-handling).
+
 This function can be exited by touching the screen. Once exited, the user will be sent back to the menu.

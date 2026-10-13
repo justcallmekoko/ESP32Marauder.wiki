@@ -2,6 +2,8 @@
 
 Sniffers observe Wi-Fi management/data activity and can save compatible captures to SD as PCAP files when storage is available.
 
+> **Privacy:** Wi-Fi observations can expose SSIDs, MAC/BSSID values, probe activity, relationships, and packet contents. Censor masks supported identifiers on the display only; it does not redact serial output or PCAP/log files. See [Privacy and Data Handling](privacy-and-data-handling).
+
 - [Scan APs](scan-aps), [Scan Stations](scan-stations), and [Scan All](scan-all)
 - [Probe Request Sniff](probe-request-sniff) and [Beacon Sniff](beacon-sniff)
 - [Raw Sniff](raw-sniff)

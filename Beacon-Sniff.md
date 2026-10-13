@@ -21,4 +21,6 @@ For each beacon captured, the following information will be displayed on screen:
 
 All beacons will be saved to an attached SD card in a PCAP file.
 
+> **Privacy:** Beacons expose network names and MAC/BSSID values. Censor masks supported display fields only; saved PCAPs and serial output remain uncensored. See [Privacy and Data Handling](privacy-and-data-handling).
+
 This function can be exited by touching the screen. Once exited, the user will be sent back to the menu.

@@ -6,6 +6,8 @@
 ### Info
 Beginning with v1.16.0, the SD deletion tool is a traversable file browser. It can move through directories instead of presenting only a limited flat list, which makes it possible to manage Recon missions and other nested content from the Marauder.
 
+> **Privacy:** SD files may contain uncensored captures, identifiers, routes, credentials, and configuration. Censor does not alter file contents; copy and sanitize sensitive data before sharing the card or its files. See [Privacy and Data Handling](privacy-and-data-handling).
+
 ### Usage
 
 1. Insert the SD card and navigate to `Device`>`SD File Browser`.

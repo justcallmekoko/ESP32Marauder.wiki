@@ -8,6 +8,8 @@ Copy the complete mission directory, such as `m0042`, from `/recon` on the Marau
 
 Keep the original mission files as the authoritative raw evidence. The generated report is a convenient view of those records.
 
+> **Privacy:** Generated HTML, CSV, JSON, and ZIP reports preserve uncensored mission identifiers, relationships, timestamps, and location data. Review and sanitize reports before sharing them. See [Privacy and Data Handling](privacy-and-data-handling).
+
 ### Desktop Application
 
 1. Download the Recon Converter artifact for your operating system from the applicable ESP32Marauder GitHub Actions run or release package.

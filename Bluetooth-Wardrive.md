@@ -1,4 +1,6 @@
 # Bluetooth Wardrive
+
+> **Privacy:** Bluetooth Wardrive can pair Bluetooth identifiers and names with precise location data. Censor affects supported display fields only and does not redact saved logs, coordinates, or serial output. See [Privacy and Data Handling](privacy-and-data-handling).
 This function allows users to detect bluetooth devices and save their information along with location data to a log file. This function requires the [GPS Modification](gps-modification). Devices are only displayed and logged on first detection. To exit the scan session, tap anywhere on the screen.
 
 During a continuous bluetooth wardrive, the function is the same except device information is not cached and therefore will continue to display and log repeat detections.

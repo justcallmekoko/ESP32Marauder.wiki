@@ -2,6 +2,8 @@
 
 These tools generate Bluetooth Low Energy advertisements for authorized testing:
 
+> **Privacy:** Censor does not alter advertisement payloads or identifiers transmitted by these functions, including copied Find My data. See [Privacy and Data Handling](privacy-and-data-handling).
+
 - [Sour Apple](sour-apple)
 - [Swift Pair Spam](swiftpair-spam)
 - [Samsung BLE Spam](samsung-ble-spam)

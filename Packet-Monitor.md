@@ -9,6 +9,8 @@
 ### Info
 The ESP32 is able to filter captured WiFi traffic to display and harvest general 802.11 management frames on a graphical user interface.
 
+> **Privacy:** Packet Monitor PCAPs can contain network and device identifiers, probe activity, relationships, and frame contents. Censor does not redact PCAP files or serial output. See [Privacy and Data Handling](privacy-and-data-handling).
+
 <p align="left">
   <img alt="ESP32 WROOM-32U" src="https://github.com/justcallmekoko/ESP32Marauder/blob/master/pictures/IMG_1853.JPG?raw=true" width="500">
 </p>

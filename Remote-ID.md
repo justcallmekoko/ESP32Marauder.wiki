@@ -4,6 +4,8 @@
 
 Marauder can passively receive ASTM/OpenDroneID broadcasts from nearby aircraft and Remote ID modules. It does not transmit Remote ID data or query a network service.
 
+> **Privacy:** Remote ID output can include aircraft/operator identifiers and coordinates. Censor may mask supported display identifiers but does not redact coordinates, serial `RID` records, CSV, or GPX logs. See [Privacy and Data Handling](privacy-and-data-handling).
+
 ## Supported Transports
 
 - Wi-Fi Beacon

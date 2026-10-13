@@ -9,6 +9,8 @@
 ### Info
 The ESP32 is capable of acting as a BLE device or host. As such, it can passively scan for surrounding BLE devices.  
 
+> **Privacy:** Detection scans can expose nearby Bluetooth names, addresses, and proximity, and a matching name alone does not prove that a device is a skimmer. Censor affects supported display fields only; serial output remains uncensored. See [Privacy and Data Handling](privacy-and-data-handling).
+
 Through my research, I have found that credit card skimmers with Bluetooth capabilities often use hobbyist level Bluetooth development boards:  
 - HC-03
 - HC-05

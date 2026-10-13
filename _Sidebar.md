@@ -6,6 +6,7 @@
   - [Install / Update Firmware](update-firmware)
   - [FAQ](faq)
   - [Troubleshooting](troubleshooting)
+  - [Privacy and Data Handling](privacy-and-data-handling)
 - Official Hardware
   - [Marauder v8](marauder-v8)
   - [Marauder Mini v3](marauder-mini-v3)

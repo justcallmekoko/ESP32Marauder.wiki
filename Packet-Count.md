@@ -3,6 +3,8 @@ Packet Count shows the number of received WiFi frames from an access point or st
 
 Packet Count does not generate PCAP data.
 
+> **Privacy:** Packet counts are aggregate, but selected-target lists and serial output may expose network identifiers. Censor masks supported display fields only. See [Privacy and Data Handling](privacy-and-data-handling).
+
 ## Menu Path
 `WiFi`>`Sniffers`>`Packet Count`
 

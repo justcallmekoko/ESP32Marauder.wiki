@@ -7,6 +7,8 @@
 ### Info
 Recon records a complete collection session instead of only showing a temporary scan list. It is intended for authorized surveying, field collection, and later analysis of the radio environment.
 
+> **Privacy:** Recon mission directories retain detailed identifiers, observations, relationships, timestamps, and possibly GPS/PCAP data. Censor affects supported display fields only and does not redact `.rlog`, JSON, PCAP, or serial data. See [Privacy and Data Handling](privacy-and-data-handling).
+
 WiFi Recon records observed access points, stations, probe requests, repeat sightings, changing observations, and observed station-to-access-point relationships. BLE Recon records detected BLE devices, repeat sightings, signal changes, and a best-effort device-type label when one can be inferred from advertisement data. Valid iBeacon advertisements are enumerated in the retained BLE list and logged as iBeacon observations.
 
 When an SD card is available, each run is stored in its own directory under `/recon` using a sequential mission name such as `/recon/m0042/`.

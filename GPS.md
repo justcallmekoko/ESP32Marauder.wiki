@@ -2,6 +2,8 @@
 
 The GPS menu is available on targets with GPS support enabled. It includes:
 
+> **Privacy:** GPS screens, NMEA streams, GPX tracks, and location-tagged scans can reveal precise locations and routes. Censor does not mask coordinates in displays, serial output, or files. See [Privacy and Data Handling](privacy-and-data-handling).
+
 - [GPS Data](gps-data) — current receiver/fix information
 - [NMEA Stream](nmea-stream) — live NMEA sentences
 - [GPS Tracker](gps-tracker) — independent GPX route logging

@@ -2,6 +2,8 @@
 
 Every supported Marauder target exposes a serial CLI. It is the primary interface for headless targets and an automation/diagnostic interface for display-equipped devices.
 
+> **Privacy:** Censor is a display-only setting. It does not redact CLI commands or serial output, including names, addresses, coordinates, scan results, portal submissions, and motion-monitor status. Protect terminal recordings and logs. See [Privacy and Data Handling](privacy-and-data-handling).
+
 ## Connect
 
 - Baud rate: `115200`

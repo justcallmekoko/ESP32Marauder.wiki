@@ -9,6 +9,8 @@
 ### Info
 The ESP32 is capable of acting as a BLE device or host. As such, it can passively scan for surrounding BLE devices.
 
+> **Privacy:** Bluetooth scans can expose device names, addresses, advertisement data, and proximity. Censor masks supported display fields only; serial output and saved observations remain uncensored. See [Privacy and Data Handling](privacy-and-data-handling).
+
 For each Bluetooth device found, the following information is displayed on screen:  
 - RSSI
 - MAC or Device name

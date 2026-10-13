@@ -8,6 +8,8 @@
 Allows the user to run ducky script keystroke injection attacks against a target machine with physical access.  
 <b> This feature is only available on the ESP32 Marauder 7 </b>
 
+> **Privacy:** Ducky scripts may contain typed credentials, commands, paths, or other sensitive text. Censor does not redact script contents on screen, in serial output, or on the SD card. Use only test data and authorized target systems. See [Privacy and Data Handling](privacy-and-data-handling).
+
 ### Writing Scripts
 Once the menu option is selected, you will be presented with an on-screen keyboard and a text box. They keyboard can be used to type keystroke injection scripts written in [Ducky Script](https://docs.hak5.org/hc/en-us/articles/360049449314-Ducky-Script-Command-Reference#:~:text=Ducky%20Script%20is%20the%20payload,for%20all%20Hak5%20payload%20platforms.)
 

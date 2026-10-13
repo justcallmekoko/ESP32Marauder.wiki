@@ -1,5 +1,7 @@
 Direct Upload enables the user to upload previous wardriving sessions directly to WiGLE and/or WDGWars from a Marauder device.
 
+> **Privacy:** Uploading sends uncensored identifiers and location data to the selected third-party service. Censor does not sanitize upload files. Verify the file, destination, and account before uploading, and protect API credential files. See [Privacy and Data Handling](privacy-and-data-handling).
+
 To add your WDG and WiGLE credentials, create the following text files on the root of your SD card:
 
 | File Name | Content |

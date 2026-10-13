@@ -9,6 +9,8 @@
 ### Info
 The ESP32 is able to filter captured WiFi traffic to display and harvest EAPOL PMKID packets on a graphical user interface. PMKID packets are saved to an attached SD card in PCAP files long with the necessary WiFi traffic in order for the user to carry out PMKID cracking on a 3rd party device.
 
+> **Privacy:** EAPOL/PMKID captures contain network identifiers and authentication material. Censor does not redact raw frames, PCAP files, or serial output. Store and share captures only for networks you are authorized to assess. See [Privacy and Data Handling](privacy-and-data-handling).
+
 ### Filtering Traffic
 Once a packet is captured, it undergoes a series of check to ensure the desired information is present.  
 #### Packet length is checked

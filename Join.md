@@ -21,4 +21,4 @@ join -a <ap_index> -p <password>
 | `-a` | Yes | AP index from the current scan list |
 | `-p` | Yes | Network password |
 
-Stored credentials are sensitive. Remove profiles before transferring or disposing of a device, and avoid exposing serial output while entering credentials.
+> **Privacy:** Stored credentials are sensitive, and Censor does not protect them in profiles, backups, commands, or serial output. Remove profiles before transferring or disposing of a device, and avoid exposing serial output while entering credentials. See [Privacy and Data Handling](privacy-and-data-handling).

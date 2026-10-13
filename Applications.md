@@ -2,6 +2,8 @@
 
 Marauder features are grouped by task. Availability depends on the selected hardware: display and input hardware control the on-device interface; Bluetooth, GPS, SD, 5 GHz, and direct-upload functions require corresponding hardware support.
 
+> **Privacy:** Scans, captures, logs, serial output, GPS records, and uploads can contain identifying or location-linked data. The Censor setting masks supported fields on the display only. See [Privacy and Data Handling](privacy-and-data-handling).
+
 ## Recon and Field Collection
 
 - [Recon](recon) — durable Wi-Fi or BLE collection missions with SD-card records

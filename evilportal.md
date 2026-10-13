@@ -1,6 +1,8 @@
 # evilportal
 The evilportal command spawns an access point and hosts a webserver. The webserver serves a web page with username and password forms. Once a client connects to the access points and attempts to access any web page, they will be redirected to the web page served by Marauder. Any credentials they enter in the username and password fields will be displayed in Serial, Screen, and logs. Evilportal can be stopped with [stopscan](stopscan) (tapping the screen on TFT models).
 
+> **Privacy:** Censor does not protect submitted credentials, portal logs, serial output, HTML content, or configuration files. Use only test credentials with explicit authorization, and securely remove collected data after testing. See [Privacy and Data Handling](privacy-and-data-handling).
+
 **IMPORTANT NOTE:** If you have the [`EPDeauth` setting](https://github.com/justcallmekoko/ESP32Marauder/wiki/marauder-settings) enabled, any APs in your list marked as selected will be targeted for a deauthentication attack while Evil Portal is running. The goal being, if you are cloning an active access point as your Evil Portal AP, clients using the legitimate access points are deauthenticated and forced to use the Evil Portal AP. Additionally you can mark multiple APs as selected. This is particularly useful if you have a WLAN with 2.4ghz and 5ghz access points (`Homenetwork-2-4` and `Homenetwork-5`). Both access points can be the subject of a deauthentication attack while you mimic one of them as your Evil Portal AP. This is mostly relevant for dual-band chips like the ESP32-C5.
 
 ## Requirements

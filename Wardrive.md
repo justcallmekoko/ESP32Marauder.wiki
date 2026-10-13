@@ -5,6 +5,8 @@
 
 This function allows users to continuously scan for WiFi networks. Once a network is detected, the current position from the attached GPS module along with the network information is logged and saved to a file with "wardrive" prefix to SD card. To exit the scan, simply tap the screen. Because of the method of scanning, it may take multiple taps to exit. **This function requires the [GPS Modification](gps-modification).**
 
+> **Privacy:** Wardrive files pair network or station identifiers with precise location data. Censor affects supported display fields only; it does not redact coordinates, SD logs, serial output, or uploaded data. Review files before sharing or uploading them. See [Privacy and Data Handling](privacy-and-data-handling).
+
 Station Wardrive performs a scan for WiFi client devices. These devices are detected through probe requests. They're location data as well as the scan information is saved to a log file. The scanned addresses are not cached which means they will continue to be scanned, displayed, and logged.
 
 During the scan, network information is only saved to the log file as long as the GPS has a valid fix which can change at any point during the scan depending on location, weather, and antenna.

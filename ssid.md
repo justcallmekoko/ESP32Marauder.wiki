@@ -1,6 +1,8 @@
 # ssid
 Generate or remove SSIDs for beacon spam attacks. Generated SSIDs can be viewed with [`list`](list)
 
+> **Privacy:** Named SSIDs may be printed to serial, retained in lists, saved, or broadcast by later functions. Censor does not alter CLI output, stored names, or transmitted SSIDs. See [Privacy and Data Handling](privacy-and-data-handling).
+
 ## Usage
 `ssid [-a [-g <count>]|[-n <name>]]|[-r <index>]`
 

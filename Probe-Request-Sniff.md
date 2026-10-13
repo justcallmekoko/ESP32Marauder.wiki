@@ -19,4 +19,6 @@ For each probe request captured, the following information is displayed on the s
 
 All probe requests will be saved to an attached SD card in a PCAP file.
 
+> **Privacy:** Probe requests can expose client addresses and network names a device is seeking. Censor masks supported display fields only; saved PCAPs and serial output remain uncensored. See [Privacy and Data Handling](privacy-and-data-handling).
+
 This function can be exited by touching the screen. Once exited, the user will be sent back to the menu.

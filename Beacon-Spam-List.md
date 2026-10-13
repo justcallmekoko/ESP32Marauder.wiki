@@ -11,6 +11,8 @@ The ESP32 is capable of transmitting specially crafted WiFi packets.
 In a beacon spam list attack, the ESP32 broadcasts beacon frames for each SSID contained within its list of SSIDs.  
 SSIDs can be added to the list by using [Generate SSIDs](generate-ssids) and [Add SSID](add-ssid).  
 
+> **Privacy:** Every listed SSID is broadcast over the air. Censor does not alter transmitted SSIDs, BSSIDs, or serial output. Do not include private text or identifiers you are not authorized to transmit. See [Privacy and Data Handling](privacy-and-data-handling).
+
 SSIDs can be cleared from the list by [Reboot](reboot) or [Clear SSIDs](clear-ssids).
 
 ### Transmitting

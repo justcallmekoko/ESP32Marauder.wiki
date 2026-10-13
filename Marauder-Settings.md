@@ -32,4 +32,4 @@ ExampleNetwork  -> ExaXXXXXXXXXXX
 AA:BB:CC:DD:EE:FF -> AA:BB:XX:XX:XX:XX
 ```
 
-Censor is a display-safety feature, not a data-redaction mode. It does **not** change underlying scan records, target selection, serial output, saved PCAP files, wardriving logs, uploads, or other stored/exported data. Review the entire frame before publishing a recording because channels, signal levels, location data, and other context may still reveal information.
+Censor is a display-safety feature, not a data-redaction mode. It does **not** change underlying scan records, target selection, serial output, saved PCAP files, wardriving logs, uploads, or other stored/exported data. Review the entire frame before publishing a recording because channels, signal levels, location data, and other context may still reveal information. See [Privacy and Data Handling](privacy-and-data-handling) for the full data-handling guidance.

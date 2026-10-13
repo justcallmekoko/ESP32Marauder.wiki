@@ -9,6 +9,8 @@
 ### Info
 The ESP32 is able to filter captured WiFi traffic to display and harvest deauths and disassociations sent from surrounding WiFi clients and APs against any network or client.  
 
+> **Privacy:** Deauthentication captures contain source and destination MAC addresses and network activity metadata. Censor affects supported display fields only; PCAP and serial data remain uncensored. See [Privacy and Data Handling](privacy-and-data-handling).
+
 Once a packet is captured, it is checked for the identifying deauth or disassociation byte.
 ```C++
 if ((snifferPacket->payload[0] == 0xA0 || snifferPacket->payload[0] == 0xC0 ) && (display_obj.display_buffer->size() == 0))

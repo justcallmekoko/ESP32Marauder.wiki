@@ -1,6 +1,8 @@
 # Flock Wardrive
 Flock Wardrive pairs GPS data with sniff data in order to provide geolocation data for Flock Safety devices in a Wigle format. For additional information on Flock Safety cameras and their vulnerabilities, check [this blog](https://gainsec.com/2025/09/27/button-presses-to-shell-on-flock-safety-license-plate-cameras-over-wi-fi/). For other information regarding detection, check this blog post [here](https://www.ryanohoro.com/post/spotting-flock-safety-s-falcon-cameras).
 
+> **Privacy:** This log pairs detected-device observations with precise location data. Censor affects supported display fields only and does not redact the wardrive file or serial output. See [Privacy and Data Handling](privacy-and-data-handling).
+
 ## Menu Path
 `Bluetooth`>`Sniffers`>`Flock Wardrive`
 

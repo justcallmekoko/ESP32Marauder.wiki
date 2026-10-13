@@ -2,6 +2,8 @@
 
 Wi-Fi General manages the data and settings used by scanners, sniffers, attacks, uploads, and network operations.
 
+> **Privacy:** AP, station, and SSID lists can contain uncensored identifiers, while saved network profiles contain credentials. Censor affects supported display fields only and does not sanitize files, serial output, commands, or transmitted data. See [Privacy and Data Handling](privacy-and-data-handling).
+
 - [Add SSID](add-ssid), [Generate SSIDs](generate-ssids), and [Clear SSIDs](clear-ssids)
 - Save/load SSID and AP lists
 - [Clear APs](clear-aps)

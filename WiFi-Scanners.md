@@ -2,6 +2,8 @@
 
 Network scanners operate after Marauder joins a network you are authorized to assess.
 
+> **Privacy:** Scanner results can expose private IP addresses, services, and network structure. Censor does not mask IP addresses or sanitize serial output and stored results. See [Privacy and Data Handling](privacy-and-data-handling).
+
 - Ping scan
 - ARP scan
 - Port scan
