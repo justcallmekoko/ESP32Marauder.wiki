@@ -52,6 +52,7 @@
   - [Headless Mode](headless-mode)
 - Hardware Guides
   - [Hardware Guide Index](hardware)
+  - [M5Stack Fire / Core2 AWS](m5stack-fire-and-core2-for-aws)
   - [GPS Modification](gps-modification)
   - [Antenna Options](antenna-options)
   - [Battery](battery)

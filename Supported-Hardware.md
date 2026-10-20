@@ -39,6 +39,8 @@ Always match the complete hardware name and binary suffix. Never substitute a bi
 | ESP32 LDDB / compatible headless ESP32 | ESP32 | `_esp32_lddb.bin` |
 | M5StickC Plus | ESP32 | `_m5stickc_plus.bin` |
 | M5StickC Plus 2 | ESP32 | `_m5stickc_plus2.bin` |
+| M5Stack Fire | ESP32 | `_m5stack_fire.bin` |
+| M5Stack Core2 for AWS | ESP32 | `_m5stack_core2_aws.bin` |
 | ESP32-S2 Reverse Feather | ESP32-S2 | `_rev_feather.bin` |
 | CYD 2432S028 | ESP32 | `_cyd_2432S028.bin` |
 | CYD 2432S024 GUITION | ESP32 | `_cyd_2432S024_guition.bin` |
@@ -58,6 +60,8 @@ Marauder v8, Mini v3, Dual Mini C5, ESP32-C5-DevKitC-1, and Marauder Pancake use
 LilyGo T-Dongle C5 uses its own 16 MB layout with 3 MB OTA application slots. Do not use the 8 MB C5 partition table on that device.
 
 Use the [JCMK Marauder Installer](https://justcallmekoko.github.io/MarauderInstaller/) whenever possible so the target, chip, offsets, and partition files are selected together.
+
+See [M5Stack Fire and Core2 for AWS](m5stack-fire-and-core2-for-aws) for controls, Faces keyboard behavior, GPS wiring, and flashing notes.
 
 ## Support Boundaries
 
