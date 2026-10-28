@@ -25,7 +25,7 @@ The ESP32 Marauder is a WiFi and Bluetooth analysis tool. It hosts a suite of ca
 Yes. We offer official hardware with the firmware preloaded at our [shop](https://www.justcallmekokollc.com)
 
 ## Can I build my own Marauder
-Yes, you can build your own Marauder. All you need is an ESP32 development board and a 2.8" ILI9341 TFT touch screen.
+Yes. Start with a target listed under [Supported Hardware](supported-hardware) and follow its exact wiring, display, flash-layout, and build configuration. ESP32-family boards and displays are not interchangeable merely because the processor family matches.
 
 ## I bought a Marauder and the screen is just black when I turn it on
 There have been some rare cases where the Marauder firmware was wiped from flash during transit through USPS. Reinstall the correct release binary by following [Update Firmware](update-firmware), or use [Installing Firmware From Source](installing-firmware-from-source) for a development build.
@@ -40,10 +40,10 @@ Refer to the wiring documentation shown in [IC Connections](https://github.com/j
 Refer to the wiring documentation shown in [IC Connections](https://github.com/justcallmekoko/ESP32Marauder/wiki/ic-connections#ili9341-tft-touch-screen)
 
 ## Does the Marauder firmware work on other ESP32 devices
-It is possible to get the Marauder firmware to work on many other ESP32 development boards some type of display. If you want to know if your display will work, check the original TFT_eSPI library. I will not be making changes to the Marauder source to make it function for any other specific displays. If you would like to create your own functionality, you may create a pull request.
+Use [Supported Hardware](supported-hardware) for maintained precompiled targets. Other ESP32-family boards may require a custom board configuration, display driver, pins, partition layout, and source build; do not flash a listed binary solely because the chip family appears compatible.
 
 ## I updated the Marauder and now the touch screen does not work
-If the screen does not work after updating the firmware, it is possible you used the incorrect firmware update file. If you marauder looks like [this](https://github.com/justcallmekoko/ESP32Marauder/raw/master/pictures/esp32marauder_thumbnail.jpg), then you must use the `old_hardware` update file. If your marauder looks like [this](https://github.com/justcallmekoko/ESP32Marauder/raw/master/pictures/IMG_0426.JPG?raw=true), then you must use the `new_hardware` update file. You can still update your marauder like normal, but thouch coordinates of your marauder are inverted. Imagine the marauder screen being upside down while your try to navigate it. Once you update with the proper firmware, it will return to normal. Following the instructions for [Update Firmware](update-firmware)
+A blank, inverted, or unresponsive display after an update usually indicates the wrong target binary or an incompatible partition/layout transition. Stop and match the complete hardware name and release suffix in [Supported Hardware](supported-hardware), then follow [Update Firmware](update-firmware). Do not choose a neighboring binary based only on appearance or processor family.
 
 ## My SD card is not detected by the Marauder
 Ensure the size of the SD card you are using is less than or equal to 32GB. If this is the case, try using an SD card by Sandisk. Some other brands of SD card such as Samsung cause the Marauder not to boot properly or not initialize the SD card. You will also want to make sure the SD card is initialized in Fat32. If you are running any version of Marauder earlier than v0.9.15, update to the latest firmware.
@@ -55,10 +55,10 @@ Make sure you followed [these steps](https://github.com/justcallmekoko/ESP32Mara
 Make sure you have installed [`lv-arduino`](https://github.com/lvgl/lv_arduino) and not [`lvgl`](https://github.com/lvgl/lvgl) in your Arduino IDE
 
 ## I can't connect to MarauderOTA when doing the MarauderOTA installation method
-Before you upload the MarauderOTA firmware to your ESP32, try changing the SSID and Password in the code to something different. Once you change it, upload the code and try the OTA update method again. Also make sure you refresh the page immediately after coming to the MarauderOTA update screen.
+MarauderOTA is a deprecated standalone installation method and is not exposed by v1.20 firmware. Use the [JCMK Marauder Installer](https://justcallmekoko.github.io/MarauderInstaller/) or another current path under [Update Firmware](update-firmware).
 
 ## My Flipper dev board reverts back to MarauderOTA after I disconnect it from power
-Ensure you follow the MarauderOTA instructions exactly as they are written. Take great care to follow steps 5, 13, and 16. If that doesn't work, consider using one of the other [firmware install options](https://github.com/justcallmekoko/ESP32Marauder/wiki/flipper-zero#firmware-install-options)
+MarauderOTA is deprecated. Reinstall the exact Flipper target with the [JCMK Marauder Installer](https://justcallmekoko.github.io/MarauderInstaller/) or a currently supported method under [Update Firmware](update-firmware).
 
 ## How do I use different attacks and scans on commandline
 Check out some of the workflow examples [here](https://github.com/justcallmekoko/ESP32Marauder/wiki/workflow-examples)

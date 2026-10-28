@@ -14,7 +14,7 @@ Blue status indicates a scanning/sniffing operation; red indicates active transm
 
 ## Firmware
 
-Use the release asset ending in `_marauder_dev_board_pro.bin`. The BFFB uses the same Marauder firmware target, although its additional Flipper-side RF hardware is documented separately.
+Use the release asset ending in `_marauder_dev_board_pro.bin`. The legacy BFFB uses this same target. BFFB v2 is ESP32-C5 hardware and instead uses `_esp32c5devkitc1.bin`; never substitute the Dev Board Pro binary on BFFB v2.
 
 ## GPS
 

@@ -3,4 +3,4 @@ The evilportal command spawns an access point and hosts a webserver. The webserv
 
 > **Privacy:** Censor does not protect submitted credentials, portal logs, or serial output. Use only test credentials with explicit authorization. See [Privacy and Data Handling](privacy-and-data-handling).
 
-See [evilportal](evilportal) for usage info.
+The v1.20 display flow requires choosing one AP name, reviewing the scope, and selecting **Start Attack**. See [Evil Portal Workflow](evil-portal-workflow) and [evilportal](evilportal) for display and CLI usage.

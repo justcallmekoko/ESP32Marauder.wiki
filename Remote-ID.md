@@ -1,10 +1,10 @@
 # Remote ID
 
-> **Release status:** Remote ID detection is available in nightly firmware built after October 3, 2026 and is planned for v1.18.0. It is not included in v1.17.0.
+> **Release status:** Remote ID detection shipped in v1.18.0 and is included in v1.20.0. It is not included in v1.17.0.
 
 Marauder can passively receive ASTM/OpenDroneID broadcasts from nearby aircraft and Remote ID modules. It does not transmit Remote ID data or query a network service.
 
-> **Privacy:** Remote ID output can include aircraft/operator identifiers and coordinates. Censor may mask supported display identifiers but does not redact coordinates, serial `RID` records, CSV, or GPX logs. See [Privacy and Data Handling](privacy-and-data-handling).
+> **Privacy:** Censor masks displayed UAS IDs, operator IDs, and fallback transmitter MAC addresses. It does not mask Self ID descriptions or coordinates. The `remoteid list` CLI currently reuses the censored list label, but `RID,` serial telemetry and `remoteid_N.log`/GPX files remain uncensored. See [Privacy and Data Handling](privacy-and-data-handling).
 
 ## Supported Transports
 
@@ -13,9 +13,11 @@ Marauder can passively receive ASTM/OpenDroneID broadcasts from nearby aircraft 
 - Bluetooth LE service data
 - BLE 5 extended advertisements on supported NimBLE 2 targets
 
+v1.20 accepts both the ASTM/ASD-STAN `FA:0B:BC` and legacy `90:3A:E6` Wi-Fi Beacon vendor identifiers. Its Wi-Fi NAN decoder accepts valid Remote ID service descriptors with varying attribute order, service instance, control, binding, and filter fields.
+
 The scanner prioritizes Wi-Fi NAN channel 6 and, on dual-band ESP32-C5 hardware, channel 149. It also visits other supported Wi-Fi channels to discover Beacon transmitters. Focused tracking revisits the selected device's last observed Wi-Fi channel.
 
-Older ESP32, ESP32-S2, and ESP32-S3 targets cannot receive 5 GHz broadcasts. Marauder v8 and Marauder Mini v3 use ESP32-C5 and can scan both 2.4 and 5 GHz.
+ESP32, ESP32-S2, and ESP32-S3 targets are limited to 2.4 GHz. ESP32-C5 targets marked as dual-band in [Supported Hardware](supported-hardware) can scan supported 2.4 and 5 GHz channels.
 
 ## Global Detector
 
@@ -24,7 +26,7 @@ Open **Wi-Fi > Sniffers > Remote ID Scan** to collect all detected Remote ID dev
 Each device row shows:
 
 - RSSI
-- Observed transport (`WB` for Wi-Fi Beacon, `WN` for Wi-Fi NAN, `BL` for legacy BLE, and `BE` for BLE extended advertisements)
+- Observed transport (`WB` for Wi-Fi Beacon, `WN` for Wi-Fi NAN, `B4` for legacy BLE advertisements, and `B5` for BLE 5 extended advertisements)
 - UAS ID, or transmitter MAC when no UAS ID has been decoded
 
 Records from multiple transports and rotating transmitter MAC addresses are reconciled by UAS ID when possible. A device is marked stale after 30 seconds without an update and normally expires after 120 seconds.
@@ -61,7 +63,7 @@ Not every transmitter supplies every field. Missing data remains omitted rather 
 
 When **Settings > Save PCAP** is enabled on a target with an SD card, each scan creates:
 
-- A `remoteid` CSV log containing identity, transport mask, channel, signal and packet statistics, lost/reacquired state, aircraft position and motion, operator position, and authentication metadata.
+- A comma-separated `remoteid_N.log` containing identity, transport mask, channel, signal and packet statistics, lost/reacquired state, aircraft position and motion, operator position, and authentication metadata.
 - `/remoteid_N.gpx`, containing a separate GPX track for every device that reports aircraft positions. A point is written only when that device supplies a new location, at no more than one point per second. The GPX file is finalized when the scan exits normally.
 
 Decoded observations are also printed to serial with an `RID,` prefix. The serial startup message reports the GPX filename when GPX logging starts.

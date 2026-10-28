@@ -2,7 +2,7 @@
 
 Marauder features are grouped by task. Availability depends on the selected hardware: display and input hardware control the on-device interface; Bluetooth, GPS, SD, 5 GHz, and direct-upload functions require corresponding hardware support.
 
-> **Privacy:** Scans, captures, logs, serial output, GPS records, and uploads can contain identifying or location-linked data. The Censor setting masks supported fields on the display only. See [Privacy and Data Handling](privacy-and-data-handling).
+> **Privacy:** Scans, captures, logs, serial output, GPS records, and uploads can contain identifying or location-linked data. The Censor setting primarily masks supported display fields; `remoteid list` currently reuses censored labels, while raw telemetry and saved data remain uncensored. See [Privacy and Data Handling](privacy-and-data-handling).
 
 ## Recon and Field Collection
 
@@ -15,7 +15,7 @@ Marauder features are grouped by task. Availability depends on the selected hard
 ## Wi-Fi
 
 - [Wi-Fi Sniffers](wifi-sniffers) — AP/station scans, packet capture, PMKID/EAPOL, deauthentication detection, signal and channel tools
-- [Remote ID](remote-id) — passive Wi-Fi/BLE detection, enumeration, relative-position display, and focused aircraft tracking (development)
+- [Remote ID](remote-id) — passive Wi-Fi/BLE detection, enumeration, relative-position display, and focused aircraft tracking
 - [Wi-Fi Scanners](wifi-scanners) — ping, ARP, port, SSH, and Telnet discovery after joining a network
 - [Wi-Fi Attacks](wifi-attacks) — active transmission tools for authorized testing
 - [Wi-Fi General](wifi-general) — target lists, SSIDs, MAC settings, saved Wi-Fi profiles, and Evil Portal file selection

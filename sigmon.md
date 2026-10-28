@@ -1,7 +1,3 @@
 # sigmon
-Shows changes in signal strength as long as the RSSI value changes by 5. Only access points marked as "selected" will be tracked. While scanning, channels are hopped once every second.
 
-See [Signal Monitor Workflow](signal-monitor-workflow) for examples.
-
-## Usage
-`sigmon`
+`sigmon` is not a v1.20 CLI command. Use `foxhunt` to follow a selected Wi-Fi or Bluetooth target by signal strength. See [Fox Hunt](fox-hunt) for target types and command usage.

@@ -1,10 +1,5 @@
 # scansta
-Does a scan of wireless stations/clients and saves them to a list to be used in future operations. This scan can be stopped with [stopscan](https://github.com/justcallmekoko/ESP32Marauder/wiki/stopscan). The [list](https://github.com/justcallmekoko/ESP32Marauder/wiki/list) of scanned stations can be shown with list and cleared with [clearlist](https://github.com/justcallmekoko/ESP32Marauder/wiki/clearlist).
 
-> **Privacy:** Station scans expose client MAC addresses and may reveal relationships to access points. Censor does not redact CLI output or retained lists. See [Privacy and Data Handling](privacy-and-data-handling).
+`scansta` is not a v1.20 CLI command. Use `scanall` to collect access points, stations, and observed station-to-AP relationships together. Use `list -c` to view retained stations and `stopscan` to stop collection.
 
-
-Before `scansta` can detect stations in range, you must scan for access points with [`scanap`](../scanap). During `scansta`, Marauder will only save scanned stations to the station list if they are associated with access points that are already part of the access point list generated from [`scanap`](../scanap).
-
-## Usage
-`scansta`
+> **Privacy:** Station scans expose client MAC addresses and may reveal relationships to access points. Censor does not generally redact CLI output or retained lists. See [Privacy and Data Handling](privacy-and-data-handling).

@@ -2,7 +2,7 @@
 
 Every supported Marauder target exposes a serial CLI. It is the primary interface for headless targets and an automation/diagnostic interface for display-equipped devices.
 
-> **Privacy:** Censor is a display-only setting. It does not redact CLI commands or serial output, including names, addresses, coordinates, scan results, portal submissions, and motion-monitor status. Protect terminal recordings and logs. See [Privacy and Data Handling](privacy-and-data-handling).
+> **Privacy:** Censor primarily protects the on-device display. The `remoteid list` command currently reuses censored labels; other CLI and serial output—including names, addresses, coordinates, scan results, portal submissions, raw `RID,` telemetry, and motion-monitor status—remains uncensored. Protect terminal recordings and logs. See [Privacy and Data Handling](privacy-and-data-handling).
 
 ## Connect
 
@@ -17,11 +17,11 @@ For a Flipper Zero WiFi Dev Board, connect it to the Flipper, enable the Flipper
 
 - Device/admin: `help`, `info`, `reboot`, `settings`, `led`, `update`
 - Lists and selection: `list`, `select`, `clearlist`, `save`, `load`, `ssid`
-- Wi-Fi scans/captures: `scanap`, `scansta`, `sniffbeacon`, `sniffdeauth`, `sniffpmkid`, `sniffsae`, `stopscan`
-- Analysis: `channel`, `sigmon`, `mactrack`, `pingscan`
+- Wi-Fi scans/captures: `scanall`, `sniffbeacon`, `sniffdeauth`, `sniffpmkid`, `sniffsae`, `remoteid`, `csimotion`, `stopscan`
+- Analysis: `channel`, `foxhunt`, `mactrack`, `pingscan`
 - Field collection: `recon`, `wardrive`, `gpsdata`
 - Wi-Fi connection and portal: `join`, `evilportal`
-- Bluetooth: `sniffbt`, `btwardrive`, advertisement/spoofing commands on Bluetooth-capable targets
+- Bluetooth: `sniffbt`, `blespam`, and supported spoofing commands on Bluetooth-capable targets
 - Storage: SPIFFS backup/restore and SD-backed save/load operations
 
 Command availability is hardware-dependent. The live `help` output is authoritative for the connected device.

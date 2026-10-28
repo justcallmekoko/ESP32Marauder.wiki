@@ -1,7 +1,10 @@
 # scanap
-Does a scan of wireless access points and saves them to a list to be used in future operations. This scan can be stopped with [`stopscan`](stopscan). The list of scanned access points can be shown with [`list`](list) and cleared with [`clearlist`](clearlist).
 
-> **Privacy:** AP scans expose SSIDs, MAC/BSSID values, security details, and proximity. Censor does not redact CLI output or retained lists. See [Privacy and Data Handling](privacy-and-data-handling).
+`scanap` is not a v1.20 CLI command. Use:
 
-## Usage
-`scanap`
+- `sniffbeacon` for AP-only collection
+- `scanall` for combined AP/station collection and relationship discovery
+
+Use `list -a` to view retained APs and `stopscan` to stop collection.
+
+> **Privacy:** AP scans expose SSIDs, MAC/BSSID values, security details, and proximity. Censor does not generally redact CLI output or retained lists. See [Privacy and Data Handling](privacy-and-data-handling).

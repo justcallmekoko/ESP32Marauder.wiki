@@ -1,18 +1,12 @@
-# Signal Monitor Workflow
+# Signal Monitor workflow
 
-1. Build list of target access points
-  - `scanap`  
-![image](https://user-images.githubusercontent.com/25190487/236300558-fa38c9b7-7c75-4cf0-853c-43543586ace3.png)
+The v1.20 CLI uses `foxhunt` for live signal following; the old `sigmon` command is not present.
 
-2. Display list of available access points
-  - `list -a`  
-![image](https://user-images.githubusercontent.com/25190487/236300601-a2e6b79b-6acd-453e-8525-71dcf1321ea7.png)
+1. Collect APs with `sniffbeacon` or collect AP/station relationships with `scanall`.
+2. Stop collection with `stopscan`.
+3. Review target indices with `list -a` or `list -c`.
+4. Start Fox Hunt for the desired target, for example:
+   - AP: `foxhunt -w <ap index>`
+   - Station: `foxhunt -s <ap index> <station index>`
 
-3. Select a target access points from the list. Multiple access points may be specified
-  - `select -a 0,1`  
-4. Verify access points 0 and 1 have been selected with list
-  - `list -a`  
-![image](https://user-images.githubusercontent.com/25190487/236300655-a9e5494e-b1a0-4d80-9467-c4e0c5634889.png)
-
-5. Execute a signal monitor session
-  - `sigmon`
+See [Fox Hunt](fox-hunt) for all supported Wi-Fi and Bluetooth target types.

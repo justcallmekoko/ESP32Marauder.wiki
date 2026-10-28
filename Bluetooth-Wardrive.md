@@ -1,29 +1,5 @@
 # Bluetooth Wardrive
 
-> **Privacy:** Bluetooth Wardrive can pair Bluetooth identifiers and names with precise location data. Censor affects supported display fields only and does not redact saved logs, coordinates, or serial output. See [Privacy and Data Handling](privacy-and-data-handling).
-This function allows users to detect bluetooth devices and save their information along with location data to a log file. This function requires the [GPS Modification](gps-modification). Devices are only displayed and logged on first detection. To exit the scan session, tap anywhere on the screen.
+Bluetooth Wardrive is not exposed by the v1.20 display menu or CLI. Older documentation and dormant source constants may still refer to `btwardrive`, but the current command is not registered and no Bluetooth Wardrive scan is dispatched.
 
-During a continuous bluetooth wardrive, the function is the same except device information is not cached and therefore will continue to display and log repeat detections.
-
-The following information is displayed on screen while sniffing:
-
-  - Source MAC
-  - Latitude and Longitude (if valid fix)
-  - "No Fix" (if no valid fix)
-
-## Menu Path
-`Bluetooth`>`Sniffers`>`Bluetooth Wardrive`
-
-## CLI
-This function is available for use via the [Marauder CLI](https://github.com/justcallmekoko/ESP32Marauder/wiki/cli). The following documentation describes command usage. The bluetooth wardrive function can be stopped with [stopscan](https://github.com/justcallmekoko/ESP32Marauder/wiki/stopscan).
-
-### Usage
-`btwardrive [-c]`
-
-### Arguments
-| Argument | Required/Optional | Description |
-| -------- | ----------------- | ----------- |
-| `-c` | Optional | Do not filter on repeat device detection |
-
-## Bluetooth Wardrive Log Output
-Logs are saved to the onboard SD card or to the Flipper SD card (if you have the serial firmware installed) with the prefix "bt_wardrive_".
+For current supported Bluetooth collection, use [Bluetooth Sniffers](bluetooth-sniffers) or [Recon](recon). Recon can retain BLE observations and GPS-fix state when the build and hardware provide those capabilities.

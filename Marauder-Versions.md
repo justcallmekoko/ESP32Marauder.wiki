@@ -8,7 +8,7 @@ For every precompiled community and development-board target, see [Supported Har
 
 - [Marauder v8](marauder-v8) — full-size touch interface, ESP32-C5, dual-band Wi-Fi, BLE, SD, and GPS
 - [Marauder Mini v3](marauder-mini-v3) — compact ESP32-C5 platform with display, 5-way controls, SD, and GPS
-- [BFFB v2](bffb) — Flipper Zero expansion with ESP32 Marauder, GPS, SD, nRF24, and sub-GHz radios
+- [BFFB v2](bffb) — Flipper Zero expansion with ESP32-C5 Marauder, GPS, SD, nRF24, and sub-GHz radios
 
 ## Legacy and 2.4 GHz Hardware
 

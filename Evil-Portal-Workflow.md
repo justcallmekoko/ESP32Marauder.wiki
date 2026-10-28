@@ -1,62 +1,29 @@
 # Evil Portal Workflow
-The following documentation describes the process for configuring and executing Evil Portal. Logged usernames and passwords will be stored in `evil_portal_x.log` on the root of your SD card. For more usage and requirement information, see [evilportal](evilportal).
 
-1. [Prepare Your HTML](#prepare-your-sd-card)
-2. [Prepare Your AP Configuration](#prepare-your-ap-configuration)
-    - [Using SSID List](#using-ssid-list)
-    - [Using Access Point List](#using-access-point-list)
-    - [Using Configuration File](#using-configuration-file)
+The following describes configuring and executing Evil Portal. Logged usernames and passwords are stored in `evil_portal_x.log` on the SD card. Use only test credentials with explicit authorization. See [evilportal](evilportal) for requirements and CLI syntax.
 
-## Important Note 1
-As of v0.11.0 of the Marauder firmware, this attack will require an SD card to be attached directly to your ESP32. This may change in later versions, but for now you will be required to follow [these instructions](https://github.com/justcallmekoko/ESP32Marauder/wiki/flipper-zero#sd-card-modification) to ensure you have this capability.
+## Prepare HTML
 
-## Important Note 2
-If you have the [EPDeauth setting](https://github.com/justcallmekoko/ESP32Marauder/wiki/marauder-settings) enabled, any APs in your list marked as selected will be targeted for a deauthentication attack while Evil Portal is running. The goal being, if you are cloning an active access point as your Evil Portal AP, clients using the legitimate access points are deauthenticated and forced to use the Evil Portal AP. Additionally you can mark multiple APs as selected. This is particularly useful if you have a WLAN with 2.4ghz and 5ghz access points (Homenetwork-2-4 and Homenetwork-5). Both access points can be the subject of a deauthentication attack while you mimic one of them as your Evil Portal AP. This is mostly relevant for dual-band chips like the ESP32-C5.
+Select the HTML file through **WiFi > General > Select EP HTML File**, or place `index.html` on the SD-card root. The CLI can use `evilportal -c sethtml <file.html>` or `evilportal -c start -w <file.html>`.
 
-## Prepare Your HTML
-1. Select an html file from [this page](https://github.com/bigbrodude6119/flipper-zero-evil-portal/tree/main/portals)
-2. Rename the file to `index.html`
-3. Place the file on the root of your ESP32 SD card  
+## Display workflow (v1.20)
 
-**OR**  
-1. Place all HTML files from [this page](https://github.com/bigbrodude6119/flipper-zero-evil-portal/tree/main/portals) on your SD card root
-2. Use `evilportal -c sethtml <html.html>` to select any of the acquired HTML files  
+1. Open **WiFi > Attacks > Evil Portal**.
+2. Choose exactly one portal name from:
+   - **AP Config** — `/ap.config.txt` on SD
+   - **Access Points** — one retained scanned AP
+   - **User SSIDs** — one retained SSID
+3. Review the selected portal scope. Scanned AP and user-SSID choices show the selected name; **AP Config** shows `Portal: AP Config`, not the SSID read from the file.
+4. Choose **Start Attack**.
 
-**OR**
-1. Place all HTML files from [this page](https://github.com/bigbrodude6119/flipper-zero-evil-portal/tree/main/portals) on your SD card root
-2. Use [Select EP HTML File](https://github.com/justcallmekoko/ESP32Marauder/wiki/select-ep-html-file) to select any of the acquired HTML files
+Entering the guided Evil Portal flow clears inherited AP selections. Choosing **Access Points** selects only that AP; **User SSIDs** and **AP Config** leave no scanned AP selected. If `EPDeauth` is enabled, only the explicitly selected scanned AP can become the deauthentication target. HTML must still be prepared before starting. The review screen checks only that a portal scope was chosen; it does not validate HTML availability or display the SSID loaded from `/ap.config.txt`.
 
-## Prepare Your AP Configuration
-Select one of the following options to proceed. Keep in mind, Marauder's default AP name selection priority is as follows: 
-1. SSID list
-2. Selected AP list
-3. `/ap.config.txt` from SD card
+## CLI workflow
 
-### Using SSID List
-1. Use the [ssid](ssid) command to add one SSID to your list of SSIDs
-    - `ssid -a -n FreeWiFi`
-2. Check your [list](list) of SSIDs to ensure the SSID has been properly added
-    - `list -s`
-3. Execute the [evilportal](evilportal) command and pay attention to the on-screen output
-    - `evilportal -c start`
+CLI Evil Portal starts immediately and retains the legacy source priority:
 
-### Using Access Point List
-1. Scan for surrounding access points in your area using [scanap](scanap)
-    - `scanap`
-2. Stop the AP scan with [stopscan](stopscan)
-    - `stopscan`
-3. List the scanned access points using [list](list)
-    - `list -a`
-4. Select the desired access point from the list using [select](select)
-    - `select -a <index>`
-5. List the access points again to ensure the AP you selected shows "selected"
-    - `list -a`
-6. Execute the [evilportal](evilportal) command and pay attention to the on-screen output
-    - `evilportal -c start`
+1. First user SSID
+2. First selected AP
+3. `/ap.config.txt`
 
-### Using Configuration File
-1. Create a file named `ap.config.txt`
-2. Place the desired name of your access point
-3. Re-insert the SD card into the ESP32 connected SD card slot
-4. Execute the [evilportal](evilportal) command and pay attention to the on-screen output
-    - `evilportal -c start`
+Use `sniffbeacon` or `scanall` for AP collection, stop collection with `stopscan`, use `select -a <index>` for a CLI AP target, and run `evilportal -c start` to launch. `evilportal -c setap <index>` chooses an AP name but does not clear other global AP selections.

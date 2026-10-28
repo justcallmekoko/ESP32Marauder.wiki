@@ -3,7 +3,7 @@
 The Wi-Fi menu is organized by task:
 
 - [Sniffers](wifi-sniffers) — observe, capture, count, and locate radio activity
-- [Remote ID](remote-id) — passively detect and track compatible aircraft broadcasts (development)
+- [Remote ID](remote-id) — passively detect and track compatible aircraft broadcasts
 - [Scanners](wifi-scanners) — discover services and hosts after joining an authorized network
 - [Wardriving](wardrive) — create GPS-tagged AP or station logs and upload saved sessions
 - [Attacks](wifi-attacks) — active frame-transmission tools for authorized testing

@@ -10,7 +10,7 @@ Always match the complete hardware name and binary suffix. Never substitute a bi
 | --- | --- | --- | --- | --- |
 | Marauder v8 | ESP32-C5 | 2.8-inch touch UI + CLI | dual-band Wi-Fi, BLE, SD, GPS | `_v8.bin` |
 | Marauder Mini v3 | ESP32-C5 | 128x128 display, 5-way control + CLI | dual-band Wi-Fi, BLE, SD, GPS | `_mini_v3.bin` |
-| BFFB v2 | ESP32 | Flipper companion/CLI | SD and GPS; separate nRF24 and sub-GHz radios | `_marauder_dev_board_pro.bin` |
+| BFFB v2 | ESP32-C5 | Flipper companion/CLI | dual-band Wi-Fi, BLE, SD and GPS; separate nRF24 and sub-GHz radios | `_esp32c5devkitc1.bin` |
 
 ## Maintained Official and Legacy Hardware
 
@@ -46,14 +46,20 @@ Always match the complete hardware name and binary suffix. Never substitute a bi
 | CYD 3.5 inch | ESP32 | `_cyd_3_5_inch.bin` |
 | M5 Cardputer | ESP32-S3 | `_m5cardputer.bin` |
 | M5 Cardputer ADV | ESP32-S3 | `_m5cardputer_adv.bin` |
-| ESP32-C5-DevKitC-1 | ESP32-C5 | `_esp32c5devkitc1.bin` |
+| M5Stack Core2 for AWS | ESP32 | `_m5stack_core2_aws.bin` |
+| ESP32-C5-DevKitC-1 / BFFB v2 / C5 Lowkey / Marauder C5 Adapter | ESP32-C5 | `_esp32c5devkitc1.bin` |
+| Seeed XIAO ESP32-C5 | ESP32-C5 | `_xiao_esp32c5.bin` |
+| Waveshare ESP32-C5-Touch-LCD-3.5 | ESP32-C5 | `_ws_c5_35.bin` |
+| POOM | ESP32-C5 | `_poom.bin` |
 | LilyGo T-Dongle C5 | ESP32-C5 | `_t_dongle_c5.bin` |
 | M5 Nano C6 | ESP32-C6 | `_m5nanoc6.bin` |
 | Marauder Pancake | ESP32-C5 | `_pancake.bin` |
 
+The Waveshare C5 3.5 target includes FT6336 touch, AXP2101 battery reporting, and LC76G I²C GPS support. GPIO 27 is used for I²C SDA, so that target does not provide the earlier NeoPixel behavior.
+
 ## ESP32-C5 Flash Layouts
 
-Marauder v8, Mini v3, Dual Mini C5, ESP32-C5-DevKitC-1, and Marauder Pancake use the 8 MB `default_8MB` layout. Application binaries begin at `0x10000`; a clean install must use the matching bootloader and partition table.
+Marauder v8, Mini v3, Dual Mini C5, ESP32-C5-DevKitC-1 and its BFFB v2/C5 Lowkey/Marauder C5 Adapter aliases, Seeed XIAO ESP32-C5, Waveshare ESP32-C5-Touch-LCD-3.5, POOM, and Marauder Pancake use the 8 MB `default_8MB` layout. Application binaries begin at `0x10000`; a clean install must use the matching bootloader and partition table.
 
 LilyGo T-Dongle C5 uses its own 16 MB layout with 3 MB OTA application slots. Do not use the 8 MB C5 partition table on that device.
 

@@ -4,18 +4,18 @@ Marauder can display, retain, transmit, or export radio and network observations
 
 ## What Censor Protects
 
-When **Settings > Censor** is enabled, supported access-point names, Bluetooth device names, MAC addresses, and BSSIDs are masked on the Marauder display. The change takes effect immediately. Names keep their first three characters and MAC/BSSID values keep their first two bytes; the remaining characters or bytes are replaced with `X`.
+When **Device > Settings > Censor** is enabled, supported access-point names, Bluetooth device names, MAC addresses, BSSIDs, Remote ID UAS IDs, operator IDs, and fallback transmitter MAC addresses are masked on the Marauder display. The change takes effect immediately. Names keep their first three characters and MAC/BSSID values keep their first two bytes; the remaining characters or bytes are replaced with `X`.
 
-Censor is a display aid, not a data-sanitization system. It does **not** redact:
+Censor is a display aid, not a data-sanitization system. The `remoteid list` CLI currently reuses the censored display label; other CLI and serial output remains uncensored. It does **not** redact:
 
-- Serial or CLI output
+- Other serial or CLI output, including `RID,` telemetry
 - PCAP packet captures
 - Wardrive, Recon, Remote ID, GPS, GPX, or other log files
 - Saved AP, station, SSID, or Bluetooth lists
 - Evil Portal submissions
 - Files viewed, copied, backed up, or exported from SD/SPIFFS
 - Data uploaded to WiGLE, WDGWars, or another service
-- IP addresses, GPS coordinates, raw frame contents, or arbitrary text outside the supported display fields
+- IP addresses, GPS coordinates, raw frame contents, Remote ID Self ID descriptions, or arbitrary text outside the supported display fields
 
 Treat the original data as sensitive even when the screen appears censored. Review and sanitize recordings, terminal output, screenshots, captures, and exported files before sharing them.
 

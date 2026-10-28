@@ -1,25 +1,27 @@
-# Deauth Flood
+# Deauth
 
 ### Menu Location
-`WiFi`>`Attacks`>`Deauth Flood`  
 
-### Info
-The ESP32 is capable of transmitting specially crafted WiFi packets.
-Before executing deauth flood attack on the ESP32 Marauder, you must build a list of available access points and select which access points to target. See [Scan APs](scan-aps) and [Select APs](select-aps) for more details on how to build a target list.
+**WiFi > Attacks > Deauth**
 
-Once a proper target list has been built, an deauth flood can be executed by simply selecting the menu option. The packet transmission rate will be displayed on screen. The attack can be ended by touching the screen.
+v1.20 uses a guided per-AP plan instead of immediately starting from one global selection list. Choose an AP, then choose its target mode:
 
-**NOTE: The more target networks selected, the less effective the attack will be. More networks means more time must be taken to send packets to each access point.**
+- **Broadcast** — send broadcast deauthentication frames for that AP.
+- **All Stations** — target every station discovered for that AP.
+- **Pick Stations** — target only selected discovered stations for that AP.
 
-The deauthentication packet is defined in [WiFiScan.h](https://github.com/justcallmekoko/ESP32Marauder/blob/master/esp32_marauder/WiFiScan.h) as the following:  
-```C++
-    uint8_t deauth_frame_default[26] = {
-                              0xc0, 0x00, 0x3a, 0x01,
-                              0xff, 0xff, 0xff, 0xff, 0xff, 0xff,
-                              0x00, 0x00, 0x00, 0x00, 0x00, 0x00,
-                              0x00, 0x00, 0x00, 0x00, 0x00, 0x00,
-                              0xf0, 0xff, 0x02, 0x00
-                          };
-```
+Use **Add Another AP** to build a mixed plan—for example, broadcast on one AP and select individual stations on another. **All Stations** is valid only when the AP has discovered stations; **Pick Stations** requires at least one station selection. Review the complete plan and choose **Start Attack**.
 
-As the marauder iterates through the list of access points, the probe request packet is populated with the information of each "active" access point.
+Run **WiFi > Sniffers > Scan AP/STA** first when using station modes. The attack can be ended with the target's normal scan-exit control.
+
+The more APs included, the less airtime each receives.
+
+## CLI
+
+The CLI retains the legacy list model:
+
+- `attack -t deauth` — selected APs, broadcast destination
+- `attack -t deauth -c` — selected stations associated with selected APs
+- `attack -t deauth -s <source> -d <destination>` — manual addresses
+
+See [Deauthentication Attack Workflow](deauthentication-attack-workflow).

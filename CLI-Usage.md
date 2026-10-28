@@ -9,15 +9,15 @@ Run `help` on the connected Marauder for the exact command and option set compil
 
 ## Wi-Fi and Network
 
-- [scanap](scanap), [scansta](scansta), [select](select), [list](list), [clearlist](clearlist)
-- [channel](channel), [sigmon](sigmon), [mactrack](mactrack)
+- `scanall`, [sniffbeacon](sniffbeacon), [select](select), [list](list), [clearlist](clearlist). The old `scanap` and `scansta` commands are not present in v1.20.
+- [channel](channel), [foxhunt](fox-hunt), [mactrack](mactrack)
 - [sniffbeacon](sniffbeacon), [sniffdeauth](sniffdeauth), [sniffpmkid](sniffpmkid), [sniffsae](sniffsae), [stopscan](stopscan)
-- [remoteid](remote-id) `scan`, `list`, `track`, and `clear` (development)
+- [remoteid](remote-id) `scan`, `list`, `track`, and `clear`
 - [csimotion](csi-motion-monitor#headless-and-serial-use) `start`, `status`, and `recalibrate`; use `stopscan` to exit
 - [attack](attack), [evilportal](evilportal), [join](join), [pingscan](pingscan)
 
 ## Field Collection and Bluetooth
 
 - [recon](recon), [wardrive](wardrive), [gpsdata](gpsdata)
-- [sniffbt](sniffbt), [btwardrive](bluetooth-wardrive)
-- [sourapple](sour-apple), [samsungblespam](samsung-ble-spam), [swiftpair](swiftpair-spam), [spoofat](spoof-airtag)
+- [sniffbt](sniffbt)
+- `blespam -t <sourapple/applejuice/google/samsung/windows/flipper/all>` and [spoofat](spoof-airtag). The old standalone BLE-spam commands and `btwardrive` are not present in v1.20.

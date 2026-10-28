@@ -57,7 +57,7 @@ The following tables describes the physical connections between the ESP32 and ES
 | GPIO27 | TX |
 
 The ESP32 and ESP8266 communicate over [HardwareSerial](https://github.com/arduino/ArduinoCore-avr/blob/master/cores/arduino/HardwareSerial.cpp)
-The ESP32 sends a heart beat to the ESP8266 every 1000ms and serves as a USB-Serial proxy to update the ESP8266's firmware when needed. The ESP32 is able to reboot the ESP8266 and select its boot mode. See [ESP8266 Update](esp8266-update) for more information.
+Legacy Marauder 7/Centauri hardware used the ESP32 as a USB-serial proxy for its secondary ESP8266. The v1.20 firmware no longer exposes the old ESP8266 Update menu path; see [ESP8266 Update](esp8266-update) for the current support status.
 
 ### ATmega32u4
 The ATmega32u4 is only available in certain versions of the ESP32 Marauder. Early versions of the ESP32 Marauder do not feature this chip. The ATmega32u4 is responsible for executing keystroke injection attacks driven by the ESP32. More information about the keystroke injection attacks of the ESP32 Marauder can be found at [BadUSB](badusb). More information about the ATmega32u4 can be found [here](https://datasheet.lcsc.com/lcsc/1809032024_Microchip-Tech-ATMEGA32U4-MU_C112161.pdf).

@@ -1,5 +1,5 @@
 # Info
-The info command will display information about your device as well as certain scan data.
+The `info` command displays firmware version, hardware name, fitted radio module FCC ID, running application partition, ESP-IDF version, bypass state, and interface MAC addresses. With `-a`, it displays retained scan data for one access point.
 
 > **Privacy:** Access-point details may include uncensored SSIDs, MAC/BSSID values, and channel/security metadata in serial output. Censor is display-only. See [Privacy and Data Handling](privacy-and-data-handling).
 

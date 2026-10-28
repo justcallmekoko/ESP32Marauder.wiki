@@ -1,11 +1,25 @@
 # Association Sleep Attack
-In an association sleep attack, an attacker forges an Association Request frame that has the power-management “sleep” bit set and uses the victim’s MAC address. Because the frame is unauthenticated, a 802.11w-protected AP should reject it, yet, thinking the client is asleep, it buffers the follow-up SA-Query “are-you-alive?” messages instead of sending them. When the SA-Query timer expires the AP assumes the client is gone and tears down the protected session, silently kicking the real user off the network. In this way a single spoofed, plaintext frame bypasses Management Frame Protection and performs a denial-of-service against the victim. More information on how the attack functions can be found [here](https://papers.mathyvanhoef.com/wisec2022.pdf).
 
-If you chose the full coverage attack, all stations associated with APs marked as selected will be attacked. If you choose "targeted", only stations marked as selected will be attacked, regardless of which APs are marked as selected.
+In an association sleep attack, a forged Association Request uses a station's MAC address and sets the power-management sleep bit. See the linked [research](https://papers.mathyvanhoef.com/wisec2022.pdf) for protocol details and affected implementations.
+
+## Display workflow
+
+Open **WiFi > Attacks > Assoc Sleep**. For each AP, choose:
+
+- **All Stations** — every discovered station associated with that AP
+- **Pick Stations** — only selected stations associated with that AP
+
+Different APs can use different modes in one plan. **All Stations** requires discovered stations; **Pick Stations** requires at least one selected station. Verify the complete scope on **Review Attack** before choosing **Start Attack**. This attack never uses a broadcast profile.
+
+Run [Scan AP/STA](scan-all) before building station profiles.
 
 ## CLI Usage
+
 `attack -t sleep [-c]`
 
-| Argument | Required/Optional | Description |
-| -------- | ----------------- | ----------- |
-| `-c` | Optional | Only attack stations marked as selected|
+| Argument | Description |
+| --- | --- |
+| no `-c` | Target all discovered stations associated with selected APs |
+| `-c` | Target selected stations across all retained AP/station relationships; AP selection is not required for this mode |
+
+The CLI does not support mixed per-AP profile modes.

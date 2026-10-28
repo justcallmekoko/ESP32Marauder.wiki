@@ -35,7 +35,8 @@ An application-only `.bin` is not a complete clean-install package. On a blank d
 | Marauder v8 | `_v8.bin` |
 | Marauder Mini v3 | `_mini_v3.bin` |
 | Dual Mini C5 | `_dual_mini_c5.bin` |
-| Dev Board Pro / BFFB | `_marauder_dev_board_pro.bin` |
+| Dev Board Pro / legacy BFFB | `_marauder_dev_board_pro.bin` |
+| BFFB v2 / C5 Lowkey / Marauder C5 Adapter | `_esp32c5devkitc1.bin` |
 | Flipper Zero WiFi Dev Board | `_flipper.bin` |
 | Flipper Zero Multi Board S3 | `_multiboardS3.bin` |
 | ESP32 LDDB | `_esp32_lddb.bin` |
@@ -48,7 +49,11 @@ An application-only `.bin` is not a complete clean-install package. On a blank d
 | CYD 3.5 inch | `_cyd_3_5_inch.bin` |
 | M5 Cardputer | `_m5cardputer.bin` |
 | M5 Cardputer ADV | `_m5cardputer_adv.bin` |
+| M5Stack Core2 for AWS | `_m5stack_core2_aws.bin` |
 | ESP32-C5-DevKitC-1 | `_esp32c5devkitc1.bin` |
+| Seeed XIAO ESP32-C5 | `_xiao_esp32c5.bin` |
+| Waveshare ESP32-C5-Touch-LCD-3.5 | `_ws_c5_35.bin` |
+| POOM | `_poom.bin` |
 | LilyGo T-Dongle C5 | `_t_dongle_c5.bin` |
 | M5 Nano C6 | `_m5nanoc6.bin` |
 | Marauder Pancake | `_pancake.bin` |
@@ -57,7 +62,7 @@ Download application files from the official [ESP32Marauder releases](https://gi
 
 ## ESP32-C5 Layout Warning
 
-V8, Mini v3, Dual Mini C5, ESP32-C5-DevKitC-1, and Pancake use the 8 MB `default_8MB` layout with application offset `0x10000`. LilyGo T-Dongle C5 uses a separate 16 MB layout. Never mix those partition tables.
+V8, Mini v3, Dual Mini C5, ESP32-C5-DevKitC-1 and its BFFB v2/C5 aliases, Seeed XIAO ESP32-C5, Waveshare C5 3.5, POOM, and Pancake use the 8 MB `default_8MB` layout with application offset `0x10000`. LilyGo T-Dongle C5 uses a separate 16 MB layout. Never mix those partition tables.
 
 If a C5 device currently uses an older/different layout, perform one clean catalog installation. Only then use application-only update methods.
 

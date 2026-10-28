@@ -1,12 +1,20 @@
 # BFFB
 
-BFFB is an official Flipper Zero expansion platform combining an ESP32 Marauder, GPS, SD storage, dual CC1101 radios, and an amplified nRF24 module.
+BFFB is an official Flipper Zero expansion platform combining an ESP32 Marauder subsystem, GPS, SD storage, dual CC1101 radios, and an amplified nRF24 module. The original BFFB and BFFB v2 use different Marauder targets and must not share firmware binaries.
 
 ## Marauder Subsystem
 
-The ESP32 provides 2.4 GHz Wi-Fi and Bluetooth Marauder functions through the Flipper companion or serial CLI. It uses the release asset ending in `_marauder_dev_board_pro.bin`.
+### Legacy BFFB
 
-The GPS is connected to the ESP32 for GPS logging and wardriving; it is not a direct Flipper GPS peripheral. The MicroSD card belongs to the Marauder subsystem.
+Legacy BFFB hardware uses an ESP32 with 2.4 GHz Wi-Fi and Bluetooth. Select **Dev Board Pro / BFFB** and use the release asset ending in `_marauder_dev_board_pro.bin`.
+
+### BFFB v2
+
+BFFB v2 uses an ESP32-C5-WROOM-U with dual-band Wi-Fi and Bluetooth. Select **BFFB v2** or the catalog's ESP32-C5 DevKit-compatible target and verify the release asset ends in `_esp32c5devkitc1.bin`.
+
+Never substitute the legacy Dev Board Pro binary on BFFB v2.
+
+The GPS is connected to the Marauder subsystem for GPS logging and wardriving; it is not a direct Flipper GPS peripheral. The MicroSD card also belongs to the Marauder subsystem.
 
 ## Flipper RF Subsystems
 
@@ -20,10 +28,10 @@ Only one shared SPI module can be active at a time. Use the lower switch to sele
 
 ## Antenna Order
 
-From left to right, the documented antenna order is: `2.4/5 GHz-rated`, `400 MHz`, `900 MHz`, `GPS`, `2.4/5 GHz-rated`. The Marauder and nRF24 subsystems on this hardware operate in the 2.4 GHz band; the included outer antennas are rated for both 2.4 and 5 GHz.
+From left to right, the documented antenna order is: `2.4/5 GHz-rated`, `400 MHz`, `900 MHz`, `GPS`, `2.4/5 GHz-rated`. The outer antennas are rated for 2.4 and 5 GHz; actual band support depends on the installed BFFB revision.
 
 ## Updating
 
-Update the ESP32 Marauder subsystem with the [JCMK Marauder Installer](https://justcallmekoko.github.io/MarauderInstaller/), a compatible Flipper/USB flasher, or [SD Update](sd-update). Select **Dev Board Pro/BFFB** and verify `_marauder_dev_board_pro.bin`.
+Use the [JCMK Marauder Installer](https://justcallmekoko.github.io/MarauderInstaller/) whenever possible and select the exact BFFB revision. Confirm the processor and binary suffix before flashing.
 
 The v2 enclosure faceplate model is included in the ESP32Marauder repository hardware files.

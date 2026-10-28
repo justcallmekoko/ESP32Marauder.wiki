@@ -13,7 +13,7 @@ SSIDs can be added to the list by using [Generate SSIDs](generate-ssids) and [Ad
 
 > **Privacy:** Every listed SSID is broadcast over the air. Censor does not alter transmitted SSIDs, BSSIDs, or serial output. Do not include private text or identifiers you are not authorized to transmit. See [Privacy and Data Handling](privacy-and-data-handling).
 
-SSIDs can be cleared from the list by [Reboot](reboot) or [Clear SSIDs](clear-ssids).
+SSIDs can be cleared from the list by [Reboot](reboot) or [Clear SSIDs](clear-ssids). In v1.20, opening **Beacon Spam List** displays the retained SSIDs as a target picker. Select the SSIDs to transmit, choose **Review / Continue**, verify the count, and then choose **Start Attack**. The CLI command `attack -t beacon -l` continues to use the global selected SSID list.
 
 ### Transmitting
 The base data required for all beacon frame to transmit successfully is hardcoded in the Marauder firmware.  

@@ -11,6 +11,7 @@ Display and manage settings for the ESP32 Marauder firmware. For more informatio
 | `-r` | Optional | Restore settings to default |
 
 #### Examples
-`settings`: Displays settings available for management  
-`settings -s ForcePMKID enable`: Enables deauthentication packets while sniffing for PMKID  
+`settings`: Displays settings available for management
+`settings -s ForcePMKID enable`: Enables deauthentication packets while sniffing for PMKID
+`settings -s Censor enable`: Masks supported identifiers on the display and the current `remoteid list` label; stored logs and raw telemetry remain uncensored
 `settings -r`: Restores all settings to their default values
