@@ -33,6 +33,10 @@ This function is available for use via the [Marauder CLI](cli). The following do
 ## Wardrive Log Output
 Logs are saved to the onboard SD card or to the Flipper SD card (if you have the serial firmware installed) with the prefix "wardrive_". These files can be uploaded to [wigle.net](https://www.wigle.net) and will count towards your personal stats.
 
+## Sanitize Logs with Wardacted
+
+Before sharing or publishing a wardrive log, you can process it with [Wardacted](wardacted), a free browser-based redaction tool. Wardacted can remove records by polygon or circle geofence and by optional SSID, MAC address, or regular-expression rules. Log contents and sanitized output remain in your browser.
+
 ## Direct Upload
 Marauder supports the ability to upload your wardriving log files directly to WDGWars and WiGLE. For more information, please check the documentation [here](https://github.com/justcallmekoko/ESP32Marauder/wiki/wardriving-direct-upload)
 

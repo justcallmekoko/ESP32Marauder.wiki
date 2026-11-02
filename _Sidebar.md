@@ -29,6 +29,7 @@
     - [Remote ID](remote-id)
     - [Scanners](wifi-scanners)
     - [Wardrive](wardrive)
+    - [Wardacted Log Redaction](wardacted)
     - [Direct Upload](wardriving-direct-upload)
     - [Attacks](wifi-attacks)
     - [General / Saved Wi-Fi](wifi-general)

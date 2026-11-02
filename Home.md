@@ -11,6 +11,7 @@ Use Marauder only on systems and radio environments you own or are explicitly au
 - **Official JustCallMeKoko product:** [Official Marauder Hardware](marauder-versions)
 - **Learn the interface:** [Applications](applications), [Menu Navigation](menu-navigation), or [Command Line Interface](cli)
 - **Install or update firmware:** [Update Firmware](update-firmware)
+- **Sanitize wardrive logs:** [Wardacted Log Redaction](wardacted)
 - **Solve a problem:** [FAQ](faq) and [Troubleshooting](troubleshooting)
 - **See what changed:** [v1.17.0 Changes](version-1.17.0)
 
