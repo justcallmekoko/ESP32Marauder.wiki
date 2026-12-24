@@ -1,5 +1,5 @@
 # Flock Sniff
-Flock Sniff uses a combination of Bluetooth and WiFi sniffing methods to detect misconfigured or legacy Flock Safety cameras. Certain models of Flock cameras have remote batteries which relay battery health information over Bluetooth to the camera itself. This Bluetooth traffic, once detected, presents a high likelihood the device is indeed a Flock camera. Additionally Flock Safety devices which are misconfigured or in a troubleshooting state emit probe requests in search of admin devices or beacon frames to allow Flock admins to configure them over the air. This traffic can also be detected. For additional information on Flock Safety cameras and their vulnerabilities, check [this blog](https://gainsec.com/2025/09/27/button-presses-to-shell-on-flock-safety-license-plate-cameras-over-wi-fi/). For other information regarding detection, check this blog post [here](https://www.ryanohoro.com/post/spotting-flock-safety-s-falcon-cameras).
+Flock Sniff looks for Flock-related BLE manufacturer data, advertised names, service identifiers, and listed MAC manufacturer prefixes. A prefix match alone can count as a BLE candidate, so false positives are possible. It also hops Wi-Fi channels to check probe requests for a matching vendor prefix, wildcard SSID, and vendor signature, and saves a Flock PCAP. Wardrive uses the same Wi-Fi probe check. These are candidate detections, not proof that a particular device is a Flock camera. See [Flock Wardrive](flock-wardrive) for how observations appear in the wardrive dashboard.
 
 > **Privacy:** Detected radio identifiers and proximity can reveal security-equipment locations. Censor affects supported display fields only and does not redact serial output or retained observations; a detection is not definitive device attribution. See [Privacy and Data Handling](privacy-and-data-handling).
 
@@ -7,6 +7,6 @@ Flock Sniff uses a combination of Bluetooth and WiFi sniffing methods to detect 
 `Bluetooth`>`Sniffers`>`Flock Sniff`
 
 ## CLI
-This function is available for use via the [Marauder CLI](https://github.com/justcallmekoko/ESP32Marauder/wiki/cli). The following documentation describes command usage. The Airtag Sniff function can be stopped with [stopscan](https://github.com/justcallmekoko/ESP32Marauder/wiki/stopscan).
+This function is available through the [Marauder CLI](cli). Stop Flock Sniff with [stopscan](stopscan).
 
 `sniffbt -t flock`

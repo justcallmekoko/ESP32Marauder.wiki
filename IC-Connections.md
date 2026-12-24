@@ -1,5 +1,5 @@
 # IC Connections
-There are several ICs which add to the ESP32 Marauder's capabilities. For newer versions of the ESP32 Marauder which feature multiple ICs, serial communication is represented in real time by an array of 0603 LEDs in the top right corner of the main PCB. The following can be found in amongst the various versions of the ESP32 Marauder:  
+There are several ICs which add to the ESP32 Marauder's capabilities. For newer versions of the ESP32 Marauder which feature multiple ICs, serial communication is represented in real time by an array of 0603 LEDs in the top right corner of the main PCB. The following can be found in amongst the various versions of the ESP32 Marauder:
 
 ### ESP32 WROOM (32U)
 The ESP32 serves as the main IC in the ESP32 Marauder. It drives the display, touch input, internal file system, WiFi, Bluetooth, and interchip communications. More information can be found about the ESP32 WROOM from the datasheet [here](https://datasheet.lcsc.com/lcsc/2007061615_Espressif-Systems-ESP32-WROOM-32_C82899.pdf).
@@ -27,8 +27,8 @@ Early versions of the ESP32 Marauder used the IP5306 (non-i2c version). Battery 
 #define I2C_SCL 22
 ```
 
-The IP5306 I2C holds the I2C address of 0x75 defined in the firmware source as `IP5306_ADDR`.  
-The following table describes the hex values returned by the IP5306 I2C and their corresponding battery levels.  
+The IP5306 I2C holds the I2C address of 0x75 defined in the firmware source as `IP5306_ADDR`.
+The following table describes the hex values returned by the IP5306 I2C and their corresponding battery levels.
 | HEX | Battery Level |
 | --- | ------------- |
 | 0xE0 | 25% |
@@ -36,7 +36,7 @@ The following table describes the hex values returned by the IP5306 I2C and thei
 | 0x80 | 75% |
 | 0x00 | 100% |
 
-The ESP32 queries the battery level from the IP5306 I2C every 3000ms.  
+The ESP32 queries the battery level from the IP5306 I2C every 3000ms.
 The battery level is displayed on screen on the status bar. More information can be found about the status bar at [Status Bar](status-bar).
 
 Do not try to communicate via I2C with the non-I2C version of the IP5306. It will not work.
@@ -66,19 +66,19 @@ The ATmega32u4 is only available in certain versions of the ESP32 Marauder. Earl
   <img alt="ESP32 WROOM-32U" src="https://github.com/justcallmekoko/ESP32Marauder/blob/master/pictures/IMG_1844.JPG?raw=true" width="500">
 </p>
 
-The following table describes the connections made between the ESP32 and the ATmega32u4:  
+The following table describes the connections made between the ESP32 and the ATmega32u4:
 | ESP32 | ATmega32u4 |
 | ----- | ---------- |
 | GPIO4 | RX |
 | GPIO25 | TX |
 
-The SPI interface of the ATmega32u4 is broken out at the bottom of the ESP32 Marauder to allow for ICSP.  
-The ATmega32u4 is initially flashed with the Caterina bootloader and programmed over USB with the source found [here](https://github.com/justcallmekoko/ESP32Marauder/blob/master/a32u4_marauder/a32u4_marauder.ino). The ATmega32u4 firmware in this repository is heavily borrowed from [Spacehuhn's](https://github.com/spacehuhn) [WiFi Duck](https://github.com/spacehuhn/wifi_ducky/blob/master/arduino_wifi_duck/arduino_wifi_duck.ino) project.  
+The SPI interface of the ATmega32u4 is broken out at the bottom of the ESP32 Marauder to allow for ICSP.
+The ATmega32u4 is initially flashed with the Caterina bootloader and programmed over USB. The historical ATmega32u4 sketch is no longer in the current firmware tree. Its design drew on [Spacehuhn's](https://github.com/spacehuhn) [WiFi Duck](https://github.com/spacehuhn/wifi_ducky/blob/master/arduino_wifi_duck/arduino_wifi_duck.ino) project.
 
 The ATmega32u4 is configured to use an external 16mhz crystal.
 
 ### USB2514B USB Hub
-This IC is only featured on certain versions of the ESP32 Marauder. The USB2514B is responsible for allowing the CH340C and [ATmega32u4](#atmega32u4) to communicate with an external machine over USB through one USB-C port. More information about the USB2514B can be found in its datasheet [here](https://datasheet.lcsc.com/lcsc/1809200030_Microchip-Tech-USB2514B-AEZC-TR_C16251.pdf). When the ESP32 Marauder is connected to an external machine, both the CH340C and the ATmega32u4 will populate as separate serial devices.  
+This IC is only featured on certain versions of the ESP32 Marauder. The USB2514B is responsible for allowing the CH340C and [ATmega32u4](#atmega32u4) to communicate with an external machine over USB through one USB-C port. More information about the USB2514B can be found in its datasheet [here](https://datasheet.lcsc.com/lcsc/1809200030_Microchip-Tech-USB2514B-AEZC-TR_C16251.pdf). When the ESP32 Marauder is connected to an external machine, both the CH340C and the ATmega32u4 will populate as separate serial devices.
 <p align="left">
   <img alt="ESP32 WROOM-32U" src="https://github.com/justcallmekoko/ESP32Marauder/blob/master/pictures/IMG_1845.JPG?raw=true" width="500">
 </p>

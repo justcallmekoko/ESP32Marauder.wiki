@@ -4,7 +4,7 @@
 
 - [Bluetooth Analyzer](bluetooth-analyzer)
 - [Bluetooth Sniffer](bluetooth-sniffer)
-- [Bluetooth Wardrive](bluetooth-wardrive)
+- [Bluetooth Wardrive](bluetooth-wardrive) — legacy status and current alternatives
 - [Flipper Sniff](flipper-sniff)
 - [AirTag Sniff](airtag-sniff) and [AirTag Monitor](airtag-monitor)
 - [iBeacon Sniff and Info](ibeacon-sniff)

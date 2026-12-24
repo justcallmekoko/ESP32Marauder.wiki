@@ -1,6 +1,6 @@
 # v1.17.0 Changes
 
-v1.17.0 is the current backward-compatible release candidate built from `master` commit `17aa51bc9f1084f3d16b4e78d56cf1de6c4d10ce`. This page will remain the release summary when the audited draft is published.
+This page records the v1.17.0 changes. For later firmware changes, see [v1.22.0](version-1.22.0) and the [published releases](https://github.com/justcallmekoko/ESP32Marauder/releases).
 
 ## Saved Wi-Fi Profiles
 
@@ -15,7 +15,7 @@ See [Join WiFi and Saved Profiles](join).
 
 - Adds configurable circular geofence slots
 - Supports center, radius, and enabled-state management
-- Constrains wardrive logging using the active boundary
+- Pauses wardrive scanning and logging while inside an enabled exclusion zone
 - Shows a responsive geofence status badge during wardriving
 - Includes compact-screen menu and redraw fixes
 

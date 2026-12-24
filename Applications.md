@@ -9,8 +9,9 @@ Marauder features are grouped by task. Availability depends on the selected hard
 - [Recon](recon) — durable Wi-Fi or BLE collection missions with SD-card records
 - [Recon Desktop Tool](recon-desktop-tool) — process and review Recon mission files
 - [Fox Hunt](fox-hunt) — identify and follow Wi-Fi or BLE targets by signal strength
-- [Wardrive](wardrive) — GPS-tagged AP or station collection
+- [Wardrive](wardrive) — GPS-tagged Wi-Fi AP collection, with BLE and Flock candidates on supported hardware
 - [Direct Upload](wardriving-direct-upload) — send saved wardrive files to supported services
+- [Wardrive Stats](wardrive-stats) — saved WiGLE and WDGWars totals with on-demand fetch
 
 ## Wi-Fi
 
@@ -24,8 +25,8 @@ Dual-band scanning is available only on targets marked as dual-band on [Supporte
 
 ## Bluetooth Low Energy
 
-- [Bluetooth Sniffers](bluetooth-sniffers) — BLE discovery, analysis, wardriving, AirTag/Find My, Flipper, skimmer, Flock, and Meta detection tools
-- [Bluetooth Attacks](bluetooth-attacks) — BLE advertisement test generators and spoofing tools
+- [Bluetooth Sniffers](bluetooth-sniffers) — BLE discovery, analysis, AirTag/Find My, Flipper, skimmer, Flock, and Meta detection tools
+- [Bluetooth Attacks](bluetooth-attacks) — BLE advertisement tools and the active [BLERP Check](blerp-check)
 
 ESP32-S2 targets do not provide Bluetooth.
 
@@ -35,7 +36,7 @@ ESP32-S2 targets do not provide Bluetooth.
 - [NMEA Stream](nmea-stream) — live receiver sentences for external tools
 - [GPS Tracker](gps-tracker) — route logging to GPX
 - GPS POI — mark points of interest in GPS logs
-- Wardrive geofences — configurable circular boundaries used to constrain logging
+- Wardrive geofences — circular exclusion zones that pause scanning and logging while inside
 
 ## Device and Storage
 

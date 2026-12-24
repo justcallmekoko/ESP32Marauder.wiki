@@ -1,50 +1,38 @@
 # Wardrive
-<a href="https://wigle.net">
-<img border="0" src="https://wigle.net/bi/rP_pTNT9Hiwp+cB9UszVQg.png">
-</a>  
 
-This function allows users to continuously scan for WiFi networks. Once a network is detected, the current position from the attached GPS module along with the network information is logged and saved to a file with "wardrive" prefix to SD card. To exit the scan, simply tap the screen. Because of the method of scanning, it may take multiple taps to exit. **This function requires the [GPS Modification](gps-modification).**
+Wardrive repeatedly scans Wi-Fi channels and records detected access points with GPS position to a `wardrive_` log on the SD card. BLE observations and matching Flock candidates can also be collected on Bluetooth-capable hardware. The scan requires a working GPS module; records are written only with a valid fix. An enabled geofence pauses scanning and logging while the device is inside its exclusion zone.
 
-> **Privacy:** Wardrive files pair network or station identifiers with precise location data. Censor affects supported display fields only; it does not redact coordinates, SD logs, serial output, or uploaded data. Review files before sharing or uploading them. See [Privacy and Data Handling](privacy-and-data-handling).
+> **Privacy:** Wardrive files pair device identifiers with precise location data. Censor masks supported names in the on-screen latest-scan feed, but does not redact coordinates, SD logs, serial output, or uploads. Review files before sharing them. See [Privacy and Data Handling](privacy-and-data-handling).
 
-Station Wardrive performs a scan for WiFi client devices. These devices are detected through probe requests. They're location data as well as the scan information is saved to a log file. The scanned addresses are not cached which means they will continue to be scanned, displayed, and logged.
+## Menu and CLI
 
-During the scan, network information is only saved to the log file as long as the GPS has a valid fix which can change at any point during the scan depending on location, weather, and antenna.
+Open **WiFi > Sniffers > Wardrive**, or send `wardrive` through the [CLI](cli). Use `stopscan` or the normal display exit control to stop. The older `wardrive -s` and `wardrive -f` modes are not implemented by the current CLI. Flock candidates are collected in the normal wardrive when their radio signatures match; there is no separate Flock Wardrive menu. See [Flock Wardrive](flock-wardrive).
 
-The following information is displayed on screen while sniffing:  
-- Source ESSID/BSSID
-- Latitude and Longitude (if valid fix)
-- "No Fix" (if no valid fix)
+During an active wardrive, `wardrivepoi [label]` tags a GPS point of interest. Touch dashboards also provide a **POI (n)** control showing the current point count.
 
-## Menu Path
-`WiFi`>`Sniffers`>`Wardrive`
+## Channel schedule and display
 
-## CLI
-This function is available for use via the [Marauder CLI](cli). The following documentation describes command usage. The wardrive function can be stopped with [`stopscan`](stopscan).
+The scan prioritizes commonly used 2.4 GHz channels and, on dual-band hardware, common 5 GHz channels while still visiting the supported channel list. A channel starts at a 100 ms Wi-Fi scan dwell on dual-band hardware or 125 ms on 2.4 GHz-only hardware. Subsequent passes add 20 ms per device observed on that channel, capped at eight increments. Every fifth pass uses uniform dwell times to refresh channel popularity. The `ANALYZING` label marks a uniform pass; `WEIGHTS ON` marks a weighted pass. BLE scans are interleaved on Bluetooth-capable builds.
 
-### Usage
-`wardrive [-s]`
+On full-size displays at least 240 × 320 pixels, the dashboard uses the firmware's menu font and dark panels for:
 
-#### Arguments
-| Argument | Required/Optional | Description |
-| -------- | ----------------- | ----------- |
-| `-s` | Optional | Wardrive for stations instead of access points |
+- Total Wi-Fi plus BLE observations and Flock candidate count
+- Separate 2.4 GHz, 5 GHz, and Bluetooth counts; large counts are abbreviated (for example, `101.4K`)
+- **Latest Scan**, with up to five recent strong detections. The small W/B/F marker is green for Wi-Fi, cyan for Bluetooth, or red for Flock; item text remains white. Displayed names follow the Censor setting.
+- **Distribution Graph**, updated after a completed Wi-Fi channel pass to show observed devices per channel
 
-## Wardrive Log Output
-Logs are saved to the onboard SD card or to the Flipper SD card (if you have the serial firmware installed) with the prefix "wardrive_". These files can be uploaded to [wigle.net](https://www.wigle.net) and will count towards your personal stats.
+Smaller displays use a compact text layout. The full-size screen also shows a wardrive SD badge: `SD REC` means storage logging is active, `SD WAIT` means the card is available but not recording yet, `SD OFF` means **SavePCAP** is disabled, `NO SD` means no usable card, and `SD ERR` means a storage error. The **GF: IN name** badge is red when an exclusion zone pauses the scan; **GF: CLEAR** is green outside enabled zones. A valid GPS fix is still required for a point to be written.
 
-## Sanitize Logs with Wardacted
+## Logs, uploads, and stats
 
-Before sharing or publishing a wardrive log, you can process it with [Wardacted](wardacted), a free browser-based redaction tool. Wardacted can remove records by polygon or circle geofence and by optional SSID, MAC address, or regular-expression rules. Log contents and sanitized output remain in your browser.
+Logs are saved to the onboard SD card, or to the Flipper SD card when the required serial firmware/storage arrangement is installed. WiGLE-format wardrive logs can be uploaded to [WiGLE](https://wigle.net/) or WDGWars through [Direct Upload](wardriving-direct-upload). [Wardrive Stats](wardrive-stats) shows cached platform totals and can fetch new values using saved Wi-Fi.
 
-## Direct Upload
-Marauder supports the ability to upload your wardriving log files directly to WDGWars and WiGLE. For more information, please check the documentation [here](https://github.com/justcallmekoko/ESP32Marauder/wiki/wardriving-direct-upload)
+Before sharing a log, [Wardacted](wardacted) can remove selected locations or identifiers in your browser.
 
 ## Geofences
 
-Beginning with v1.17.0, GPS/SD-capable targets can apply a configured circular geofence to wardrive logging. Manage geofence slots from `Device` > `Geofences`, then confirm the wardrive status badge before collecting. Points outside the active boundary are not written to the wardrive log.
-
-GPS accuracy varies, so allow reasonable margin around a survey boundary. A geofence is a logging filter, not proof that the physical device remained inside an exact perimeter.
+GPS/SD-capable targets can configure circular exclusion zones under **Device > Geofences**. While the device is inside any enabled zone, Wi-Fi/BLE scanning and logging pause; they resume outside it. Confirm the **GF** badge before collecting. GPS accuracy varies, so a geofence is not a precise physical boundary.
 
 ## Thanks
-Huge thanks to [JosephHewitt](https://github.com/JosephHewitt/) for his [Wardriver](https://github.com/JosephHewitt/wardriver_rev3/tree/main) project. Much of his code was repurposed to satisfy the need for a wardriving function in the Marauder firmware.
+
+Thanks to [JosephHewitt](https://github.com/JosephHewitt/) for the [Wardriver](https://github.com/JosephHewitt/wardriver_rev3/tree/main) project that informed Marauder's original wardriving implementation.

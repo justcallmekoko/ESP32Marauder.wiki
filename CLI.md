@@ -19,9 +19,9 @@ For a Flipper Zero WiFi Dev Board, connect it to the Flipper, enable the Flipper
 - Lists and selection: `list`, `select`, `clearlist`, `save`, `load`, `ssid`
 - Wi-Fi scans/captures: `scanall`, `sniffbeacon`, `sniffdeauth`, `sniffpmkid`, `sniffsae`, `remoteid`, `csimotion`, `stopscan`
 - Analysis: `channel`, `foxhunt`, `mactrack`, `pingscan`
-- Field collection: `recon`, `wardrive`, `gpsdata`
+- Field collection: `recon`, `wardrive`, `gpsdata`, `upload`, `wardrivestats` on supported builds
 - Wi-Fi connection and portal: `join`, `evilportal`
-- Bluetooth: `sniffbt`, `blespam`, and supported spoofing commands on Bluetooth-capable targets
+- Bluetooth: `sniffbt`, `blespam`, `blerp`, and supported spoofing commands on Bluetooth-capable targets
 - Storage: SPIFFS backup/restore and SD-backed save/load operations
 
 Command availability is hardware-dependent. The live `help` output is authoritative for the connected device.

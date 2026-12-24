@@ -1,6 +1,6 @@
 # 3D Printed Enclosures and Mechanical Files
 
-Mechanical files maintained with ESP32Marauder are stored in the repository's [`mechanical`](https://github.com/justcallmekoko/ESP32Marauder/tree/master/mechanical) and legacy [`3Dfiles`](https://github.com/justcallmekoko/ESP32Marauder/tree/master/3Dfiles) directories.
+Mechanical files maintained with ESP32Marauder are stored in the repository's [`mechanical`](https://github.com/justcallmekoko/ESP32Marauder/tree/master/mechanical) directory, including its `legacy` subdirectory.
 
 Current files include product- or adapter-specific parts such as:
 

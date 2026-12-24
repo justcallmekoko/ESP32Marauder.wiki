@@ -6,13 +6,19 @@ Settings are available through `Device` > `Settings` and through the [`settings`
 | --- | --- | --- |
 | `ForcePMKID` | `false` | Send deauthentication frames when configured during PMKID capture |
 | `ForceProbe` | `false` | Actively stimulate configured probe-capture behavior |
-| `SavePCAP` | `true` | Save compatible captures as PCAP files when SD storage is available |
+| `SavePCAP` | `true` | Enable compatible SD captures and wardrive saving; disabling it shows `SD OFF` on the full-size wardrive dashboard |
 | `EnableLED` | `true` | Enable the status LED on hardware that provides one |
 | `EPDeauth` | `false` | Allow Evil Portal to deauthenticate selected AP targets |
 | `ChanHop` | `false` | Hop channels automatically during compatible sniffing modes |
 | `Censor` | `false` | Mask supported Wi-Fi, Bluetooth, and Remote ID identifiers shown on the display |
 
 Saved Wi-Fi profiles, upload credentials, and geofences are stored in the settings database but are managed through their task-specific menus rather than as simple toggles.
+
+## Touch calibration
+
+On supported resistive ILI9341 touch displays, select **Device > Settings > Calibrate Touch** and follow the on-screen corner prompts. A success or failure message remains visible briefly after the prompts. The measured values are saved in NVS for the current screen orientation and applied immediately. Portrait and landscape values are stored separately.
+
+This option is not shown on capacitive-touch or CYD-touch targets. If no valid saved calibration exists, the firmware uses the built-in calibration values for that hardware and orientation. A failed calibration also falls back to those values. Re-run the menu option if touch positions drift or after changing the display assembly.
 
 Active-transmission settings can disrupt networks. Enable them only for authorized tests and return them to a safe state afterward.
 

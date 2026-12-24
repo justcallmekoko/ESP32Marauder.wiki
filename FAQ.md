@@ -28,7 +28,7 @@ Yes. We offer official hardware with the firmware preloaded at our [shop](https:
 Yes. Start with a target listed under [Supported Hardware](supported-hardware) and follow its exact wiring, display, flash-layout, and build configuration. ESP32-family boards and displays are not interchangeable merely because the processor family matches.
 
 ## I bought a Marauder and the screen is just black when I turn it on
-There have been some rare cases where the Marauder firmware was wiped from flash during transit through USPS. Reinstall the correct release binary by following [Update Firmware](update-firmware), or use [Installing Firmware From Source](installing-firmware-from-source) for a development build.
+A black screen can result from the wrong hardware target, an incompatible flash layout, a display or power problem, or a boot failure. Confirm the exact target and follow [Update Firmware](update-firmware). For more checks, see [Troubleshooting](troubleshooting#black-screen-or-no-boot-after-flashing).
 
 ## class TFT_eSPI has no member named setTouch or getTouch
 If you are building the project from source, follow [Installing Firmware From Source](installing-firmware-from-source). This error usually means the TFT_eSPI `User_Setup.h` has not been configured for the selected hardware target.
@@ -43,7 +43,7 @@ Refer to the wiring documentation shown in [IC Connections](https://github.com/j
 Use [Supported Hardware](supported-hardware) for maintained precompiled targets. Other ESP32-family boards may require a custom board configuration, display driver, pins, partition layout, and source build; do not flash a listed binary solely because the chip family appears compatible.
 
 ## I updated the Marauder and now the touch screen does not work
-A blank, inverted, or unresponsive display after an update usually indicates the wrong target binary or an incompatible partition/layout transition. Stop and match the complete hardware name and release suffix in [Supported Hardware](supported-hardware), then follow [Update Firmware](update-firmware). Do not choose a neighboring binary based only on appearance or processor family.
+A blank or inverted display after an update can indicate the wrong target binary or an incompatible partition/layout transition. Match the complete hardware name and release suffix in [Supported Hardware](supported-hardware), then follow [Update Firmware](update-firmware). If the display works but touch coordinates are inaccurate, try [Touch calibration](marauder-settings#touch-calibration) on supported resistive-touch hardware.
 
 ## My SD card is not detected by the Marauder
 Ensure the size of the SD card you are using is less than or equal to 32GB. If this is the case, try using an SD card by Sandisk. Some other brands of SD card such as Samsung cause the Marauder not to boot properly or not initialize the SD card. You will also want to make sure the SD card is initialized in Fat32. If you are running any version of Marauder earlier than v0.9.15, update to the latest firmware.

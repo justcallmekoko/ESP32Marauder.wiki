@@ -18,6 +18,7 @@ Run `help` on the connected Marauder for the exact command and option set compil
 
 ## Field Collection and Bluetooth
 
-- [recon](recon), [wardrive](wardrive), [gpsdata](gpsdata)
+- [recon](recon), [wardrive](wardrive), [gpsdata](gpsdata), [upload](wardriving-direct-upload), [wardrivestats](wardrive-stats)
 - [sniffbt](sniffbt)
+- [blerp](blerp-check) `[-t <index>|-s]` on Bluetooth-capable targets
 - `blespam -t <sourapple/applejuice/google/samsung/windows/flipper/all>` and [spoofat](spoof-airtag). The old standalone BLE-spam commands and `btwardrive` are not present in v1.20.

@@ -1,6 +1,6 @@
 # Remote ID
 
-> **Release status:** Remote ID detection shipped in v1.18.0 and is included in v1.20.0. It is not included in v1.17.0.
+> **Release status:** Remote ID detection shipped in v1.18.0. See [releases](https://github.com/justcallmekoko/ESP32Marauder/releases) for the current firmware version.
 
 Marauder can passively receive ASTM/OpenDroneID broadcasts from nearby aircraft and Remote ID modules. It does not transmit Remote ID data or query a network service.
 

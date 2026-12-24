@@ -1,6 +1,6 @@
 # v1.16.0 Changes
 
-This page documents the user-facing changes currently included in v1.16.0 development compared with v1.15.1. Details may change until the release is published.
+This page records the user-facing changes in v1.16.0 compared with v1.15.1. See the [published releases](https://github.com/justcallmekoko/ESP32Marauder/releases) for current firmware.
 
 ## New and Expanded Features
 

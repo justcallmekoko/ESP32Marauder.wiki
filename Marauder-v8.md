@@ -14,6 +14,8 @@ Marauder v8 is the official full-size dual-band generation. It combines the touc
 
 ## Firmware
 
+The full-size [Wardrive dashboard](wardrive) shows band totals, Flock candidates, the latest detections, channel distribution, weight status, and SD recording state. [Direct upload](wardriving-direct-upload) and [platform stats](wardrive-stats) are available through the Wi-Fi menus. Its supported resistive touch display can use [touch calibration](marauder-settings#touch-calibration).
+
 Use the protected release asset ending in `_v8.bin`. V8 is not interchangeable with the public ESP32-C5 DevKit or Pancake binaries.
 
 ## Flash Layout

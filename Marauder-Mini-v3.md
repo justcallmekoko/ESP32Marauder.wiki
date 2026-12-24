@@ -12,13 +12,14 @@ Marauder Mini v3 is the dual-band ESP32-C5 generation of the compact Marauder. I
 - Integrated multi-constellation GPS
 - LiPo battery connection and onboard charging
 - Direct wardrive upload support
+- Saved WiGLE and WDGWars stats with a compact [stats screen](wardrive-stats)
 - Serial CLI
 
 Use the release asset ending in `_mini_v3.bin`.
 
 ## Display Behavior
 
-Compact screens use responsive layouts for Recon, GPS Tracker, Fox Hunt, and Packet Monitor. Packet Monitor presents the compact graphical dashboard introduced in v1.16.0.
+Compact screens use responsive layouts for Recon, GPS Tracker, Fox Hunt, Packet Monitor, [Wardrive](wardrive), [Direct Upload](wardriving-direct-upload), and Wardrive Stats. Packet Monitor presents the compact graphical dashboard introduced in v1.16.0.
 
 ## Flash Layout
 

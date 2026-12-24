@@ -1,12 +1,5 @@
-# Flock Wardrive
-Flock Wardrive pairs GPS data with sniff data in order to provide geolocation data for Flock Safety devices in a Wigle format. For additional information on Flock Safety cameras and their vulnerabilities, check [this blog](https://gainsec.com/2025/09/27/button-presses-to-shell-on-flock-safety-license-plate-cameras-over-wi-fi/). For other information regarding detection, check this blog post [here](https://www.ryanohoro.com/post/spotting-flock-safety-s-falcon-cameras).
+# Flock observations during Wardrive
 
-> **Privacy:** This log pairs detected-device observations with precise location data. Censor affects supported display fields only and does not redact the wardrive file or serial output. See [Privacy and Data Handling](privacy-and-data-handling).
+The current firmware does not expose a separate **Flock Wardrive** menu or `wardrive -f` command. Run the normal [Wardrive](wardrive) scan from **WiFi > Sniffers > Wardrive** or with `wardrive`. On hardware with Bluetooth, matching BLE observations can contribute to the Flock candidate count. Matching Wi-Fi probe requests can also be logged as Flock candidates with GPS data when a valid fix is available and the device is outside enabled geofence exclusion zones.
 
-## Menu Path
-`Bluetooth`>`Sniffers`>`Flock Wardrive`
-
-## CLI
-This function is available for use via the [Marauder CLI](https://github.com/justcallmekoko/ESP32Marauder/wiki/cli). The following documentation describes command usage. The Airtag Sniff function can be stopped with [stopscan](https://github.com/justcallmekoko/ESP32Marauder/wiki/stopscan).
-
-`wardrive -f`
+Flock classification is a radio-signature match, not proof that a particular camera is present. The current Wi-Fi probe path requires a matching manufacturer prefix, wildcard SSID, and vendor signature rather than accepting every probe from a matching prefix. See [Flock Sniff](flock-sniff) for the broader detector and [Privacy and Data Handling](privacy-and-data-handling) before sharing location-linked logs.

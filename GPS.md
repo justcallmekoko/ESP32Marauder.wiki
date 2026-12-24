@@ -9,7 +9,7 @@ The GPS menu is available on targets with GPS support enabled. It includes:
 - [GPS Tracker](gps-tracker) — independent GPX route logging
 - GPS POI — mark points of interest
 
-GPS also supports [Wardrive](wardrive), Bluetooth wardriving, Recon location context, and wardrive geofences.
+GPS also supports [Wardrive](wardrive), which can include BLE observations on supported hardware, Recon location context, and wardrive exclusion zones.
 
 ## Status Indicator
 
